@@ -1,0 +1,72 @@
+board,connector,conn_pin,mcu_pin,arduino_pin,signal,direction,hw_function_used,notes
+primary,JMISC,1,PC6,D25,ENC_A,in,TIM3_CH1 (encoder mode),RC 10k/10n; timer digital filter can replace most of the RC
+primary,JMISC,2,PD2,D26,ENC_SW,in,GPIO,100k pull-up + 100n
+primary,JMISC,3,PC7,D27,ENC_B,in,TIM3_CH2 (encoder mode),RC 10k/10n
+primary,JMISC,4,PE2,D28,TFT_CS,out,GPIO,
+primary,JMISC,5,PC8,D29,TFT_BL,out,TIM8_CH3 (PWM),gate of backlight N-FET Q1; 100k pull-down on gate
+primary,JMISC,6,PE3,D30,TFT_MISO,in,GPIO bit-bang,only on the 14-pin ALI_TOUCHSCREEN header (module MISO + XPT2046 T_DO); the 12-way FPC display has no MISO
+primary,JMISC,7,PC9,D31,TFT_RST,out,GPIO,rev3 uses the former spare PC9; SWRESET is the software fallback
+primary,JMISC,8,PE5,D32,TFT_SCK,out,GPIO bit-bang,no SPI AF exists on any JMISC pin; whole TFT bus on port E for single BSRR writes (rev3 moved it from rev1)
+primary,JMISC,9,PE4,D33,TFT_DC,out,GPIO,
+primary,JMISC,10,PE6,D34,TFT_MOSI,out,GPIO bit-bang,"240x320 panel: ST7789V2 HS20HS072RX on the DISP3 FPC (FITTED as built, 2026-11-17), or the 14-pin ALI_TOUCHSCREEN header (bottom side, empty); same bus; firmware 0.1.2 reads the controller id over MISO and falls back to the ST7789 init (the FPC panel has no MISO)"
+primary,JMISC,11,PI4,D35,KEY_TOP_DOT6,in,GPIO,
+primary,JMISC,12,PE7,D36,KEY_TOP_DOT7_BKSP,in,GPIO,left pinky
+primary,JMISC,13,PI6,D37,KEY_TOP_DOT5,in,GPIO,
+primary,JMISC,14,PE8,D38,KEY_TOP_DOT4,in,GPIO,
+primary,JMISC,15,PI7,D39,KEY_TOP_DOT8_ENTER,in,GPIO,right pinky
+primary,JMISC,16,PF14,D40,I2C4_SCL,io,I2C4 (AF4),core default i2c4 pins are PD12/PD13; the variant overlay's pinctrl-1 ('sleep') is the PF14/PF15 JMISC mux -- firmware selects it before Wire1.begin()
+primary,JMISC,17,PD9,D41,KEY_TOP_DOT2,in,GPIO,
+primary,JMISC,18,PF15,D42,I2C4_SDA,io,I2C4 (AF4),"DRV2605L 0x5A on +3V3; pull-ups R15/R16 4k7 are DNP on purpose: the UNO Q has 2.2k (R2666/R2667, per the JLC order notes; measure before trusting) -- firmware adds the STM32 internal pull-ups and runs 100 kHz until that is measured"
+primary,JMISC,19,PI5,D43,KEY_TOP_DOT3,in,GPIO,
+primary,JMISC,20,PA3,D44,KEY_TOP_SPACE_R,in,GPIO,"right thumb; labelled OPAMP1_VOUT, used as GPIO"
+primary,JMISC,21,PD8,D45,TOUCH_CS,out,GPIO,XPT2046 T_CS on the 14-pin ALI_TOUCHSCREEN header (100k pull-up R36); not on the FPC display
+primary,JMISC,22,PA0,D46,KEY_TOP_SPACE_L,in,GPIO,"left thumb; labelled OPAMP1_VINP, used as GPIO"
+primary,JMISC,23,PA8,D47,TOUCH_IRQ_R,in,GPIO (EXTI),PA8 = MCO1: the core drives a 12 MHz clock out on this pin at boot (variant overlay &mco1). Firmware MUST disable MCO1 / reconfigure PA8 as input before use; the _R series resistor limits the clash until then. Touch is optional for v1
+primary,JMISC,24,PA1,D48,KEY_TOP_DOT1,in,GPIO,"100k pull-up + 100n on every key; key-to-pin order is the routed one, firmware table maps it"
+primary,JMISC,25,PA10,D49,AMP_EN,out,GPIO,"PAM8302A shutdown, active low; pull-down so the amp is muted until the STM32 drives it"
+primary,JMISC,26,,,GND,power,,
+primary,JMISC,27,,,GND,power,,
+primary,JMISC,32,,,LINEOUT_P,analog,PM4125,"to PAM8302A IN+ via AC coupling / divider (R35 DNP: a level adjustment for the amplifier chip, not needed after closed-loop testing)"
+primary,JMISC,34,,,LINEOUT_M,analog,PM4125,to PAM8302A IN- via AC coupling / divider
+primary,JMISC,35,,,GND,power,,
+primary,JMISC,44,,,GND,power,,
+primary,JMISC,53,,,+3V3,power,,"logic, pull-ups, TFT, DRV2605L U4 (EN tied high via R31 0R), ALI module backlight (hard-wired via the BACKLIGHT 0R jumper)"
+primary,JMISC,54,,,+5V,power,5V_USB_VBUS,"PAM8302A U2 and the FPC display backlight (R21 33R, Q1). NOT the DRV2605L: as built U4 is on +3V3"
+primary,JMISC,55,,,+3V3,power,,"logic, pull-ups, TFT, DRV2605L U4 (EN tied high via R31 0R), ALI module backlight (hard-wired via the BACKLIGHT 0R jumper)"
+primary,JMISC,56,,,+5V,power,5V_USB_VBUS,"PAM8302A U2 and the FPC display backlight (R21 33R, Q1). NOT the DRV2605L: as built U4 is on +3V3"
+primary,JMISC,58,,,GND,power,,
+primary,JMEDIA,1,,,GND,power,,
+primary,JMEDIA,2,,,GND,power,,
+primary,JMEDIA,7,,,GND,power,,
+primary,JMEDIA,8,,,GND,power,,
+primary,JMEDIA,13,,,GND,power,,
+primary,JMEDIA,14,,,GND,power,,
+primary,JMEDIA,19,,,GND,power,,
+primary,JMEDIA,20,,,GND,power,,
+primary,JMEDIA,25,,,GND,power,,
+primary,JMEDIA,26,,,GND,power,,
+primary,JMEDIA,31,,,GND,power,,
+primary,JMEDIA,32,,,GND,power,,
+primary,JMEDIA,37,,,GND,power,,
+primary,JMEDIA,38,,,GND,power,,
+primary,JMEDIA,43,,,GND,power,,
+primary,JMEDIA,44,,,GND,power,,
+primary,JMEDIA,49,,,GND,power,,
+primary,JMEDIA,50,,,GND,power,,
+primary,JMEDIA,55,,,GND,power,,
+primary,JMEDIA,56,,,GND,power,,
+primary,JMEDIA,58,,,+3V3,power,,"logic, pull-ups, TFT, DRV2605L U4 (EN tied high via R31 0R), ALI module backlight (hard-wired via the BACKLIGHT 0R jumper)"
+primary,JMEDIA,60,,,+3V3,power,,"logic, pull-ups, TFT, DRV2605L U4 (EN tied high via R31 0R), ALI module backlight (hard-wired via the BACKLIGHT 0R jumper)"
+bottom,UNO,D4,PA12,D4,KEY_BOT_DOT1,in,GPIO,"100k pull-up + 100n; USB FS pin, USB disabled in the board DT"
+bottom,UNO,D5,PA11,D5,KEY_BOT_DOT2,in,GPIO,"USB FS / FDCAN pin, both unused"
+bottom,UNO,D6,PB1,D6,KEY_BOT_DOT3,in,GPIO,
+bottom,UNO,D7,PB2,D7,KEY_BOT_DOT4,in,GPIO,do not analogWrite D7: TIM8 is shared with TFT_BL
+bottom,UNO,D9,PB8,D9,KEY_BOT_DOT5,in,GPIO,
+bottom,UNO,A2,PA6,D16,KEY_BOT_DOT6,in,GPIO,
+bottom,UNO,A3,PA7,D17,KEY_BOT_DOT7_BKSP,in,GPIO,
+bottom,UNO,A4,PC1,D18,KEY_BOT_DOT8_ENTER,in,GPIO,
+bottom,UNO,+3V3,,,+3V3,power,,"logic, pull-ups, TFT, DRV2605L U4 (EN tied high via R31 0R), ALI module backlight (hard-wired via the BACKLIGHT 0R jumper)"
+bottom,UNO,GND,,,GND,power,,
+bottom,UNO,GND,,,GND,power,,
+bottom,UNO,GND,,,GND,power,,
+bottom,UNO,GND,,,GND,power,,

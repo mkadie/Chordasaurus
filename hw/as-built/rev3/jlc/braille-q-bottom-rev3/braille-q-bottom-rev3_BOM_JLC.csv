@@ -1,0 +1,8 @@
+Comment,Designator,Footprint,LCSC Part #,Manufacturer,Manufacturer Part #,Qty,Type,Notes
+100 nF ±10% 50 V X7R,"C17,C18,C19,C20,C21,C22,C23,C24",0603,C14663,YAGEO,CC0603KRX7R9BB104,8,SMD,
+100 kΩ ±1% 0.1 W,"R17,R18,R19,R20,R21,R22,R23,R24",0603,C25803,UNI-ROYAL,0603WAF1003T5E,8,SMD,
+PTS526SP15SMTR2LFS,"SW11,SW12,SW13,SW14,SW15,SW16,SW17,SW18","SMD,5.2x5.2mm",C2991193,C&K,PTS526SP15SMTR2LFS,8,SMD,
+Header 1x10 2.54mm male,J4A,HDR-TH_1X10P-P2.54,C492409,XFCN,PZ254V-11-10P,1,THT,"JDIGITAL D8-D13, GND, AREF, SDA, SCL (pads JD9-JD18). Standard Arduino-shield length (6.1 mm mating / 2.5 insulator / 3 tail). Insert from the BOTTOM side (UNO Q side), solder on the top."
+Header 1x8 2.54mm male,J4B,HDR-TH_1X8P-P2.54,C492407,XFCN,PZ254V-11-08P,1,THT,"JDIGITAL D0-D7 (pads JD1-JD8). Standard Arduino-shield length (6.1 mm mating / 2.5 insulator / 3 tail). Insert from the BOTTOM side (UNO Q side), solder on the top."
+Header 1x8 2.54mm male,J4C,HDR-TH_1X8P-P2.54,C492407,XFCN,PZ254V-11-08P,1,THT,"JANALOG power (pads JA1-JA8). Standard Arduino-shield length (6.1 mm mating / 2.5 insulator / 3 tail). Insert from the BOTTOM side (UNO Q side), solder on the top."
+Header 1x6 2.54mm male,J4D,HDR-TH_1X6P-P2.54,C492405,XFCN,PZ254V-11-06P,1,THT,"JANALOG A0-A5 (pads JA9-JA14). Standard Arduino-shield length (6.1 mm mating / 2.5 insulator / 3 tail). Insert from the BOTTOM side (UNO Q side), solder on the top."

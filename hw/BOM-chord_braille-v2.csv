@@ -1,0 +1,48 @@
+Group,Designators,Qty,Fit,Description,Manufacturer,MPN,Package,LCSC #,Source,Notes
+Primary,BACKLIGHT,1,Y,0 Ω jumper,UNI-ROYAL,0805W8F0000T5E,0805,C17477,JLC assembly (rev3 as built),
+Primary,"C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C21, C31, C32, C36",15,Y,100 nF ±10% 50 V X7R,YAGEO,CC0603KRX7R9BB104,0603,C14663,JLC assembly (rev3 as built),
+Primary,"C12, C13",2,Y,10 nF ±10% 50 V X7R,Samsung,CL10B103KB8NNNC,0603,C1589,JLC assembly (rev3 as built),
+Primary,"C14, C20",2,Y,10 µF ±10% 25 V X5R,Samsung,CL21A106KAYNNNE,0805,C15850,JLC assembly (rev3 as built),
+Primary,"C22, C23, C35, C37",4,Y,1 µF ±10% 25 V X5R,Samsung,CL10A105KB8NNNC,0603,C15849,JLC assembly (rev3 as built),
+Primary,"C33, C34",2,Y,10 µF ±10% 10 V X5R,Samsung,CL10A106KP8NNNC,0603,C19702,JLC assembly (rev3 as built),
+Primary,DISP3,1,Y,F-FPC0M12P-G330,Ckmtw,F-FPC0M12P-G330,FPC-SMD_12P-P0.50,C49361823,JLC assembly (rev3 as built),"Solder. LCD1 (HS20HS072RX, LCSC C5329582) is NOT assembled: order it from LCSC separately."
+Primary,"FB1, FB2",2,Y,BLM18KG601SN1D,Murata,BLM18KG601SN1D,0603,C85833,JLC assembly (rev3 as built),
+Primary,Q1,1,Y,AO3400A,AOS,AO3400A,SOT-23,C20917,JLC assembly (rev3 as built),
+Primary,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R30, R32, R36, R38",15,Y,100 kΩ ±1% 0.1 W,UNI-ROYAL,0603WAF1003T5E,0603,C25803,JLC assembly (rev3 as built),
+Primary,"R12, R13, R33, R34",4,Y,10 kΩ ±1% 0.1 W,UNI-ROYAL,0603WAF1002T5E,0603,C25804,JLC assembly (rev3 as built),
+Primary,R14,1,Y,100 Ω ±1% 0.1 W,UNI-ROYAL,0603WAF1000T5E,0603,C22775,JLC assembly (rev3 as built),
+Primary,R18,1,Y,4.7 kΩ ±1% 0.1 W,UNI-ROYAL,0603WAF4701T5E,0603,C23162,JLC assembly (rev3 as built),
+Primary,R21,1,Y,33 Ω ±1% 0.25 W (backlight),UNI-ROYAL,1206W4F330JT5E,1206,C18005,JLC assembly (rev3 as built),
+Primary,R31,1,Y,0 Ω jumper,UNI-ROYAL,0603WAF0000T5E,0603,C21189,JLC assembly (rev3 as built),
+Primary,R37,1,Y,1 kΩ ±1% 0.1 W,UNI-ROYAL,0603WAF1001T5E,0603,C21190,JLC assembly (rev3 as built),
+Primary,"SW1, SW2, SW3, SW4, SW5, SW6, SW7, SW8, SW9, SW10",10,Y,PTS526SP15SMTR2LFS,C&K,PTS526SP15SMTR2LFS,"SMD,5.2x5.2mm",C2991193,JLC assembly (rev3 as built),
+Primary,U2,1,Y,PAM8302AASCR,Diodes Inc.,PAM8302AASCR,MSOP-8,C113367,JLC assembly (rev3 as built),
+Primary,U4,1,Y,DRV2605LDGST,Texas Instruments,DRV2605LDGST,MSOP-10,C425927,JLC assembly (rev3 as built),
+Primary,U$14,1,Y,Z3OC1T8219731,KOTL,Z3OC1T8219731,SMD,C2894731,JLC assembly (rev3 as built),
+Primary,ENC1,1,Y,EC11L1525G01,Alps Alpine,EC11L1525G01,EC11 THT,C2991196,JLC assembly (rev3 as built),Through-hole (Standard PCBA THT) or hand-solder.
+Primary,SPK4,1,Y,GSPK2307P-8R1W,INGHAi,GSPK2307P-8R1W,"THT, D23mm",C530531,JLC assembly (rev3 as built),Through-hole (Standard PCBA THT) or hand-solder.
+Bottom,"C17, C18, C19, C20, C21, C22, C23, C24",8,Y,100 nF ±10% 50 V X7R,YAGEO,CC0603KRX7R9BB104,0603,C14663,JLC assembly (rev3 as built),
+Bottom,"R17, R18, R19, R20, R21, R22, R23, R24",8,Y,100 kΩ ±1% 0.1 W,UNI-ROYAL,0603WAF1003T5E,0603,C25803,JLC assembly (rev3 as built),
+Bottom,"SW11, SW12, SW13, SW14, SW15, SW16, SW17, SW18",8,Y,PTS526SP15SMTR2LFS,C&K,PTS526SP15SMTR2LFS,"SMD,5.2x5.2mm",C2991193,JLC assembly (rev3 as built),
+Bottom,J4A,1,Y,Header 1x10 2.54mm male,XFCN,PZ254V-11-10P,HDR-TH_1X10P-P2.54,C492409,JLC assembly (rev3 as built),"JDIGITAL D8-D13, GND, AREF, SDA, SCL (pads JD9-JD18). Standard Arduino-shield length (6.1 mm mating / 2.5 insulator / 3 tail). Insert from the BOTTOM side (UNO Q side), solder on the top."
+Bottom,J4B,1,Y,Header 1x8 2.54mm male,XFCN,PZ254V-11-08P,HDR-TH_1X8P-P2.54,C492407,JLC assembly (rev3 as built),"JDIGITAL D0-D7 (pads JD1-JD8). Standard Arduino-shield length (6.1 mm mating / 2.5 insulator / 3 tail). Insert from the BOTTOM side (UNO Q side), solder on the top."
+Bottom,J4C,1,Y,Header 1x8 2.54mm male,XFCN,PZ254V-11-08P,HDR-TH_1X8P-P2.54,C492407,JLC assembly (rev3 as built),"JANALOG power (pads JA1-JA8). Standard Arduino-shield length (6.1 mm mating / 2.5 insulator / 3 tail). Insert from the BOTTOM side (UNO Q side), solder on the top."
+Bottom,J4D,1,Y,Header 1x6 2.54mm male,XFCN,PZ254V-11-06P,HDR-TH_1X6P-P2.54,C492405,JLC assembly (rev3 as built),"JANALOG A0-A5 (pads JA9-JA14). Standard Arduino-shield length (6.1 mm mating / 2.5 insulator / 3 tail). Insert from the BOTTOM side (UNO Q side), solder on the top."
+Primary,J1,2,Y,"Board-to-board plug, 2 x 30, 1.27 mm, SMT male (JMEDIA + JMISC), mates the UNO Q's bottom sockets",Samtec,FTSH-130-01-L-DV,SMT 2x30 1.27 mm,by MPN,LCSC (T-Rex 2026-12-12),"One footprint, two plugs. Not in the JLC order: soldered by hand."
+Primary,(DISP3 panel),1,Y,"LCD 2.4"" 240 x 320 IPS, ST7789, 12-way 0.5 mm FPC tail, into DISP3",Shenzhen Hansheng,HS20HS072RX,"module, FPC",C5329582,"LCSC, ordered separately",Not assembled by JLC (JLC BOM note). Tail folds under the board.
+Primary,R35,1,DNP,Line-out level resistor across the amp inputs,generic,0603 resistor,0603,,,Do not populate: a level adjustment for the amplifier chip (U2) that was not needed after closed-loop testing (the microphone measurements; T-Rex 2026-12-12).
+Primary,"R15, R16",2,DNP,I2C4 pull-ups 4.7 k (the UNO Q already pulls up),UNI-ROYAL,0603WAF4701T5E,0603,C23162,,Empty on purpose.
+Primary,ALI_TOUCHSCREEN,1,option,"14-pin header for the through-hole 2.4"" touch module (alternative screen)",generic,1x14 2.54 mm header,THT 2.54,,,Only with the through-hole screen.
+Primary,ALI_TOUCHSCREEN_8,1,option,"8-pin header for the 8-pin screen module, centred (rev4)",generic,1x8 2.54 mm header,THT 2.54,,,New in rev4. Only with the through-hole screen.
+Primary,"DISPLAY, DISPLAY1",2,option,4-pin headers for a small OLED fallback screen,generic,1x4 2.54 mm header,THT 2.54,,,Supply fallback; empty on the contest build.
+Primary,PCB,1,Y,"Primary board, rev4 (rev3 as built on the bench units)",PCBWay / JLCPCB,—,2-layer FR-4,,hw/rev4-wip,Gerbers: hw/as-built/rev3/jlc (rev3). rev4 not ordered yet.
+Bottom,PCB,1,Y,"Bottom board, rev3",PCBWay / JLCPCB,—,2-layer FR-4,,hw/as-built/rev3,Gerbers: hw/as-built/rev3/jlc.
+System,—,1,Y,"Arduino UNO Q, 2 GB",Arduino,UNO Q 2 GB,board,,Arduino store,2 GB works well (T-Rex 2026-12-12). Flipped in the stack; the primary plugs into its bottom connectors.
+System,—,1,Y,USB-C cable and a 5 V USB-C power bank (or a computer's USB port),—,—,—,,any,Power v1 is external (DECISIONS: power bank); the cable is also the keyboard link.
+Case,top_w_tray,1,Y,Top panel with the LCD tray,3D print,—,printed,,mech/case/release/pcbway_upload_cabled_contest/top_w_tray.step,PCBWay upload folder.
+Case,tub,1,Y,Tub (back and walls),3D print,—,printed,,mech/case/release/pcbway_upload_cabled_contest/tub.step,PCBWay upload folder.
+Case,bezel_insert,1,Y,LCD bezel insert (friction fit),3D print,—,printed,,mech/case/release/pcbway_upload_cabled_contest/bezel_insert.step,PCBWay upload folder.
+Case,"keys, top",10,Y,"Top keycaps SW1-SW10: label recessed, braille raised (set 1)",3D print,—,printed,,mech/case/release/keys_pcbway_new_labels/key_top_SW*.step,"Each cap says what the key does (firmware map from user testing, 10 Dec 2026); why: docs/KEY-LABELS.md."
+Case,"keys, back",8,Y,"Back keycaps SW11-SW18: label recessed, braille raised (set 1)",3D print,—,printed,,mech/case/release/keys_pcbway_new_labels/key_bot_SW*.step,"Each back cap carries the label of the top key over it (user testing, 10 Dec 2026); docs/KEY-LABELS.md."
+Case,SupportFrameWLocators,1,Y,"Support frame with board locators, between the primary and the bottom board",3D print,—,printed,,mech/case/fusion/SupportFrameWLocators.step,"T-Rex's Fusion part; replaces spacer_frame, spacer_4 and spacer_11 (T-Rex 2026-12-12)."
+Case,screws,4,Y,"M3 x 35 socket-head cap screw, head <= 6.0 mm (self-tapping into the panel)",generic,ISO 4762 M3x35,—,,any,No heat-set inserts (ASSEMBLY.md).

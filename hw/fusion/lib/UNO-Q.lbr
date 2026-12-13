@@ -1,0 +1,1622 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="9.7.0">
+<drawing>
+<settings>
+<setting alwaysvectorfont="no"/>
+<setting verticaltext="up"/>
+</settings>
+<grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="no" altdistance="0.01" altunitdist="inch" altunit="inch"/>
+<layers>
+<layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="yes"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="yes"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="no" active="yes"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="no" active="yes"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="no" active="yes"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="no" active="yes"/>
+<layer number="29" name="tStop" color="7" fill="3" visible="no" active="yes"/>
+<layer number="30" name="bStop" color="7" fill="6" visible="no" active="yes"/>
+<layer number="31" name="tCream" color="7" fill="4" visible="no" active="yes"/>
+<layer number="32" name="bCream" color="7" fill="5" visible="no" active="yes"/>
+<layer number="33" name="tFinish" color="6" fill="3" visible="no" active="yes"/>
+<layer number="34" name="bFinish" color="6" fill="6" visible="no" active="yes"/>
+<layer number="35" name="tGlue" color="7" fill="4" visible="no" active="yes"/>
+<layer number="36" name="bGlue" color="7" fill="5" visible="no" active="yes"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="39" name="tKeepout" color="4" fill="11" visible="no" active="yes"/>
+<layer number="40" name="bKeepout" color="1" fill="11" visible="no" active="yes"/>
+<layer number="41" name="tRestrict" color="4" fill="10" visible="no" active="yes"/>
+<layer number="42" name="bRestrict" color="1" fill="10" visible="no" active="yes"/>
+<layer number="43" name="vRestrict" color="2" fill="10" visible="no" active="yes"/>
+<layer number="44" name="Drills" color="7" fill="1" visible="no" active="yes"/>
+<layer number="45" name="Holes" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="no" active="yes"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="yes"/>
+<layer number="48" name="Document" color="7" fill="1" visible="no" active="yes"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="no" active="yes"/>
+<layer number="50" name="dxf" color="7" fill="1" visible="no" active="yes"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="no" active="yes"/>
+<layer number="91" name="Nets" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="92" name="Busses" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="93" name="Pins" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="94" name="Symbols" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="95" name="Names" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="96" name="Values" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="2" name="Route2" color="16" fill="1" visible="no" active="no"/>
+<layer number="15" name="Route15" color="23" fill="1" visible="no" active="no"/>
+<layer number="3" name="Route3" color="17" fill="1" visible="no" active="no"/>
+<layer number="4" name="Route4" color="18" fill="1" visible="no" active="no"/>
+<layer number="5" name="Route5" color="19" fill="1" visible="no" active="no"/>
+<layer number="6" name="Route6" color="25" fill="1" visible="no" active="no"/>
+<layer number="7" name="Route7" color="26" fill="1" visible="no" active="no"/>
+<layer number="8" name="Route8" color="27" fill="1" visible="no" active="no"/>
+<layer number="9" name="Route9" color="28" fill="1" visible="no" active="no"/>
+<layer number="10" name="Route10" color="29" fill="1" visible="no" active="no"/>
+<layer number="11" name="Route11" color="30" fill="1" visible="no" active="no"/>
+<layer number="12" name="Route12" color="20" fill="1" visible="no" active="no"/>
+<layer number="13" name="Route13" color="21" fill="1" visible="no" active="no"/>
+<layer number="14" name="Route14" color="22" fill="1" visible="no" active="no"/>
+<layer number="53" name="tGND_GNDA" color="7" fill="9" visible="no" active="no"/>
+<layer number="54" name="bGND_GNDA" color="7" fill="9" visible="no" active="no"/>
+<layer number="56" name="wert" color="7" fill="1" visible="no" active="no"/>
+<layer number="57" name="tCAD" color="7" fill="1" visible="no" active="no"/>
+<layer number="58" name="bCAD" color="7" fill="1" visible="no" active="no"/>
+<layer number="59" name="tCarbon" color="7" fill="1" visible="no" active="no"/>
+<layer number="60" name="bCarbon" color="7" fill="1" visible="no" active="no"/>
+<layer number="88" name="SimResults" color="9" fill="1" visible="no" active="no"/>
+<layer number="89" name="SimProbes" color="9" fill="1" visible="no" active="no"/>
+<layer number="90" name="Modules" color="5" fill="1" visible="yes" active="yes"/>
+<layer number="97" name="Info" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="98" name="Guide" color="6" fill="1" visible="yes" active="yes"/>
+<layer number="99" name="SpiceOrder" color="7" fill="1" visible="no" active="no"/>
+<layer number="100" name="Muster" color="7" fill="1" visible="no" active="no"/>
+<layer number="101" name="Patch_Top" color="7" fill="7" visible="no" active="no"/>
+<layer number="102" name="Vscore" color="7" fill="1" visible="no" active="no"/>
+<layer number="103" name="tMap" color="7" fill="1" visible="no" active="no"/>
+<layer number="104" name="Name" color="7" fill="1" visible="no" active="no"/>
+<layer number="105" name="tPlate" color="7" fill="1" visible="no" active="no"/>
+<layer number="106" name="bPlate" color="7" fill="1" visible="no" active="no"/>
+<layer number="107" name="Crop" color="7" fill="1" visible="no" active="no"/>
+<layer number="108" name="tplace-old" color="7" fill="1" visible="no" active="no"/>
+<layer number="109" name="ref-old" color="7" fill="1" visible="no" active="no"/>
+<layer number="110" name="fp0" color="7" fill="1" visible="no" active="no"/>
+<layer number="111" name="LPC17xx" color="7" fill="1" visible="no" active="no"/>
+<layer number="112" name="tSilk" color="7" fill="1" visible="no" active="no"/>
+<layer number="113" name="IDFDebug" color="7" fill="1" visible="no" active="no"/>
+<layer number="114" name="Badge_Outline" color="7" fill="1" visible="no" active="no"/>
+<layer number="115" name="ReferenceISLANDS" color="7" fill="1" visible="no" active="no"/>
+<layer number="116" name="Patch_BOT" color="7" fill="4" visible="no" active="no"/>
+<layer number="117" name="PM_Ref" color="7" fill="1" visible="no" active="no"/>
+<layer number="118" name="Rect_Pads" color="7" fill="1" visible="no" active="no"/>
+<layer number="119" name="PF_Ref" color="7" fill="1" visible="no" active="no"/>
+<layer number="120" name="WFL_Ref" color="7" fill="1" visible="no" active="no"/>
+<layer number="121" name="_tsilk" color="7" fill="1" visible="no" active="no"/>
+<layer number="122" name="_bsilk" color="7" fill="1" visible="no" active="no"/>
+<layer number="123" name="tTestmark" color="7" fill="1" visible="no" active="no"/>
+<layer number="124" name="bTestmark" color="7" fill="1" visible="no" active="no"/>
+<layer number="125" name="_tNames" color="7" fill="1" visible="no" active="no"/>
+<layer number="126" name="_bNames" color="7" fill="1" visible="no" active="no"/>
+<layer number="127" name="_tValues" color="7" fill="1" visible="no" active="no"/>
+<layer number="128" name="_bValues" color="7" fill="1" visible="no" active="no"/>
+<layer number="129" name="Mask" color="7" fill="1" visible="no" active="no"/>
+<layer number="130" name="SMDSTROOK" color="7" fill="1" visible="no" active="no"/>
+<layer number="131" name="tAdjust" color="7" fill="1" visible="no" active="no"/>
+<layer number="132" name="bAdjust" color="7" fill="1" visible="no" active="no"/>
+<layer number="133" name="bottom_silk" color="7" fill="1" visible="no" active="no"/>
+<layer number="134" name="silk_top" color="7" fill="1" visible="no" active="no"/>
+<layer number="135" name="silk_bottom" color="7" fill="1" visible="no" active="no"/>
+<layer number="136" name="silktop" color="7" fill="1" visible="no" active="no"/>
+<layer number="137" name="silkbottom" color="7" fill="1" visible="no" active="no"/>
+<layer number="138" name="EEE" color="7" fill="1" visible="no" active="no"/>
+<layer number="139" name="_tKeepout" color="7" fill="1" visible="no" active="no"/>
+<layer number="140" name="mbKeepout" color="7" fill="1" visible="no" active="no"/>
+<layer number="141" name="ASSEMBLY_TOP" color="7" fill="1" visible="no" active="no"/>
+<layer number="142" name="mbRestrict" color="7" fill="1" visible="no" active="no"/>
+<layer number="143" name="PLACE_BOUND_TOP" color="7" fill="1" visible="no" active="no"/>
+<layer number="144" name="Drill_legend" color="7" fill="1" visible="no" active="no"/>
+<layer number="145" name="DrillLegend_01-16" color="7" fill="1" visible="no" active="no"/>
+<layer number="146" name="DrillLegend_01-20" color="7" fill="1" visible="no" active="no"/>
+<layer number="147" name="PIN_NUMBER" color="7" fill="1" visible="no" active="no"/>
+<layer number="148" name="DrillLegend_01-20" color="7" fill="1" visible="no" active="no"/>
+<layer number="149" name="DrillLegend_02-15" color="7" fill="1" visible="no" active="no"/>
+<layer number="150" name="Notes" color="7" fill="1" visible="no" active="no"/>
+<layer number="151" name="HeatSink" color="7" fill="1" visible="no" active="no"/>
+<layer number="152" name="_bDocu" color="7" fill="1" visible="no" active="no"/>
+<layer number="153" name="FabDoc1" color="7" fill="1" visible="no" active="no"/>
+<layer number="154" name="FabDoc2" color="7" fill="1" visible="no" active="no"/>
+<layer number="155" name="FabDoc3" color="7" fill="15" visible="no" active="no"/>
+<layer number="156" name="gesam-Maß" color="7" fill="1" visible="no" active="no"/>
+<layer number="157" name="FaceMchng" color="7" fill="1" visible="no" active="no"/>
+<layer number="158" name="FaceMMeas" color="7" fill="1" visible="no" active="no"/>
+<layer number="159" name="Geh-Bear2" color="7" fill="1" visible="no" active="no"/>
+<layer number="160" name="Topologie" color="7" fill="1" visible="no" active="no"/>
+<layer number="161" name="tomplace2" color="7" fill="1" visible="no" active="no"/>
+<layer number="166" name="AntennaArea" color="7" fill="1" visible="no" active="no"/>
+<layer number="168" name="4mmHeightArea" color="7" fill="1" visible="no" active="no"/>
+<layer number="191" name="mNets" color="7" fill="1" visible="no" active="no"/>
+<layer number="192" name="mBusses" color="7" fill="1" visible="no" active="no"/>
+<layer number="193" name="mPins" color="7" fill="1" visible="no" active="no"/>
+<layer number="194" name="mSymbols" color="7" fill="1" visible="no" active="no"/>
+<layer number="195" name="mNames" color="7" fill="1" visible="no" active="no"/>
+<layer number="196" name="mValues" color="7" fill="1" visible="no" active="no"/>
+<layer number="199" name="Contour" color="7" fill="1" visible="no" active="no"/>
+<layer number="200" name="200bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="201" name="201bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="202" name="202bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="203" name="203bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="204" name="204bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="205" name="205bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="206" name="206bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="207" name="207bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="208" name="208bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="209" name="209bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="210" name="210bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="211" name="211bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="212" name="212bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="213" name="213bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="214" name="214bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="215" name="215bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="216" name="216bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="217" name="217bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="218" name="218bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="219" name="219bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="220" name="220bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="221" name="221bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="222" name="222bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="223" name="223bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="224" name="224bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="225" name="225bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="226" name="226bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="227" name="227bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="228" name="228bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="229" name="229bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="230" name="230bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="231" name="231bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="232" name="Eagle3D_PG2" color="7" fill="1" visible="no" active="no"/>
+<layer number="233" name="Eagle3D_PG3" color="7" fill="1" visible="no" active="no"/>
+<layer number="248" name="Housing" color="7" fill="1" visible="no" active="no"/>
+<layer number="249" name="Edge" color="7" fill="1" visible="no" active="no"/>
+<layer number="250" name="Descript" color="7" fill="1" visible="no" active="no"/>
+<layer number="251" name="SMDround" color="7" fill="11" visible="no" active="no"/>
+<layer number="252" name="BR-BS" color="7" fill="1" visible="no" active="no"/>
+<layer number="253" name="Extra" color="7" fill="1" visible="no" active="no"/>
+<layer number="254" name="cooling" color="7" fill="1" visible="no" active="no"/>
+<layer number="255" name="routoute" color="7" fill="1" visible="no" active="no"/>
+</layers>
+<library>
+<description>&lt;b&gt;Arduino UNO Q daughter boards&lt;/b&gt; (R.O.A.R. / TSSFAA)&lt;p&gt;Top shields (UNO headers + JSPI) and bottom carriers (JMEDIA/JMISC high-speed connectors). Frame: UNO Q top view, origin at the lower-left corner (USB-C edge); place packages at (0,0) R0. Generated by gen_unoq_lbr.py.&lt;/p&gt;</description>
+<packages>
+<package name="UNOQ_SHIELD_TOP">
+<description>&lt;b&gt;UNO Q top shield&lt;/b&gt; - JDIGITAL (10+8), JANALOG (8+6), JSPI 2x3, 4x 3.2 mm UNO holes. Place at (0,0), R0, top view; origin = UNO Q lower-left corner (USB-C edge). Sources: Arduino ABX00162-ABX00173 datasheet rev15 (pin maps, mechanical), ASX00085 UNO Breakout Carrier datasheet + full pinout (connector positions, pin 1), Samtec FTSH-1xx-xx-xxx-DV footprint print.</description>
+<pad name="JD1" x="63.5" y="50.8" drill="1.016" diameter="1.8796" shape="square"/>
+<pad name="JD2" x="60.96" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD3" x="58.42" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD4" x="55.88" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD5" x="53.34" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD6" x="50.8" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD7" x="48.26" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD8" x="45.72" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD9" x="41.656" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD10" x="39.116" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD11" x="36.576" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD12" x="34.036" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD13" x="31.496" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD14" x="28.956" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD15" x="26.416" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD16" x="23.876" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD17" x="21.336" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD18" x="18.796" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JA1" x="27.94" y="2.54" drill="1.016" diameter="1.8796" shape="square"/>
+<pad name="JA2" x="30.48" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA3" x="33.02" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA4" x="35.56" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA5" x="38.1" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA6" x="40.64" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA7" x="43.18" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA8" x="45.72" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA9" x="50.8" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA10" x="53.34" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA11" x="55.88" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA12" x="58.42" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA13" x="60.96" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA14" x="63.5" y="2.54" drill="1.016" diameter="1.8796"/>
+<wire x1="44.45" y1="49.53" x2="64.77" y2="49.53" width="0.2" layer="21"/>
+<wire x1="64.77" y1="49.53" x2="64.77" y2="52.07" width="0.2" layer="21"/>
+<wire x1="64.77" y1="52.07" x2="44.45" y2="52.07" width="0.2" layer="21"/>
+<wire x1="44.45" y1="52.07" x2="44.45" y2="49.53" width="0.2" layer="21"/>
+<wire x1="17.526" y1="49.53" x2="42.926" y2="49.53" width="0.2" layer="21"/>
+<wire x1="42.926" y1="49.53" x2="42.926" y2="52.07" width="0.2" layer="21"/>
+<wire x1="42.926" y1="52.07" x2="17.526" y2="52.07" width="0.2" layer="21"/>
+<wire x1="17.526" y1="52.07" x2="17.526" y2="49.53" width="0.2" layer="21"/>
+<wire x1="26.67" y1="1.27" x2="46.99" y2="1.27" width="0.2" layer="21"/>
+<wire x1="46.99" y1="1.27" x2="46.99" y2="3.81" width="0.2" layer="21"/>
+<wire x1="46.99" y1="3.81" x2="26.67" y2="3.81" width="0.2" layer="21"/>
+<wire x1="26.67" y1="3.81" x2="26.67" y2="1.27" width="0.2" layer="21"/>
+<wire x1="49.53" y1="1.27" x2="64.77" y2="1.27" width="0.2" layer="21"/>
+<wire x1="64.77" y1="1.27" x2="64.77" y2="3.81" width="0.2" layer="21"/>
+<wire x1="64.77" y1="3.81" x2="49.53" y2="3.81" width="0.2" layer="21"/>
+<wire x1="49.53" y1="3.81" x2="49.53" y2="1.27" width="0.2" layer="21"/>
+<text x="63.5" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D0/RX</text>
+<text x="60.96" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D1/TX</text>
+<text x="58.42" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D2</text>
+<text x="55.88" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D3</text>
+<text x="53.34" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D4/CAN_TX</text>
+<text x="50.8" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D5/CAN_RX</text>
+<text x="48.26" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D6</text>
+<text x="45.72" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D7</text>
+<text x="41.656" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D8</text>
+<text x="39.116" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D9</text>
+<text x="36.576" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D10/SS</text>
+<text x="34.036" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D11/MOSI</text>
+<text x="31.496" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D12/MISO</text>
+<text x="28.956" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D13/SCK</text>
+<text x="26.416" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">GND</text>
+<text x="23.876" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">AREF</text>
+<text x="21.336" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D20/SDA</text>
+<text x="18.796" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D21/SCL</text>
+<text x="27.94" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">BOOT</text>
+<text x="30.48" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">IOREF</text>
+<text x="33.02" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">RESET</text>
+<text x="35.56" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">+3V3</text>
+<text x="38.1" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">+5V</text>
+<text x="40.64" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">GND</text>
+<text x="43.18" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">GND</text>
+<text x="45.72" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">VIN</text>
+<text x="50.8" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A0</text>
+<text x="53.34" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A1</text>
+<text x="55.88" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A2</text>
+<text x="58.42" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A3</text>
+<text x="60.96" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A4/SDA3</text>
+<text x="63.5" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A5/SCL3</text>
+<text x="40" y="40" size="1" layer="51" align="center">JDIGITAL</text>
+<text x="40" y="13.5" size="1" layer="51" align="center">JANALOG</text>
+<pad name="SPI1" x="63.627" y="30.48" drill="1.016" diameter="1.8796" shape="square"/>
+<pad name="SPI2" x="66.167" y="30.48" drill="1.016" diameter="1.8796"/>
+<pad name="SPI3" x="63.627" y="27.94" drill="1.016" diameter="1.8796"/>
+<pad name="SPI4" x="66.167" y="27.94" drill="1.016" diameter="1.8796"/>
+<pad name="SPI5" x="63.627" y="25.4" drill="1.016" diameter="1.8796"/>
+<pad name="SPI6" x="66.167" y="25.4" drill="1.016" diameter="1.8796"/>
+<wire x1="62.357" y1="24.13" x2="67.437" y2="24.13" width="0.2" layer="21"/>
+<wire x1="67.437" y1="24.13" x2="67.437" y2="31.75" width="0.2" layer="21"/>
+<wire x1="67.437" y1="31.75" x2="62.357" y2="31.75" width="0.2" layer="21"/>
+<wire x1="62.357" y1="31.75" x2="62.357" y2="24.13" width="0.2" layer="21"/>
+<circle x="61.7" y="30.48" radius="0.25" width="0.5" layer="21"/>
+<text x="64.9" y="32.3" size="0.8" layer="51" align="center">JSPI</text>
+<hole x="13.97" y="2.54" drill="3.2"/>
+<circle x="13.97" y="2.54" radius="3" width="0" layer="39"/>
+<circle x="13.97" y="2.54" radius="3" width="0" layer="40"/>
+<hole x="15.24" y="50.8" drill="3.2"/>
+<circle x="15.24" y="50.8" radius="3" width="0" layer="39"/>
+<circle x="15.24" y="50.8" radius="3" width="0" layer="40"/>
+<hole x="66.04" y="7.62" drill="3.2"/>
+<circle x="66.04" y="7.62" radius="3" width="0" layer="39"/>
+<circle x="66.04" y="7.62" radius="3" width="0" layer="40"/>
+<hole x="66.04" y="35.56" drill="3.2"/>
+<circle x="66.04" y="35.56" radius="3" width="0" layer="39"/>
+<circle x="66.04" y="35.56" radius="3" width="0" layer="40"/>
+<wire x1="0" y1="0" x2="64.98" y2="0" width="0.2" layer="51"/>
+<wire x1="64.98" y1="0" x2="68.58" y2="3.6" width="0.2" layer="51"/>
+<wire x1="68.58" y1="3.6" x2="68.58" y2="49.74" width="0.2" layer="51"/>
+<wire x1="68.58" y1="49.74" x2="64.98" y2="53.34" width="0.2" layer="51"/>
+<wire x1="64.98" y1="53.34" x2="0" y2="53.34" width="0.2" layer="51"/>
+<wire x1="0" y1="53.34" x2="0" y2="0" width="0.2" layer="51"/>
+<text x="1" y="50.84" size="1" layer="51">UNO Q outline (ref.)</text>
+<text x="0.5" y="26.67" size="1" layer="51" rot="R90" align="center">USB-C</text>
+<text x="2" y="44" size="1.27" layer="25">&gt;NAME</text>
+<text x="2" y="42" size="1.27" layer="27">&gt;VALUE</text>
+</package>
+<package name="UNOQ_SHIELD_TOP_NOHOLES">
+<description>&lt;b&gt;UNO Q top shield&lt;/b&gt;, no mounting holes. Sources: Arduino ABX00162-ABX00173 datasheet rev15 (pin maps, mechanical), ASX00085 UNO Breakout Carrier datasheet + full pinout (connector positions, pin 1), Samtec FTSH-1xx-xx-xxx-DV footprint print.</description>
+<pad name="JD1" x="63.5" y="50.8" drill="1.016" diameter="1.8796" shape="square"/>
+<pad name="JD2" x="60.96" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD3" x="58.42" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD4" x="55.88" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD5" x="53.34" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD6" x="50.8" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD7" x="48.26" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD8" x="45.72" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD9" x="41.656" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD10" x="39.116" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD11" x="36.576" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD12" x="34.036" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD13" x="31.496" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD14" x="28.956" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD15" x="26.416" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD16" x="23.876" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD17" x="21.336" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD18" x="18.796" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JA1" x="27.94" y="2.54" drill="1.016" diameter="1.8796" shape="square"/>
+<pad name="JA2" x="30.48" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA3" x="33.02" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA4" x="35.56" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA5" x="38.1" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA6" x="40.64" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA7" x="43.18" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA8" x="45.72" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA9" x="50.8" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA10" x="53.34" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA11" x="55.88" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA12" x="58.42" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA13" x="60.96" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA14" x="63.5" y="2.54" drill="1.016" diameter="1.8796"/>
+<wire x1="44.45" y1="49.53" x2="64.77" y2="49.53" width="0.2" layer="21"/>
+<wire x1="64.77" y1="49.53" x2="64.77" y2="52.07" width="0.2" layer="21"/>
+<wire x1="64.77" y1="52.07" x2="44.45" y2="52.07" width="0.2" layer="21"/>
+<wire x1="44.45" y1="52.07" x2="44.45" y2="49.53" width="0.2" layer="21"/>
+<wire x1="17.526" y1="49.53" x2="42.926" y2="49.53" width="0.2" layer="21"/>
+<wire x1="42.926" y1="49.53" x2="42.926" y2="52.07" width="0.2" layer="21"/>
+<wire x1="42.926" y1="52.07" x2="17.526" y2="52.07" width="0.2" layer="21"/>
+<wire x1="17.526" y1="52.07" x2="17.526" y2="49.53" width="0.2" layer="21"/>
+<wire x1="26.67" y1="1.27" x2="46.99" y2="1.27" width="0.2" layer="21"/>
+<wire x1="46.99" y1="1.27" x2="46.99" y2="3.81" width="0.2" layer="21"/>
+<wire x1="46.99" y1="3.81" x2="26.67" y2="3.81" width="0.2" layer="21"/>
+<wire x1="26.67" y1="3.81" x2="26.67" y2="1.27" width="0.2" layer="21"/>
+<wire x1="49.53" y1="1.27" x2="64.77" y2="1.27" width="0.2" layer="21"/>
+<wire x1="64.77" y1="1.27" x2="64.77" y2="3.81" width="0.2" layer="21"/>
+<wire x1="64.77" y1="3.81" x2="49.53" y2="3.81" width="0.2" layer="21"/>
+<wire x1="49.53" y1="3.81" x2="49.53" y2="1.27" width="0.2" layer="21"/>
+<text x="63.5" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D0/RX</text>
+<text x="60.96" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D1/TX</text>
+<text x="58.42" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D2</text>
+<text x="55.88" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D3</text>
+<text x="53.34" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D4/CAN_TX</text>
+<text x="50.8" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D5/CAN_RX</text>
+<text x="48.26" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D6</text>
+<text x="45.72" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D7</text>
+<text x="41.656" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D8</text>
+<text x="39.116" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D9</text>
+<text x="36.576" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D10/SS</text>
+<text x="34.036" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D11/MOSI</text>
+<text x="31.496" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D12/MISO</text>
+<text x="28.956" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D13/SCK</text>
+<text x="26.416" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">GND</text>
+<text x="23.876" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">AREF</text>
+<text x="21.336" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D20/SDA</text>
+<text x="18.796" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D21/SCL</text>
+<text x="27.94" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">BOOT</text>
+<text x="30.48" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">IOREF</text>
+<text x="33.02" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">RESET</text>
+<text x="35.56" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">+3V3</text>
+<text x="38.1" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">+5V</text>
+<text x="40.64" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">GND</text>
+<text x="43.18" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">GND</text>
+<text x="45.72" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">VIN</text>
+<text x="50.8" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A0</text>
+<text x="53.34" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A1</text>
+<text x="55.88" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A2</text>
+<text x="58.42" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A3</text>
+<text x="60.96" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A4/SDA3</text>
+<text x="63.5" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A5/SCL3</text>
+<text x="40" y="40" size="1" layer="51" align="center">JDIGITAL</text>
+<text x="40" y="13.5" size="1" layer="51" align="center">JANALOG</text>
+<pad name="SPI1" x="63.627" y="30.48" drill="1.016" diameter="1.8796" shape="square"/>
+<pad name="SPI2" x="66.167" y="30.48" drill="1.016" diameter="1.8796"/>
+<pad name="SPI3" x="63.627" y="27.94" drill="1.016" diameter="1.8796"/>
+<pad name="SPI4" x="66.167" y="27.94" drill="1.016" diameter="1.8796"/>
+<pad name="SPI5" x="63.627" y="25.4" drill="1.016" diameter="1.8796"/>
+<pad name="SPI6" x="66.167" y="25.4" drill="1.016" diameter="1.8796"/>
+<wire x1="62.357" y1="24.13" x2="67.437" y2="24.13" width="0.2" layer="21"/>
+<wire x1="67.437" y1="24.13" x2="67.437" y2="31.75" width="0.2" layer="21"/>
+<wire x1="67.437" y1="31.75" x2="62.357" y2="31.75" width="0.2" layer="21"/>
+<wire x1="62.357" y1="31.75" x2="62.357" y2="24.13" width="0.2" layer="21"/>
+<circle x="61.7" y="30.48" radius="0.25" width="0.5" layer="21"/>
+<text x="64.9" y="32.3" size="0.8" layer="51" align="center">JSPI</text>
+<wire x1="0" y1="0" x2="64.98" y2="0" width="0.2" layer="51"/>
+<wire x1="64.98" y1="0" x2="68.58" y2="3.6" width="0.2" layer="51"/>
+<wire x1="68.58" y1="3.6" x2="68.58" y2="49.74" width="0.2" layer="51"/>
+<wire x1="68.58" y1="49.74" x2="64.98" y2="53.34" width="0.2" layer="51"/>
+<wire x1="64.98" y1="53.34" x2="0" y2="53.34" width="0.2" layer="51"/>
+<wire x1="0" y1="53.34" x2="0" y2="0" width="0.2" layer="51"/>
+<text x="1" y="50.84" size="1" layer="51">UNO Q outline (ref.)</text>
+<text x="0.5" y="26.67" size="1" layer="51" rot="R90" align="center">USB-C</text>
+<text x="2" y="44" size="1.27" layer="25">&gt;NAME</text>
+<text x="2" y="42" size="1.27" layer="27">&gt;VALUE</text>
+</package>
+<package name="UNOQ_SHIELD_TOP_NOSPI">
+<description>&lt;b&gt;UNO Q top shield&lt;/b&gt; without JSPI, with holes. Sources: Arduino ABX00162-ABX00173 datasheet rev15 (pin maps, mechanical), ASX00085 UNO Breakout Carrier datasheet + full pinout (connector positions, pin 1), Samtec FTSH-1xx-xx-xxx-DV footprint print.</description>
+<pad name="JD1" x="63.5" y="50.8" drill="1.016" diameter="1.8796" shape="square"/>
+<pad name="JD2" x="60.96" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD3" x="58.42" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD4" x="55.88" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD5" x="53.34" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD6" x="50.8" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD7" x="48.26" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD8" x="45.72" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD9" x="41.656" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD10" x="39.116" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD11" x="36.576" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD12" x="34.036" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD13" x="31.496" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD14" x="28.956" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD15" x="26.416" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD16" x="23.876" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD17" x="21.336" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JD18" x="18.796" y="50.8" drill="1.016" diameter="1.8796"/>
+<pad name="JA1" x="27.94" y="2.54" drill="1.016" diameter="1.8796" shape="square"/>
+<pad name="JA2" x="30.48" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA3" x="33.02" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA4" x="35.56" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA5" x="38.1" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA6" x="40.64" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA7" x="43.18" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA8" x="45.72" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA9" x="50.8" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA10" x="53.34" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA11" x="55.88" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA12" x="58.42" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA13" x="60.96" y="2.54" drill="1.016" diameter="1.8796"/>
+<pad name="JA14" x="63.5" y="2.54" drill="1.016" diameter="1.8796"/>
+<wire x1="44.45" y1="49.53" x2="64.77" y2="49.53" width="0.2" layer="21"/>
+<wire x1="64.77" y1="49.53" x2="64.77" y2="52.07" width="0.2" layer="21"/>
+<wire x1="64.77" y1="52.07" x2="44.45" y2="52.07" width="0.2" layer="21"/>
+<wire x1="44.45" y1="52.07" x2="44.45" y2="49.53" width="0.2" layer="21"/>
+<wire x1="17.526" y1="49.53" x2="42.926" y2="49.53" width="0.2" layer="21"/>
+<wire x1="42.926" y1="49.53" x2="42.926" y2="52.07" width="0.2" layer="21"/>
+<wire x1="42.926" y1="52.07" x2="17.526" y2="52.07" width="0.2" layer="21"/>
+<wire x1="17.526" y1="52.07" x2="17.526" y2="49.53" width="0.2" layer="21"/>
+<wire x1="26.67" y1="1.27" x2="46.99" y2="1.27" width="0.2" layer="21"/>
+<wire x1="46.99" y1="1.27" x2="46.99" y2="3.81" width="0.2" layer="21"/>
+<wire x1="46.99" y1="3.81" x2="26.67" y2="3.81" width="0.2" layer="21"/>
+<wire x1="26.67" y1="3.81" x2="26.67" y2="1.27" width="0.2" layer="21"/>
+<wire x1="49.53" y1="1.27" x2="64.77" y2="1.27" width="0.2" layer="21"/>
+<wire x1="64.77" y1="1.27" x2="64.77" y2="3.81" width="0.2" layer="21"/>
+<wire x1="64.77" y1="3.81" x2="49.53" y2="3.81" width="0.2" layer="21"/>
+<wire x1="49.53" y1="3.81" x2="49.53" y2="1.27" width="0.2" layer="21"/>
+<text x="63.5" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D0/RX</text>
+<text x="60.96" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D1/TX</text>
+<text x="58.42" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D2</text>
+<text x="55.88" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D3</text>
+<text x="53.34" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D4/CAN_TX</text>
+<text x="50.8" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D5/CAN_RX</text>
+<text x="48.26" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D6</text>
+<text x="45.72" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D7</text>
+<text x="41.656" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D8</text>
+<text x="39.116" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D9</text>
+<text x="36.576" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D10/SS</text>
+<text x="34.036" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D11/MOSI</text>
+<text x="31.496" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D12/MISO</text>
+<text x="28.956" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D13/SCK</text>
+<text x="26.416" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">GND</text>
+<text x="23.876" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">AREF</text>
+<text x="21.336" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D20/SDA</text>
+<text x="18.796" y="48.6" size="0.7" layer="51" rot="R90" align="center-right">D21/SCL</text>
+<text x="27.94" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">BOOT</text>
+<text x="30.48" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">IOREF</text>
+<text x="33.02" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">RESET</text>
+<text x="35.56" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">+3V3</text>
+<text x="38.1" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">+5V</text>
+<text x="40.64" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">GND</text>
+<text x="43.18" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">GND</text>
+<text x="45.72" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">VIN</text>
+<text x="50.8" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A0</text>
+<text x="53.34" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A1</text>
+<text x="55.88" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A2</text>
+<text x="58.42" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A3</text>
+<text x="60.96" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A4/SDA3</text>
+<text x="63.5" y="4.75" size="0.7" layer="51" rot="R90" align="center-left">A5/SCL3</text>
+<text x="40" y="40" size="1" layer="51" align="center">JDIGITAL</text>
+<text x="40" y="13.5" size="1" layer="51" align="center">JANALOG</text>
+<hole x="13.97" y="2.54" drill="3.2"/>
+<circle x="13.97" y="2.54" radius="3" width="0" layer="39"/>
+<circle x="13.97" y="2.54" radius="3" width="0" layer="40"/>
+<hole x="15.24" y="50.8" drill="3.2"/>
+<circle x="15.24" y="50.8" radius="3" width="0" layer="39"/>
+<circle x="15.24" y="50.8" radius="3" width="0" layer="40"/>
+<hole x="66.04" y="7.62" drill="3.2"/>
+<circle x="66.04" y="7.62" radius="3" width="0" layer="39"/>
+<circle x="66.04" y="7.62" radius="3" width="0" layer="40"/>
+<hole x="66.04" y="35.56" drill="3.2"/>
+<circle x="66.04" y="35.56" radius="3" width="0" layer="39"/>
+<circle x="66.04" y="35.56" radius="3" width="0" layer="40"/>
+<wire x1="0" y1="0" x2="64.98" y2="0" width="0.2" layer="51"/>
+<wire x1="64.98" y1="0" x2="68.58" y2="3.6" width="0.2" layer="51"/>
+<wire x1="68.58" y1="3.6" x2="68.58" y2="49.74" width="0.2" layer="51"/>
+<wire x1="68.58" y1="49.74" x2="64.98" y2="53.34" width="0.2" layer="51"/>
+<wire x1="64.98" y1="53.34" x2="0" y2="53.34" width="0.2" layer="51"/>
+<wire x1="0" y1="53.34" x2="0" y2="0" width="0.2" layer="51"/>
+<text x="1" y="50.84" size="1" layer="51">UNO Q outline (ref.)</text>
+<text x="0.5" y="26.67" size="1" layer="51" rot="R90" align="center">USB-C</text>
+<text x="2" y="44" size="1.27" layer="25">&gt;NAME</text>
+<text x="2" y="42" size="1.27" layer="27">&gt;VALUE</text>
+</package>
+<package name="UNOQ_CARRIER_BOTTOM">
+<description>&lt;b&gt;UNO Q bottom carrier&lt;/b&gt; - JMEDIA + JMISC, Samtec FTSH-130-01-L-DV-P (2x30, 1.27 mm, SMT, male) on the carrier TOP side, mating the FLE-130 sockets on the UNO Q bottom. 4x 3.2 mm UNO holes. Place at (0,0), R0 on the carrier top; origin = UNO Q lower-left corner (USB-C edge). JMEDIA centre (11.685, 26.67), JMISC centre (58.545, 26.67). Pin 1 at +y end, odd row +x. Sources: Arduino ABX00162-ABX00173 datasheet rev15 (pin maps, mechanical), ASX00085 UNO Breakout Carrier datasheet + full pinout (connector positions, pin 1), Samtec FTSH-1xx-xx-xxx-DV footprint print.</description>
+<smd name="ME1" x="13.72" y="45.085" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME2" x="9.65" y="45.085" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME3" x="13.72" y="43.815" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME4" x="9.65" y="43.815" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME5" x="13.72" y="42.545" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME6" x="9.65" y="42.545" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME7" x="13.72" y="41.275" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME8" x="9.65" y="41.275" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME9" x="13.72" y="40.005" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME10" x="9.65" y="40.005" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME11" x="13.72" y="38.735" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME12" x="9.65" y="38.735" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME13" x="13.72" y="37.465" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME14" x="9.65" y="37.465" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME15" x="13.72" y="36.195" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME16" x="9.65" y="36.195" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME17" x="13.72" y="34.925" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME18" x="9.65" y="34.925" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME19" x="13.72" y="33.655" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME20" x="9.65" y="33.655" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME21" x="13.72" y="32.385" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME22" x="9.65" y="32.385" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME23" x="13.72" y="31.115" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME24" x="9.65" y="31.115" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME25" x="13.72" y="29.845" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME26" x="9.65" y="29.845" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME27" x="13.72" y="28.575" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME28" x="9.65" y="28.575" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME29" x="13.72" y="27.305" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME30" x="9.65" y="27.305" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME31" x="13.72" y="26.035" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME32" x="9.65" y="26.035" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME33" x="13.72" y="24.765" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME34" x="9.65" y="24.765" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME35" x="13.72" y="23.495" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME36" x="9.65" y="23.495" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME37" x="13.72" y="22.225" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME38" x="9.65" y="22.225" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME39" x="13.72" y="20.955" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME40" x="9.65" y="20.955" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME41" x="13.72" y="19.685" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME42" x="9.65" y="19.685" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME43" x="13.72" y="18.415" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME44" x="9.65" y="18.415" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME45" x="13.72" y="17.145" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME46" x="9.65" y="17.145" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME47" x="13.72" y="15.875" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME48" x="9.65" y="15.875" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME49" x="13.72" y="14.605" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME50" x="9.65" y="14.605" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME51" x="13.72" y="13.335" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME52" x="9.65" y="13.335" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME53" x="13.72" y="12.065" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME54" x="9.65" y="12.065" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME55" x="13.72" y="10.795" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME56" x="9.65" y="10.795" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME57" x="13.72" y="9.525" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME58" x="9.65" y="9.525" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME59" x="13.72" y="8.255" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME60" x="9.65" y="8.255" dx="2.79" dy="0.74" layer="1"/>
+<wire x1="7.935" y1="7.17" x2="9.135" y2="7.17" width="0.15" layer="21"/>
+<wire x1="7.935" y1="7.17" x2="7.935" y2="8.37" width="0.15" layer="21"/>
+<wire x1="7.935" y1="46.17" x2="9.135" y2="46.17" width="0.15" layer="21"/>
+<wire x1="7.935" y1="46.17" x2="7.935" y2="44.97" width="0.15" layer="21"/>
+<wire x1="15.435" y1="7.17" x2="14.235" y2="7.17" width="0.15" layer="21"/>
+<wire x1="15.435" y1="7.17" x2="15.435" y2="8.37" width="0.15" layer="21"/>
+<wire x1="15.435" y1="46.17" x2="14.235" y2="46.17" width="0.15" layer="21"/>
+<wire x1="15.435" y1="46.17" x2="15.435" y2="44.97" width="0.15" layer="21"/>
+<circle x="15.82" y="45.085" radius="0.25" width="0.5" layer="21"/>
+<text x="15.985" y="44.585" size="0.8" layer="21">1</text>
+<wire x1="9.97" y1="7.62" x2="13.4" y2="7.62" width="0.1" layer="51"/>
+<wire x1="13.4" y1="7.62" x2="13.4" y2="45.72" width="0.1" layer="51"/>
+<wire x1="13.4" y1="45.72" x2="9.97" y2="45.72" width="0.1" layer="51"/>
+<wire x1="9.97" y1="45.72" x2="9.97" y2="7.62" width="0.1" layer="51"/>
+<text x="11.685" y="6.02" size="1" layer="51" align="center">JMEDIA</text>
+<smd name="MS1" x="60.58" y="45.085" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS2" x="56.51" y="45.085" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS3" x="60.58" y="43.815" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS4" x="56.51" y="43.815" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS5" x="60.58" y="42.545" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS6" x="56.51" y="42.545" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS7" x="60.58" y="41.275" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS8" x="56.51" y="41.275" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS9" x="60.58" y="40.005" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS10" x="56.51" y="40.005" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS11" x="60.58" y="38.735" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS12" x="56.51" y="38.735" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS13" x="60.58" y="37.465" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS14" x="56.51" y="37.465" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS15" x="60.58" y="36.195" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS16" x="56.51" y="36.195" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS17" x="60.58" y="34.925" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS18" x="56.51" y="34.925" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS19" x="60.58" y="33.655" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS20" x="56.51" y="33.655" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS21" x="60.58" y="32.385" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS22" x="56.51" y="32.385" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS23" x="60.58" y="31.115" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS24" x="56.51" y="31.115" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS25" x="60.58" y="29.845" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS26" x="56.51" y="29.845" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS27" x="60.58" y="28.575" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS28" x="56.51" y="28.575" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS29" x="60.58" y="27.305" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS30" x="56.51" y="27.305" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS31" x="60.58" y="26.035" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS32" x="56.51" y="26.035" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS33" x="60.58" y="24.765" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS34" x="56.51" y="24.765" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS35" x="60.58" y="23.495" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS36" x="56.51" y="23.495" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS37" x="60.58" y="22.225" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS38" x="56.51" y="22.225" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS39" x="60.58" y="20.955" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS40" x="56.51" y="20.955" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS41" x="60.58" y="19.685" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS42" x="56.51" y="19.685" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS43" x="60.58" y="18.415" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS44" x="56.51" y="18.415" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS45" x="60.58" y="17.145" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS46" x="56.51" y="17.145" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS47" x="60.58" y="15.875" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS48" x="56.51" y="15.875" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS49" x="60.58" y="14.605" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS50" x="56.51" y="14.605" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS51" x="60.58" y="13.335" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS52" x="56.51" y="13.335" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS53" x="60.58" y="12.065" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS54" x="56.51" y="12.065" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS55" x="60.58" y="10.795" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS56" x="56.51" y="10.795" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS57" x="60.58" y="9.525" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS58" x="56.51" y="9.525" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS59" x="60.58" y="8.255" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS60" x="56.51" y="8.255" dx="2.79" dy="0.74" layer="1"/>
+<wire x1="54.795" y1="7.17" x2="55.995" y2="7.17" width="0.15" layer="21"/>
+<wire x1="54.795" y1="7.17" x2="54.795" y2="8.37" width="0.15" layer="21"/>
+<wire x1="54.795" y1="46.17" x2="55.995" y2="46.17" width="0.15" layer="21"/>
+<wire x1="54.795" y1="46.17" x2="54.795" y2="44.97" width="0.15" layer="21"/>
+<wire x1="62.295" y1="7.17" x2="61.095" y2="7.17" width="0.15" layer="21"/>
+<wire x1="62.295" y1="7.17" x2="62.295" y2="8.37" width="0.15" layer="21"/>
+<wire x1="62.295" y1="46.17" x2="61.095" y2="46.17" width="0.15" layer="21"/>
+<wire x1="62.295" y1="46.17" x2="62.295" y2="44.97" width="0.15" layer="21"/>
+<circle x="62.68" y="45.085" radius="0.25" width="0.5" layer="21"/>
+<text x="62.845" y="44.585" size="0.8" layer="21">1</text>
+<wire x1="56.83" y1="7.62" x2="60.26" y2="7.62" width="0.1" layer="51"/>
+<wire x1="60.26" y1="7.62" x2="60.26" y2="45.72" width="0.1" layer="51"/>
+<wire x1="60.26" y1="45.72" x2="56.83" y2="45.72" width="0.1" layer="51"/>
+<wire x1="56.83" y1="45.72" x2="56.83" y2="7.62" width="0.1" layer="51"/>
+<text x="58.545" y="6.02" size="1" layer="51" align="center">JMISC</text>
+<hole x="13.97" y="2.54" drill="3.2"/>
+<circle x="13.97" y="2.54" radius="3" width="0" layer="39"/>
+<circle x="13.97" y="2.54" radius="3" width="0" layer="40"/>
+<hole x="15.24" y="50.8" drill="3.2"/>
+<circle x="15.24" y="50.8" radius="3" width="0" layer="39"/>
+<circle x="15.24" y="50.8" radius="3" width="0" layer="40"/>
+<hole x="66.04" y="7.62" drill="3.2"/>
+<circle x="66.04" y="7.62" radius="3" width="0" layer="39"/>
+<circle x="66.04" y="7.62" radius="3" width="0" layer="40"/>
+<hole x="66.04" y="35.56" drill="3.2"/>
+<circle x="66.04" y="35.56" radius="3" width="0" layer="39"/>
+<circle x="66.04" y="35.56" radius="3" width="0" layer="40"/>
+<wire x1="0" y1="0" x2="64.98" y2="0" width="0.2" layer="51"/>
+<wire x1="64.98" y1="0" x2="68.58" y2="3.6" width="0.2" layer="51"/>
+<wire x1="68.58" y1="3.6" x2="68.58" y2="49.74" width="0.2" layer="51"/>
+<wire x1="68.58" y1="49.74" x2="64.98" y2="53.34" width="0.2" layer="51"/>
+<wire x1="64.98" y1="53.34" x2="0" y2="53.34" width="0.2" layer="51"/>
+<wire x1="0" y1="53.34" x2="0" y2="0" width="0.2" layer="51"/>
+<text x="1" y="50.84" size="1" layer="51">UNO Q outline (ref.)</text>
+<text x="0.5" y="26.67" size="1" layer="51" rot="R90" align="center">USB-C</text>
+<text x="20" y="44" size="1.27" layer="25">&gt;NAME</text>
+<text x="20" y="42" size="1.27" layer="27">&gt;VALUE</text>
+<text x="34.29" y="12" size="1" layer="51" align="center">UNO Q above (bottom side &lt; 2 mm)</text>
+</package>
+<package name="UNOQ_CARRIER_BOTTOM_NOHOLES">
+<description>&lt;b&gt;UNO Q bottom carrier&lt;/b&gt;, connectors only (no holes). Sources: Arduino ABX00162-ABX00173 datasheet rev15 (pin maps, mechanical), ASX00085 UNO Breakout Carrier datasheet + full pinout (connector positions, pin 1), Samtec FTSH-1xx-xx-xxx-DV footprint print.</description>
+<smd name="ME1" x="13.72" y="45.085" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME2" x="9.65" y="45.085" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME3" x="13.72" y="43.815" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME4" x="9.65" y="43.815" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME5" x="13.72" y="42.545" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME6" x="9.65" y="42.545" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME7" x="13.72" y="41.275" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME8" x="9.65" y="41.275" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME9" x="13.72" y="40.005" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME10" x="9.65" y="40.005" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME11" x="13.72" y="38.735" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME12" x="9.65" y="38.735" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME13" x="13.72" y="37.465" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME14" x="9.65" y="37.465" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME15" x="13.72" y="36.195" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME16" x="9.65" y="36.195" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME17" x="13.72" y="34.925" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME18" x="9.65" y="34.925" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME19" x="13.72" y="33.655" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME20" x="9.65" y="33.655" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME21" x="13.72" y="32.385" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME22" x="9.65" y="32.385" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME23" x="13.72" y="31.115" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME24" x="9.65" y="31.115" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME25" x="13.72" y="29.845" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME26" x="9.65" y="29.845" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME27" x="13.72" y="28.575" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME28" x="9.65" y="28.575" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME29" x="13.72" y="27.305" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME30" x="9.65" y="27.305" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME31" x="13.72" y="26.035" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME32" x="9.65" y="26.035" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME33" x="13.72" y="24.765" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME34" x="9.65" y="24.765" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME35" x="13.72" y="23.495" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME36" x="9.65" y="23.495" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME37" x="13.72" y="22.225" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME38" x="9.65" y="22.225" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME39" x="13.72" y="20.955" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME40" x="9.65" y="20.955" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME41" x="13.72" y="19.685" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME42" x="9.65" y="19.685" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME43" x="13.72" y="18.415" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME44" x="9.65" y="18.415" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME45" x="13.72" y="17.145" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME46" x="9.65" y="17.145" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME47" x="13.72" y="15.875" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME48" x="9.65" y="15.875" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME49" x="13.72" y="14.605" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME50" x="9.65" y="14.605" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME51" x="13.72" y="13.335" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME52" x="9.65" y="13.335" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME53" x="13.72" y="12.065" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME54" x="9.65" y="12.065" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME55" x="13.72" y="10.795" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME56" x="9.65" y="10.795" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME57" x="13.72" y="9.525" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME58" x="9.65" y="9.525" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME59" x="13.72" y="8.255" dx="2.79" dy="0.74" layer="1"/>
+<smd name="ME60" x="9.65" y="8.255" dx="2.79" dy="0.74" layer="1"/>
+<wire x1="7.935" y1="7.17" x2="9.135" y2="7.17" width="0.15" layer="21"/>
+<wire x1="7.935" y1="7.17" x2="7.935" y2="8.37" width="0.15" layer="21"/>
+<wire x1="7.935" y1="46.17" x2="9.135" y2="46.17" width="0.15" layer="21"/>
+<wire x1="7.935" y1="46.17" x2="7.935" y2="44.97" width="0.15" layer="21"/>
+<wire x1="15.435" y1="7.17" x2="14.235" y2="7.17" width="0.15" layer="21"/>
+<wire x1="15.435" y1="7.17" x2="15.435" y2="8.37" width="0.15" layer="21"/>
+<wire x1="15.435" y1="46.17" x2="14.235" y2="46.17" width="0.15" layer="21"/>
+<wire x1="15.435" y1="46.17" x2="15.435" y2="44.97" width="0.15" layer="21"/>
+<circle x="15.82" y="45.085" radius="0.25" width="0.5" layer="21"/>
+<text x="15.985" y="44.585" size="0.8" layer="21">1</text>
+<wire x1="9.97" y1="7.62" x2="13.4" y2="7.62" width="0.1" layer="51"/>
+<wire x1="13.4" y1="7.62" x2="13.4" y2="45.72" width="0.1" layer="51"/>
+<wire x1="13.4" y1="45.72" x2="9.97" y2="45.72" width="0.1" layer="51"/>
+<wire x1="9.97" y1="45.72" x2="9.97" y2="7.62" width="0.1" layer="51"/>
+<text x="11.685" y="6.02" size="1" layer="51" align="center">JMEDIA</text>
+<smd name="MS1" x="60.58" y="45.085" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS2" x="56.51" y="45.085" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS3" x="60.58" y="43.815" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS4" x="56.51" y="43.815" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS5" x="60.58" y="42.545" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS6" x="56.51" y="42.545" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS7" x="60.58" y="41.275" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS8" x="56.51" y="41.275" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS9" x="60.58" y="40.005" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS10" x="56.51" y="40.005" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS11" x="60.58" y="38.735" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS12" x="56.51" y="38.735" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS13" x="60.58" y="37.465" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS14" x="56.51" y="37.465" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS15" x="60.58" y="36.195" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS16" x="56.51" y="36.195" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS17" x="60.58" y="34.925" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS18" x="56.51" y="34.925" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS19" x="60.58" y="33.655" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS20" x="56.51" y="33.655" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS21" x="60.58" y="32.385" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS22" x="56.51" y="32.385" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS23" x="60.58" y="31.115" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS24" x="56.51" y="31.115" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS25" x="60.58" y="29.845" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS26" x="56.51" y="29.845" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS27" x="60.58" y="28.575" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS28" x="56.51" y="28.575" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS29" x="60.58" y="27.305" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS30" x="56.51" y="27.305" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS31" x="60.58" y="26.035" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS32" x="56.51" y="26.035" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS33" x="60.58" y="24.765" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS34" x="56.51" y="24.765" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS35" x="60.58" y="23.495" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS36" x="56.51" y="23.495" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS37" x="60.58" y="22.225" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS38" x="56.51" y="22.225" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS39" x="60.58" y="20.955" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS40" x="56.51" y="20.955" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS41" x="60.58" y="19.685" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS42" x="56.51" y="19.685" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS43" x="60.58" y="18.415" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS44" x="56.51" y="18.415" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS45" x="60.58" y="17.145" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS46" x="56.51" y="17.145" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS47" x="60.58" y="15.875" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS48" x="56.51" y="15.875" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS49" x="60.58" y="14.605" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS50" x="56.51" y="14.605" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS51" x="60.58" y="13.335" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS52" x="56.51" y="13.335" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS53" x="60.58" y="12.065" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS54" x="56.51" y="12.065" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS55" x="60.58" y="10.795" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS56" x="56.51" y="10.795" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS57" x="60.58" y="9.525" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS58" x="56.51" y="9.525" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS59" x="60.58" y="8.255" dx="2.79" dy="0.74" layer="1"/>
+<smd name="MS60" x="56.51" y="8.255" dx="2.79" dy="0.74" layer="1"/>
+<wire x1="54.795" y1="7.17" x2="55.995" y2="7.17" width="0.15" layer="21"/>
+<wire x1="54.795" y1="7.17" x2="54.795" y2="8.37" width="0.15" layer="21"/>
+<wire x1="54.795" y1="46.17" x2="55.995" y2="46.17" width="0.15" layer="21"/>
+<wire x1="54.795" y1="46.17" x2="54.795" y2="44.97" width="0.15" layer="21"/>
+<wire x1="62.295" y1="7.17" x2="61.095" y2="7.17" width="0.15" layer="21"/>
+<wire x1="62.295" y1="7.17" x2="62.295" y2="8.37" width="0.15" layer="21"/>
+<wire x1="62.295" y1="46.17" x2="61.095" y2="46.17" width="0.15" layer="21"/>
+<wire x1="62.295" y1="46.17" x2="62.295" y2="44.97" width="0.15" layer="21"/>
+<circle x="62.68" y="45.085" radius="0.25" width="0.5" layer="21"/>
+<text x="62.845" y="44.585" size="0.8" layer="21">1</text>
+<wire x1="56.83" y1="7.62" x2="60.26" y2="7.62" width="0.1" layer="51"/>
+<wire x1="60.26" y1="7.62" x2="60.26" y2="45.72" width="0.1" layer="51"/>
+<wire x1="60.26" y1="45.72" x2="56.83" y2="45.72" width="0.1" layer="51"/>
+<wire x1="56.83" y1="45.72" x2="56.83" y2="7.62" width="0.1" layer="51"/>
+<text x="58.545" y="6.02" size="1" layer="51" align="center">JMISC</text>
+<wire x1="0" y1="0" x2="64.98" y2="0" width="0.2" layer="51"/>
+<wire x1="64.98" y1="0" x2="68.58" y2="3.6" width="0.2" layer="51"/>
+<wire x1="68.58" y1="3.6" x2="68.58" y2="49.74" width="0.2" layer="51"/>
+<wire x1="68.58" y1="49.74" x2="64.98" y2="53.34" width="0.2" layer="51"/>
+<wire x1="64.98" y1="53.34" x2="0" y2="53.34" width="0.2" layer="51"/>
+<wire x1="0" y1="53.34" x2="0" y2="0" width="0.2" layer="51"/>
+<text x="1" y="50.84" size="1" layer="51">UNO Q outline (ref.)</text>
+<text x="0.5" y="26.67" size="1" layer="51" rot="R90" align="center">USB-C</text>
+<text x="20" y="44" size="1.27" layer="25">&gt;NAME</text>
+<text x="20" y="42" size="1.27" layer="27">&gt;VALUE</text>
+<text x="34.29" y="12" size="1" layer="51" align="center">UNO Q above (bottom side &lt; 2 mm)</text>
+</package>
+<package name="FTSH-130-01-DV">
+<description>&lt;b&gt;Samtec FTSH-130-01-L-DV(-P)&lt;/b&gt; 2x30 1.27 mm SMT male header. Origin = connector centre; pin 1 at +y end, odd row on +x. For the UNO Q place JMEDIA at (11.685, 26.67) and JMISC at (58.545, 26.67) in the UNO Q frame, R0, top layer. Pads 0.74 x 2.79, centres +-2.035.</description>
+<smd name="1" x="2.035" y="18.415" dx="2.79" dy="0.74" layer="1"/>
+<smd name="2" x="-2.035" y="18.415" dx="2.79" dy="0.74" layer="1"/>
+<smd name="3" x="2.035" y="17.145" dx="2.79" dy="0.74" layer="1"/>
+<smd name="4" x="-2.035" y="17.145" dx="2.79" dy="0.74" layer="1"/>
+<smd name="5" x="2.035" y="15.875" dx="2.79" dy="0.74" layer="1"/>
+<smd name="6" x="-2.035" y="15.875" dx="2.79" dy="0.74" layer="1"/>
+<smd name="7" x="2.035" y="14.605" dx="2.79" dy="0.74" layer="1"/>
+<smd name="8" x="-2.035" y="14.605" dx="2.79" dy="0.74" layer="1"/>
+<smd name="9" x="2.035" y="13.335" dx="2.79" dy="0.74" layer="1"/>
+<smd name="10" x="-2.035" y="13.335" dx="2.79" dy="0.74" layer="1"/>
+<smd name="11" x="2.035" y="12.065" dx="2.79" dy="0.74" layer="1"/>
+<smd name="12" x="-2.035" y="12.065" dx="2.79" dy="0.74" layer="1"/>
+<smd name="13" x="2.035" y="10.795" dx="2.79" dy="0.74" layer="1"/>
+<smd name="14" x="-2.035" y="10.795" dx="2.79" dy="0.74" layer="1"/>
+<smd name="15" x="2.035" y="9.525" dx="2.79" dy="0.74" layer="1"/>
+<smd name="16" x="-2.035" y="9.525" dx="2.79" dy="0.74" layer="1"/>
+<smd name="17" x="2.035" y="8.255" dx="2.79" dy="0.74" layer="1"/>
+<smd name="18" x="-2.035" y="8.255" dx="2.79" dy="0.74" layer="1"/>
+<smd name="19" x="2.035" y="6.985" dx="2.79" dy="0.74" layer="1"/>
+<smd name="20" x="-2.035" y="6.985" dx="2.79" dy="0.74" layer="1"/>
+<smd name="21" x="2.035" y="5.715" dx="2.79" dy="0.74" layer="1"/>
+<smd name="22" x="-2.035" y="5.715" dx="2.79" dy="0.74" layer="1"/>
+<smd name="23" x="2.035" y="4.445" dx="2.79" dy="0.74" layer="1"/>
+<smd name="24" x="-2.035" y="4.445" dx="2.79" dy="0.74" layer="1"/>
+<smd name="25" x="2.035" y="3.175" dx="2.79" dy="0.74" layer="1"/>
+<smd name="26" x="-2.035" y="3.175" dx="2.79" dy="0.74" layer="1"/>
+<smd name="27" x="2.035" y="1.905" dx="2.79" dy="0.74" layer="1"/>
+<smd name="28" x="-2.035" y="1.905" dx="2.79" dy="0.74" layer="1"/>
+<smd name="29" x="2.035" y="0.635" dx="2.79" dy="0.74" layer="1"/>
+<smd name="30" x="-2.035" y="0.635" dx="2.79" dy="0.74" layer="1"/>
+<smd name="31" x="2.035" y="-0.635" dx="2.79" dy="0.74" layer="1"/>
+<smd name="32" x="-2.035" y="-0.635" dx="2.79" dy="0.74" layer="1"/>
+<smd name="33" x="2.035" y="-1.905" dx="2.79" dy="0.74" layer="1"/>
+<smd name="34" x="-2.035" y="-1.905" dx="2.79" dy="0.74" layer="1"/>
+<smd name="35" x="2.035" y="-3.175" dx="2.79" dy="0.74" layer="1"/>
+<smd name="36" x="-2.035" y="-3.175" dx="2.79" dy="0.74" layer="1"/>
+<smd name="37" x="2.035" y="-4.445" dx="2.79" dy="0.74" layer="1"/>
+<smd name="38" x="-2.035" y="-4.445" dx="2.79" dy="0.74" layer="1"/>
+<smd name="39" x="2.035" y="-5.715" dx="2.79" dy="0.74" layer="1"/>
+<smd name="40" x="-2.035" y="-5.715" dx="2.79" dy="0.74" layer="1"/>
+<smd name="41" x="2.035" y="-6.985" dx="2.79" dy="0.74" layer="1"/>
+<smd name="42" x="-2.035" y="-6.985" dx="2.79" dy="0.74" layer="1"/>
+<smd name="43" x="2.035" y="-8.255" dx="2.79" dy="0.74" layer="1"/>
+<smd name="44" x="-2.035" y="-8.255" dx="2.79" dy="0.74" layer="1"/>
+<smd name="45" x="2.035" y="-9.525" dx="2.79" dy="0.74" layer="1"/>
+<smd name="46" x="-2.035" y="-9.525" dx="2.79" dy="0.74" layer="1"/>
+<smd name="47" x="2.035" y="-10.795" dx="2.79" dy="0.74" layer="1"/>
+<smd name="48" x="-2.035" y="-10.795" dx="2.79" dy="0.74" layer="1"/>
+<smd name="49" x="2.035" y="-12.065" dx="2.79" dy="0.74" layer="1"/>
+<smd name="50" x="-2.035" y="-12.065" dx="2.79" dy="0.74" layer="1"/>
+<smd name="51" x="2.035" y="-13.335" dx="2.79" dy="0.74" layer="1"/>
+<smd name="52" x="-2.035" y="-13.335" dx="2.79" dy="0.74" layer="1"/>
+<smd name="53" x="2.035" y="-14.605" dx="2.79" dy="0.74" layer="1"/>
+<smd name="54" x="-2.035" y="-14.605" dx="2.79" dy="0.74" layer="1"/>
+<smd name="55" x="2.035" y="-15.875" dx="2.79" dy="0.74" layer="1"/>
+<smd name="56" x="-2.035" y="-15.875" dx="2.79" dy="0.74" layer="1"/>
+<smd name="57" x="2.035" y="-17.145" dx="2.79" dy="0.74" layer="1"/>
+<smd name="58" x="-2.035" y="-17.145" dx="2.79" dy="0.74" layer="1"/>
+<smd name="59" x="2.035" y="-18.415" dx="2.79" dy="0.74" layer="1"/>
+<smd name="60" x="-2.035" y="-18.415" dx="2.79" dy="0.74" layer="1"/>
+<wire x1="-3.75" y1="-19.5" x2="-2.55" y2="-19.5" width="0.15" layer="21"/>
+<wire x1="-3.75" y1="-19.5" x2="-3.75" y2="-18.3" width="0.15" layer="21"/>
+<wire x1="-3.75" y1="19.5" x2="-2.55" y2="19.5" width="0.15" layer="21"/>
+<wire x1="-3.75" y1="19.5" x2="-3.75" y2="18.3" width="0.15" layer="21"/>
+<wire x1="3.75" y1="-19.5" x2="2.55" y2="-19.5" width="0.15" layer="21"/>
+<wire x1="3.75" y1="-19.5" x2="3.75" y2="-18.3" width="0.15" layer="21"/>
+<wire x1="3.75" y1="19.5" x2="2.55" y2="19.5" width="0.15" layer="21"/>
+<wire x1="3.75" y1="19.5" x2="3.75" y2="18.3" width="0.15" layer="21"/>
+<circle x="4.135" y="18.415" radius="0.25" width="0.5" layer="21"/>
+<text x="4.3" y="17.915" size="0.8" layer="21">1</text>
+<wire x1="-1.715" y1="-19.05" x2="1.715" y2="-19.05" width="0.1" layer="51"/>
+<wire x1="1.715" y1="-19.05" x2="1.715" y2="19.05" width="0.1" layer="51"/>
+<wire x1="1.715" y1="19.05" x2="-1.715" y2="19.05" width="0.1" layer="51"/>
+<wire x1="-1.715" y1="19.05" x2="-1.715" y2="-19.05" width="0.1" layer="51"/>
+<text x="-3.8" y="20.5" size="1" layer="25">&gt;NAME</text>
+<text x="-3.8" y="-21.5" size="1" layer="27">&gt;VALUE</text>
+</package>
+</packages>
+<symbols>
+<symbol name="UNOQ_JDIGITAL">
+<pin name="AREF" x="-5.08" y="-2.54" visible="pin" length="middle" direction="pas"/>
+<pin name="D0/RX" x="-5.08" y="-7.62" visible="pin" length="middle" direction="pas"/>
+<pin name="D1/TX" x="-5.08" y="-10.16" visible="pin" length="middle" direction="pas"/>
+<pin name="D2" x="-5.08" y="-12.7" visible="pin" length="middle" direction="pas"/>
+<pin name="D3" x="-5.08" y="-15.24" visible="pin" length="middle" direction="pas"/>
+<pin name="D4/CAN_TX" x="-5.08" y="-17.78" visible="pin" length="middle" direction="pas"/>
+<pin name="D5/CAN_RX" x="-5.08" y="-20.32" visible="pin" length="middle" direction="pas"/>
+<pin name="D6" x="-5.08" y="-22.86" visible="pin" length="middle" direction="pas"/>
+<pin name="D7" x="-5.08" y="-25.4" visible="pin" length="middle" direction="pas"/>
+<pin name="D8" x="-5.08" y="-27.94" visible="pin" length="middle" direction="pas"/>
+<pin name="D9" x="-5.08" y="-30.48" visible="pin" length="middle" direction="pas"/>
+<pin name="D10/SS" x="-5.08" y="-33.02" visible="pin" length="middle" direction="pas"/>
+<pin name="D11/MOSI" x="-5.08" y="-35.56" visible="pin" length="middle" direction="pas"/>
+<pin name="D12/MISO" x="-5.08" y="-38.1" visible="pin" length="middle" direction="pas"/>
+<pin name="D13/SCK" x="-5.08" y="-40.64" visible="pin" length="middle" direction="pas"/>
+<pin name="D20/SDA" x="-5.08" y="-43.18" visible="pin" length="middle" direction="pas"/>
+<pin name="D21/SCL" x="-5.08" y="-45.72" visible="pin" length="middle" direction="pas"/>
+<pin name="GND" x="-5.08" y="-50.8" visible="pin" length="middle" direction="pas"/>
+<wire x1="0" y1="0" x2="20.32" y2="0" width="0.254" layer="94"/>
+<wire x1="20.32" y1="0" x2="20.32" y2="-53.34" width="0.254" layer="94"/>
+<wire x1="20.32" y1="-53.34" x2="0" y2="-53.34" width="0.254" layer="94"/>
+<wire x1="0" y1="-53.34" x2="0" y2="0" width="0.254" layer="94"/>
+<text x="0" y="1.27" size="1.778" layer="95">&gt;NAME</text>
+<text x="0" y="-55.88" size="1.778" layer="96">&gt;VALUE</text>
+<text x="10.16" y="-52.34" size="1.27" layer="94" align="bottom-center">JDIGITAL 3.3V</text>
+</symbol>
+<symbol name="UNOQ_JANALOG">
+<pin name="VIN" x="-5.08" y="-2.54" visible="pin" length="middle" direction="pas"/>
+<pin name="+5V" x="-5.08" y="-5.08" visible="pin" length="middle" direction="pas"/>
+<pin name="+3V3" x="-5.08" y="-7.62" visible="pin" length="middle" direction="pas"/>
+<pin name="IOREF" x="-5.08" y="-10.16" visible="pin" length="middle" direction="pas"/>
+<pin name="RESET" x="-5.08" y="-15.24" visible="pin" length="middle" direction="pas"/>
+<pin name="BOOT" x="-5.08" y="-17.78" visible="pin" length="middle" direction="pas"/>
+<pin name="A0" x="-5.08" y="-22.86" visible="pin" length="middle" direction="pas"/>
+<pin name="A1" x="-5.08" y="-25.4" visible="pin" length="middle" direction="pas"/>
+<pin name="A2" x="-5.08" y="-27.94" visible="pin" length="middle" direction="pas"/>
+<pin name="A3" x="-5.08" y="-30.48" visible="pin" length="middle" direction="pas"/>
+<pin name="A4/SDA3" x="-5.08" y="-33.02" visible="pin" length="middle" direction="pas"/>
+<pin name="A5/SCL3" x="-5.08" y="-35.56" visible="pin" length="middle" direction="pas"/>
+<pin name="GND" x="-5.08" y="-40.64" visible="pin" length="middle" direction="pas"/>
+<wire x1="0" y1="0" x2="17.78" y2="0" width="0.254" layer="94"/>
+<wire x1="17.78" y1="0" x2="17.78" y2="-43.18" width="0.254" layer="94"/>
+<wire x1="17.78" y1="-43.18" x2="0" y2="-43.18" width="0.254" layer="94"/>
+<wire x1="0" y1="-43.18" x2="0" y2="0" width="0.254" layer="94"/>
+<text x="0" y="1.27" size="1.778" layer="95">&gt;NAME</text>
+<text x="0" y="-45.72" size="1.778" layer="96">&gt;VALUE</text>
+<text x="8.89" y="-42.18" size="1.27" layer="94" align="bottom-center">JANALOG</text>
+</symbol>
+<symbol name="UNOQ_JSPI">
+<pin name="+5V" x="-5.08" y="-2.54" visible="pin" length="middle" direction="pas"/>
+<pin name="MOSI" x="-5.08" y="-7.62" visible="pin" length="middle" direction="pas"/>
+<pin name="MISO" x="-5.08" y="-10.16" visible="pin" length="middle" direction="pas"/>
+<pin name="SCK" x="-5.08" y="-12.7" visible="pin" length="middle" direction="pas"/>
+<pin name="RESET" x="-5.08" y="-15.24" visible="pin" length="middle" direction="pas"/>
+<pin name="GND" x="-5.08" y="-20.32" visible="pin" length="middle" direction="pas"/>
+<wire x1="0" y1="0" x2="15.24" y2="0" width="0.254" layer="94"/>
+<wire x1="15.24" y1="0" x2="15.24" y2="-22.86" width="0.254" layer="94"/>
+<wire x1="15.24" y1="-22.86" x2="0" y2="-22.86" width="0.254" layer="94"/>
+<wire x1="0" y1="-22.86" x2="0" y2="0" width="0.254" layer="94"/>
+<text x="0" y="1.27" size="1.778" layer="95">&gt;NAME</text>
+<text x="0" y="-25.4" size="1.778" layer="96">&gt;VALUE</text>
+<text x="7.62" y="-21.86" size="1.27" layer="94" align="bottom-center">JSPI</text>
+</symbol>
+<symbol name="UNOQ_JMEDIA">
+<pin name="VIN" x="-5.08" y="-2.54" visible="pin" length="middle" direction="pas"/>
+<pin name="DSI0_CLK_P" x="-5.08" y="-7.62" visible="pin" length="middle" direction="pas"/>
+<pin name="DSI0_CLK_M" x="-5.08" y="-10.16" visible="pin" length="middle" direction="pas"/>
+<pin name="DSI0_L0_P" x="-5.08" y="-12.7" visible="pin" length="middle" direction="pas"/>
+<pin name="DSI0_L0_M" x="-5.08" y="-15.24" visible="pin" length="middle" direction="pas"/>
+<pin name="DSI0_L1_P" x="-5.08" y="-17.78" visible="pin" length="middle" direction="pas"/>
+<pin name="DSI0_L1_M" x="-5.08" y="-20.32" visible="pin" length="middle" direction="pas"/>
+<pin name="DSI0_L2_P" x="-5.08" y="-22.86" visible="pin" length="middle" direction="pas"/>
+<pin name="DSI0_L2_M" x="-5.08" y="-25.4" visible="pin" length="middle" direction="pas"/>
+<pin name="DSI0_L3_P" x="-5.08" y="-27.94" visible="pin" length="middle" direction="pas"/>
+<pin name="DSI0_L3_M" x="-5.08" y="-30.48" visible="pin" length="middle" direction="pas"/>
+<pin name="CAM_MCLK0/GPIO20" x="-5.08" y="-35.56" visible="pin" length="middle" direction="pas"/>
+<pin name="CAM_MCLK1/GPIO21" x="-5.08" y="-38.1" visible="pin" length="middle" direction="pas"/>
+<pin name="CCI_SDA0/GPIO22" x="-5.08" y="-40.64" visible="pin" length="middle" direction="pas"/>
+<pin name="CCI_SCL0/GPIO23" x="-5.08" y="-43.18" visible="pin" length="middle" direction="pas"/>
+<pin name="CCI_SDA1/GPIO29" x="-5.08" y="-45.72" visible="pin" length="middle" direction="pas"/>
+<pin name="CCI_SCL1/GPIO30" x="-5.08" y="-48.26" visible="pin" length="middle" direction="pas"/>
+<pin name="GND" x="-5.08" y="-53.34" visible="pin" length="middle" direction="pas"/>
+<pin name="+3V3" x="50.8" y="-2.54" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI0_CLK_P" x="50.8" y="-7.62" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI0_CLK_M" x="50.8" y="-10.16" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI0_LN0_P" x="50.8" y="-12.7" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI0_LN0_M" x="50.8" y="-15.24" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI0_LN1_P" x="50.8" y="-17.78" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI0_LN1_M" x="50.8" y="-20.32" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI0_LN2_P" x="50.8" y="-22.86" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI0_LN2_M" x="50.8" y="-25.4" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI0_LN3_P" x="50.8" y="-27.94" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI0_LN3_M" x="50.8" y="-30.48" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI1_CLK_P" x="50.8" y="-35.56" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI1_CLK_M" x="50.8" y="-38.1" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI1_LN0_P" x="50.8" y="-40.64" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI1_LN0_M" x="50.8" y="-43.18" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI1_LN1_P" x="50.8" y="-45.72" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI1_LN1_M" x="50.8" y="-48.26" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI1_LN2_P" x="50.8" y="-50.8" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI1_LN2_M" x="50.8" y="-53.34" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI1_LN3_P" x="50.8" y="-55.88" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="CSI1_LN3_M" x="50.8" y="-58.42" visible="pin" length="middle" direction="pas" rot="R180"/>
+<wire x1="0" y1="0" x2="45.72" y2="0" width="0.254" layer="94"/>
+<wire x1="45.72" y1="0" x2="45.72" y2="-60.96" width="0.254" layer="94"/>
+<wire x1="45.72" y1="-60.96" x2="0" y2="-60.96" width="0.254" layer="94"/>
+<wire x1="0" y1="-60.96" x2="0" y2="0" width="0.254" layer="94"/>
+<text x="0" y="1.27" size="1.778" layer="95">&gt;NAME</text>
+<text x="0" y="-63.5" size="1.778" layer="96">&gt;VALUE</text>
+<text x="22.86" y="-59.96" size="1.27" layer="94" align="bottom-center">JMEDIA 1.8V MIPI</text>
+</symbol>
+<symbol name="UNOQ_JMISC">
+<pin name="PSSI_D0/PC6" x="-5.08" y="-2.54" visible="pin" length="middle" direction="pas"/>
+<pin name="PSSI_D1/PC7" x="-5.08" y="-5.08" visible="pin" length="middle" direction="pas"/>
+<pin name="PSSI_D2/PC8" x="-5.08" y="-7.62" visible="pin" length="middle" direction="pas"/>
+<pin name="PSSI_D3/PC9" x="-5.08" y="-10.16" visible="pin" length="middle" direction="pas"/>
+<pin name="PSSI_D4/PE4" x="-5.08" y="-12.7" visible="pin" length="middle" direction="pas"/>
+<pin name="PSSI_D5/PI4" x="-5.08" y="-15.24" visible="pin" length="middle" direction="pas"/>
+<pin name="PSSI_D6/PI6" x="-5.08" y="-17.78" visible="pin" length="middle" direction="pas"/>
+<pin name="PSSI_D7/PI7" x="-5.08" y="-20.32" visible="pin" length="middle" direction="pas"/>
+<pin name="PSSI_PDCK/PD9" x="-5.08" y="-22.86" visible="pin" length="middle" direction="pas"/>
+<pin name="PSSI_RDY/PI5" x="-5.08" y="-25.4" visible="pin" length="middle" direction="pas"/>
+<pin name="PSSI_DE/PD8" x="-5.08" y="-27.94" visible="pin" length="middle" direction="pas"/>
+<pin name="I2C4_SCL/PF14" x="-5.08" y="-33.02" visible="pin" length="middle" direction="pas"/>
+<pin name="I2C4_SDA/PF15" x="-5.08" y="-35.56" visible="pin" length="middle" direction="pas"/>
+<pin name="MCO/PA8" x="-5.08" y="-38.1" visible="pin" length="middle" direction="pas"/>
+<pin name="CRS_SYNC/PA10" x="-5.08" y="-40.64" visible="pin" length="middle" direction="pas"/>
+<pin name="SDMMC1_CMD/PD2" x="-5.08" y="-43.18" visible="pin" length="middle" direction="pas"/>
+<pin name="TRACE_CLK/PE2" x="-5.08" y="-45.72" visible="pin" length="middle" direction="pas"/>
+<pin name="TRACE_D0/PE3" x="-5.08" y="-48.26" visible="pin" length="middle" direction="pas"/>
+<pin name="TRACE_D2/PE5" x="-5.08" y="-50.8" visible="pin" length="middle" direction="pas"/>
+<pin name="TRACE_D3/PE6" x="-5.08" y="-53.34" visible="pin" length="middle" direction="pas"/>
+<pin name="PE7" x="-5.08" y="-55.88" visible="pin" length="middle" direction="pas"/>
+<pin name="PE8" x="-5.08" y="-58.42" visible="pin" length="middle" direction="pas"/>
+<pin name="OPAMP1_VINP/PA0" x="-5.08" y="-63.5" visible="pin" length="middle" direction="pas"/>
+<pin name="OPAMP1_VINM/PA1" x="-5.08" y="-66.04" visible="pin" length="middle" direction="pas"/>
+<pin name="OPAMP1_VOUT/PA3" x="-5.08" y="-68.58" visible="pin" length="middle" direction="pas"/>
+<pin name="GND" x="-5.08" y="-73.66" visible="pin" length="middle" direction="pas"/>
+<pin name="+3V3" x="53.34" y="-2.54" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="+5V_SYS" x="53.34" y="-5.08" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="+1V8" x="53.34" y="-7.62" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="VBAT" x="53.34" y="-10.16" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="VCOIN" x="53.34" y="-12.7" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="MIC2_INP" x="53.34" y="-17.78" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="MIC2_INM" x="53.34" y="-20.32" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="MIC2_BIAS" x="53.34" y="-22.86" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="HPH_L" x="53.34" y="-25.4" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="HPH_R" x="53.34" y="-27.94" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="HPH_REF" x="53.34" y="-30.48" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="HS_DET" x="53.34" y="-33.02" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="LINEOUT_P" x="53.34" y="-35.56" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="LINEOUT_M" x="53.34" y="-38.1" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="EAR_P_R" x="53.34" y="-40.64" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="EAR_M_R" x="53.34" y="-43.18" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="SOC_GPIO_0" x="53.34" y="-48.26" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="SOC_GPIO_1" x="53.34" y="-50.8" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="SOC_GPIO_2" x="53.34" y="-53.34" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="SOC_GPIO_3" x="53.34" y="-55.88" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="SOC_GPIO_18" x="53.34" y="-58.42" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="SOC_GPIO_28" x="53.34" y="-60.96" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="SOC_GPIO_82" x="53.34" y="-63.5" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="SOC_GPIO_86" x="53.34" y="-66.04" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="SOC_GPIO_98" x="53.34" y="-68.58" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="SOC_GPIO_99" x="53.34" y="-71.12" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="SOC_GPIO_100" x="53.34" y="-73.66" visible="pin" length="middle" direction="pas" rot="R180"/>
+<pin name="SOC_GPIO_101" x="53.34" y="-76.2" visible="pin" length="middle" direction="pas" rot="R180"/>
+<wire x1="0" y1="0" x2="48.26" y2="0" width="0.254" layer="94"/>
+<wire x1="48.26" y1="0" x2="48.26" y2="-78.74" width="0.254" layer="94"/>
+<wire x1="48.26" y1="-78.74" x2="0" y2="-78.74" width="0.254" layer="94"/>
+<wire x1="0" y1="-78.74" x2="0" y2="0" width="0.254" layer="94"/>
+<text x="0" y="1.27" size="1.778" layer="95">&gt;NAME</text>
+<text x="0" y="-81.28" size="1.778" layer="96">&gt;VALUE</text>
+<text x="24.13" y="-77.74" size="1.27" layer="94" align="bottom-center">JMISC 3.3V MCU / 1.8V SoC</text>
+</symbol>
+</symbols>
+<devicesets>
+<deviceset name="UNO_Q_SHIELD" prefix="J" uservalue="yes">
+<description>&lt;b&gt;Arduino UNO Q - top-side shield&lt;/b&gt;&lt;p&gt;UNO R3 headers as on the UNO Q: JDIGITAL, JANALOG (pin 1 = BOOT, not NC), JSPI (ICSP position, 5V_SYS on pin 2). All logic 3.3 V. Variants: HOLES / NOHOLES. Place the part at board origin (0,0), R0.&lt;/p&gt;</description>
+<gates>
+<gate name="D" symbol="UNOQ_JDIGITAL" x="0" y="0"/>
+<gate name="A" symbol="UNOQ_JANALOG" x="40.64" y="0"/>
+<gate name="S" symbol="UNOQ_JSPI" x="81.28" y="0"/>
+</gates>
+<devices>
+<device name="HOLES" package="UNOQ_SHIELD_TOP">
+<connects>
+<connect gate="A" pin="+3V3" pad="JA4"/>
+<connect gate="A" pin="+5V" pad="JA5"/>
+<connect gate="A" pin="A0" pad="JA9"/>
+<connect gate="A" pin="A1" pad="JA10"/>
+<connect gate="A" pin="A2" pad="JA11"/>
+<connect gate="A" pin="A3" pad="JA12"/>
+<connect gate="A" pin="A4/SDA3" pad="JA13"/>
+<connect gate="A" pin="A5/SCL3" pad="JA14"/>
+<connect gate="A" pin="BOOT" pad="JA1"/>
+<connect gate="A" pin="GND" pad="JA6 JA7"/>
+<connect gate="A" pin="IOREF" pad="JA2"/>
+<connect gate="A" pin="RESET" pad="JA3"/>
+<connect gate="A" pin="VIN" pad="JA8"/>
+<connect gate="D" pin="AREF" pad="JD16"/>
+<connect gate="D" pin="D0/RX" pad="JD1"/>
+<connect gate="D" pin="D1/TX" pad="JD2"/>
+<connect gate="D" pin="D10/SS" pad="JD11"/>
+<connect gate="D" pin="D11/MOSI" pad="JD12"/>
+<connect gate="D" pin="D12/MISO" pad="JD13"/>
+<connect gate="D" pin="D13/SCK" pad="JD14"/>
+<connect gate="D" pin="D2" pad="JD3"/>
+<connect gate="D" pin="D20/SDA" pad="JD17"/>
+<connect gate="D" pin="D21/SCL" pad="JD18"/>
+<connect gate="D" pin="D3" pad="JD4"/>
+<connect gate="D" pin="D4/CAN_TX" pad="JD5"/>
+<connect gate="D" pin="D5/CAN_RX" pad="JD6"/>
+<connect gate="D" pin="D6" pad="JD7"/>
+<connect gate="D" pin="D7" pad="JD8"/>
+<connect gate="D" pin="D8" pad="JD9"/>
+<connect gate="D" pin="D9" pad="JD10"/>
+<connect gate="D" pin="GND" pad="JD15"/>
+<connect gate="S" pin="+5V" pad="SPI2"/>
+<connect gate="S" pin="GND" pad="SPI6"/>
+<connect gate="S" pin="MISO" pad="SPI1"/>
+<connect gate="S" pin="MOSI" pad="SPI4"/>
+<connect gate="S" pin="RESET" pad="SPI5"/>
+<connect gate="S" pin="SCK" pad="SPI3"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="NOHOLES" package="UNOQ_SHIELD_TOP_NOHOLES">
+<connects>
+<connect gate="A" pin="+3V3" pad="JA4"/>
+<connect gate="A" pin="+5V" pad="JA5"/>
+<connect gate="A" pin="A0" pad="JA9"/>
+<connect gate="A" pin="A1" pad="JA10"/>
+<connect gate="A" pin="A2" pad="JA11"/>
+<connect gate="A" pin="A3" pad="JA12"/>
+<connect gate="A" pin="A4/SDA3" pad="JA13"/>
+<connect gate="A" pin="A5/SCL3" pad="JA14"/>
+<connect gate="A" pin="BOOT" pad="JA1"/>
+<connect gate="A" pin="GND" pad="JA6 JA7"/>
+<connect gate="A" pin="IOREF" pad="JA2"/>
+<connect gate="A" pin="RESET" pad="JA3"/>
+<connect gate="A" pin="VIN" pad="JA8"/>
+<connect gate="D" pin="AREF" pad="JD16"/>
+<connect gate="D" pin="D0/RX" pad="JD1"/>
+<connect gate="D" pin="D1/TX" pad="JD2"/>
+<connect gate="D" pin="D10/SS" pad="JD11"/>
+<connect gate="D" pin="D11/MOSI" pad="JD12"/>
+<connect gate="D" pin="D12/MISO" pad="JD13"/>
+<connect gate="D" pin="D13/SCK" pad="JD14"/>
+<connect gate="D" pin="D2" pad="JD3"/>
+<connect gate="D" pin="D20/SDA" pad="JD17"/>
+<connect gate="D" pin="D21/SCL" pad="JD18"/>
+<connect gate="D" pin="D3" pad="JD4"/>
+<connect gate="D" pin="D4/CAN_TX" pad="JD5"/>
+<connect gate="D" pin="D5/CAN_RX" pad="JD6"/>
+<connect gate="D" pin="D6" pad="JD7"/>
+<connect gate="D" pin="D7" pad="JD8"/>
+<connect gate="D" pin="D8" pad="JD9"/>
+<connect gate="D" pin="D9" pad="JD10"/>
+<connect gate="D" pin="GND" pad="JD15"/>
+<connect gate="S" pin="+5V" pad="SPI2"/>
+<connect gate="S" pin="GND" pad="SPI6"/>
+<connect gate="S" pin="MISO" pad="SPI1"/>
+<connect gate="S" pin="MOSI" pad="SPI4"/>
+<connect gate="S" pin="RESET" pad="SPI5"/>
+<connect gate="S" pin="SCK" pad="SPI3"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="UNO_Q_SHIELD_NOSPI" prefix="J" uservalue="yes">
+<description>&lt;b&gt;Arduino UNO Q - top-side shield without JSPI&lt;/b&gt;&lt;p&gt;JDIGITAL + JANALOG + holes.&lt;/p&gt;</description>
+<gates>
+<gate name="D" symbol="UNOQ_JDIGITAL" x="0" y="0"/>
+<gate name="A" symbol="UNOQ_JANALOG" x="40.64" y="0"/>
+</gates>
+<devices>
+<device name="" package="UNOQ_SHIELD_TOP_NOSPI">
+<connects>
+<connect gate="A" pin="+3V3" pad="JA4"/>
+<connect gate="A" pin="+5V" pad="JA5"/>
+<connect gate="A" pin="A0" pad="JA9"/>
+<connect gate="A" pin="A1" pad="JA10"/>
+<connect gate="A" pin="A2" pad="JA11"/>
+<connect gate="A" pin="A3" pad="JA12"/>
+<connect gate="A" pin="A4/SDA3" pad="JA13"/>
+<connect gate="A" pin="A5/SCL3" pad="JA14"/>
+<connect gate="A" pin="BOOT" pad="JA1"/>
+<connect gate="A" pin="GND" pad="JA6 JA7"/>
+<connect gate="A" pin="IOREF" pad="JA2"/>
+<connect gate="A" pin="RESET" pad="JA3"/>
+<connect gate="A" pin="VIN" pad="JA8"/>
+<connect gate="D" pin="AREF" pad="JD16"/>
+<connect gate="D" pin="D0/RX" pad="JD1"/>
+<connect gate="D" pin="D1/TX" pad="JD2"/>
+<connect gate="D" pin="D10/SS" pad="JD11"/>
+<connect gate="D" pin="D11/MOSI" pad="JD12"/>
+<connect gate="D" pin="D12/MISO" pad="JD13"/>
+<connect gate="D" pin="D13/SCK" pad="JD14"/>
+<connect gate="D" pin="D2" pad="JD3"/>
+<connect gate="D" pin="D20/SDA" pad="JD17"/>
+<connect gate="D" pin="D21/SCL" pad="JD18"/>
+<connect gate="D" pin="D3" pad="JD4"/>
+<connect gate="D" pin="D4/CAN_TX" pad="JD5"/>
+<connect gate="D" pin="D5/CAN_RX" pad="JD6"/>
+<connect gate="D" pin="D6" pad="JD7"/>
+<connect gate="D" pin="D7" pad="JD8"/>
+<connect gate="D" pin="D8" pad="JD9"/>
+<connect gate="D" pin="D9" pad="JD10"/>
+<connect gate="D" pin="GND" pad="JD15"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="UNO_Q_CARRIER" prefix="J" uservalue="yes">
+<description>&lt;b&gt;Arduino UNO Q - bottom carrier&lt;/b&gt;&lt;p&gt;JMEDIA + JMISC on Samtec FTSH-130-01-L-DV-P (male, carrier top side). JMEDIA: 4-lane MIPI DSI + 2x CSI, 1.8 V CCI/MCLK, VIN in, +3V3 out. JMISC: 3.3 V MCU pins, 1.8 V SoC GPIO, analog audio, rails. Route DSI/CSI as 100 ohm differential pairs. Variants: HOLES / NOHOLES. Place at (0,0), R0.&lt;/p&gt;</description>
+<gates>
+<gate name="M" symbol="UNOQ_JMEDIA" x="0" y="0"/>
+<gate name="X" symbol="UNOQ_JMISC" x="101.6" y="0"/>
+</gates>
+<devices>
+<device name="HOLES" package="UNOQ_CARRIER_BOTTOM">
+<connects>
+<connect gate="M" pin="+3V3" pad="ME58 ME60"/>
+<connect gate="M" pin="CAM_MCLK0/GPIO20" pad="ME16"/>
+<connect gate="M" pin="CAM_MCLK1/GPIO21" pad="ME18"/>
+<connect gate="M" pin="CCI_SCL0/GPIO23" pad="ME51"/>
+<connect gate="M" pin="CCI_SCL1/GPIO30" pad="ME24"/>
+<connect gate="M" pin="CCI_SDA0/GPIO22" pad="ME53"/>
+<connect gate="M" pin="CCI_SDA1/GPIO29" pad="ME22"/>
+<connect gate="M" pin="CSI0_CLK_M" pad="ME33"/>
+<connect gate="M" pin="CSI0_CLK_P" pad="ME35"/>
+<connect gate="M" pin="CSI0_LN0_M" pad="ME21"/>
+<connect gate="M" pin="CSI0_LN0_P" pad="ME23"/>
+<connect gate="M" pin="CSI0_LN1_M" pad="ME27"/>
+<connect gate="M" pin="CSI0_LN1_P" pad="ME29"/>
+<connect gate="M" pin="CSI0_LN2_M" pad="ME39"/>
+<connect gate="M" pin="CSI0_LN2_P" pad="ME41"/>
+<connect gate="M" pin="CSI0_LN3_M" pad="ME45"/>
+<connect gate="M" pin="CSI0_LN3_P" pad="ME47"/>
+<connect gate="M" pin="CSI1_CLK_M" pad="ME42"/>
+<connect gate="M" pin="CSI1_CLK_P" pad="ME40"/>
+<connect gate="M" pin="CSI1_LN0_M" pad="ME54"/>
+<connect gate="M" pin="CSI1_LN0_P" pad="ME52"/>
+<connect gate="M" pin="CSI1_LN1_M" pad="ME48"/>
+<connect gate="M" pin="CSI1_LN1_P" pad="ME46"/>
+<connect gate="M" pin="CSI1_LN2_M" pad="ME36"/>
+<connect gate="M" pin="CSI1_LN2_P" pad="ME34"/>
+<connect gate="M" pin="CSI1_LN3_M" pad="ME30"/>
+<connect gate="M" pin="CSI1_LN3_P" pad="ME28"/>
+<connect gate="M" pin="DSI0_CLK_M" pad="ME3"/>
+<connect gate="M" pin="DSI0_CLK_P" pad="ME5"/>
+<connect gate="M" pin="DSI0_L0_M" pad="ME12"/>
+<connect gate="M" pin="DSI0_L0_P" pad="ME10"/>
+<connect gate="M" pin="DSI0_L1_M" pad="ME6"/>
+<connect gate="M" pin="DSI0_L1_P" pad="ME4"/>
+<connect gate="M" pin="DSI0_L2_M" pad="ME9"/>
+<connect gate="M" pin="DSI0_L2_P" pad="ME11"/>
+<connect gate="M" pin="DSI0_L3_M" pad="ME15"/>
+<connect gate="M" pin="DSI0_L3_P" pad="ME17"/>
+<connect gate="M" pin="GND" pad="ME1 ME2 ME7 ME8 ME13 ME14 ME19 ME20 ME25 ME26 ME31 ME32 ME37 ME38 ME43 ME44 ME49 ME50 ME55 ME56"/>
+<connect gate="M" pin="VIN" pad="ME57 ME59"/>
+<connect gate="X" pin="+1V8" pad="MS57"/>
+<connect gate="X" pin="+3V3" pad="MS53 MS55"/>
+<connect gate="X" pin="+5V_SYS" pad="MS54 MS56"/>
+<connect gate="X" pin="CRS_SYNC/PA10" pad="MS25"/>
+<connect gate="X" pin="EAR_M_R" pad="MS30"/>
+<connect gate="X" pin="EAR_P_R" pad="MS28"/>
+<connect gate="X" pin="GND" pad="MS26 MS27 MS35 MS44 MS58"/>
+<connect gate="X" pin="HPH_L" pad="MS36"/>
+<connect gate="X" pin="HPH_R" pad="MS38"/>
+<connect gate="X" pin="HPH_REF" pad="MS40"/>
+<connect gate="X" pin="HS_DET" pad="MS42"/>
+<connect gate="X" pin="I2C4_SCL/PF14" pad="MS16"/>
+<connect gate="X" pin="I2C4_SDA/PF15" pad="MS18"/>
+<connect gate="X" pin="LINEOUT_M" pad="MS34"/>
+<connect gate="X" pin="LINEOUT_P" pad="MS32"/>
+<connect gate="X" pin="MCO/PA8" pad="MS23"/>
+<connect gate="X" pin="MIC2_BIAS" pad="MS33"/>
+<connect gate="X" pin="MIC2_INM" pad="MS31"/>
+<connect gate="X" pin="MIC2_INP" pad="MS29"/>
+<connect gate="X" pin="OPAMP1_VINM/PA1" pad="MS24"/>
+<connect gate="X" pin="OPAMP1_VINP/PA0" pad="MS22"/>
+<connect gate="X" pin="OPAMP1_VOUT/PA3" pad="MS20"/>
+<connect gate="X" pin="PE7" pad="MS12"/>
+<connect gate="X" pin="PE8" pad="MS14"/>
+<connect gate="X" pin="PSSI_D0/PC6" pad="MS1"/>
+<connect gate="X" pin="PSSI_D1/PC7" pad="MS3"/>
+<connect gate="X" pin="PSSI_D2/PC8" pad="MS5"/>
+<connect gate="X" pin="PSSI_D3/PC9" pad="MS7"/>
+<connect gate="X" pin="PSSI_D4/PE4" pad="MS9"/>
+<connect gate="X" pin="PSSI_D5/PI4" pad="MS11"/>
+<connect gate="X" pin="PSSI_D6/PI6" pad="MS13"/>
+<connect gate="X" pin="PSSI_D7/PI7" pad="MS15"/>
+<connect gate="X" pin="PSSI_DE/PD8" pad="MS21"/>
+<connect gate="X" pin="PSSI_PDCK/PD9" pad="MS17"/>
+<connect gate="X" pin="PSSI_RDY/PI5" pad="MS19"/>
+<connect gate="X" pin="SDMMC1_CMD/PD2" pad="MS2"/>
+<connect gate="X" pin="SOC_GPIO_0" pad="MS37"/>
+<connect gate="X" pin="SOC_GPIO_1" pad="MS39"/>
+<connect gate="X" pin="SOC_GPIO_100" pad="MS50"/>
+<connect gate="X" pin="SOC_GPIO_101" pad="MS52"/>
+<connect gate="X" pin="SOC_GPIO_18" pad="MS49"/>
+<connect gate="X" pin="SOC_GPIO_2" pad="MS41"/>
+<connect gate="X" pin="SOC_GPIO_28" pad="MS51"/>
+<connect gate="X" pin="SOC_GPIO_3" pad="MS43"/>
+<connect gate="X" pin="SOC_GPIO_82" pad="MS47"/>
+<connect gate="X" pin="SOC_GPIO_86" pad="MS45"/>
+<connect gate="X" pin="SOC_GPIO_98" pad="MS46"/>
+<connect gate="X" pin="SOC_GPIO_99" pad="MS48"/>
+<connect gate="X" pin="TRACE_CLK/PE2" pad="MS4"/>
+<connect gate="X" pin="TRACE_D0/PE3" pad="MS6"/>
+<connect gate="X" pin="TRACE_D2/PE5" pad="MS8"/>
+<connect gate="X" pin="TRACE_D3/PE6" pad="MS10"/>
+<connect gate="X" pin="VBAT" pad="MS60"/>
+<connect gate="X" pin="VCOIN" pad="MS59"/>
+</connects>
+<technologies>
+<technology name="">
+<attribute name="MPN" value="FTSH-130-01-L-DV-P (x2)" constant="no"/>
+<attribute name="MANUFACTURER" value="Samtec" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="NOHOLES" package="UNOQ_CARRIER_BOTTOM_NOHOLES">
+<connects>
+<connect gate="M" pin="+3V3" pad="ME58 ME60"/>
+<connect gate="M" pin="CAM_MCLK0/GPIO20" pad="ME16"/>
+<connect gate="M" pin="CAM_MCLK1/GPIO21" pad="ME18"/>
+<connect gate="M" pin="CCI_SCL0/GPIO23" pad="ME51"/>
+<connect gate="M" pin="CCI_SCL1/GPIO30" pad="ME24"/>
+<connect gate="M" pin="CCI_SDA0/GPIO22" pad="ME53"/>
+<connect gate="M" pin="CCI_SDA1/GPIO29" pad="ME22"/>
+<connect gate="M" pin="CSI0_CLK_M" pad="ME33"/>
+<connect gate="M" pin="CSI0_CLK_P" pad="ME35"/>
+<connect gate="M" pin="CSI0_LN0_M" pad="ME21"/>
+<connect gate="M" pin="CSI0_LN0_P" pad="ME23"/>
+<connect gate="M" pin="CSI0_LN1_M" pad="ME27"/>
+<connect gate="M" pin="CSI0_LN1_P" pad="ME29"/>
+<connect gate="M" pin="CSI0_LN2_M" pad="ME39"/>
+<connect gate="M" pin="CSI0_LN2_P" pad="ME41"/>
+<connect gate="M" pin="CSI0_LN3_M" pad="ME45"/>
+<connect gate="M" pin="CSI0_LN3_P" pad="ME47"/>
+<connect gate="M" pin="CSI1_CLK_M" pad="ME42"/>
+<connect gate="M" pin="CSI1_CLK_P" pad="ME40"/>
+<connect gate="M" pin="CSI1_LN0_M" pad="ME54"/>
+<connect gate="M" pin="CSI1_LN0_P" pad="ME52"/>
+<connect gate="M" pin="CSI1_LN1_M" pad="ME48"/>
+<connect gate="M" pin="CSI1_LN1_P" pad="ME46"/>
+<connect gate="M" pin="CSI1_LN2_M" pad="ME36"/>
+<connect gate="M" pin="CSI1_LN2_P" pad="ME34"/>
+<connect gate="M" pin="CSI1_LN3_M" pad="ME30"/>
+<connect gate="M" pin="CSI1_LN3_P" pad="ME28"/>
+<connect gate="M" pin="DSI0_CLK_M" pad="ME3"/>
+<connect gate="M" pin="DSI0_CLK_P" pad="ME5"/>
+<connect gate="M" pin="DSI0_L0_M" pad="ME12"/>
+<connect gate="M" pin="DSI0_L0_P" pad="ME10"/>
+<connect gate="M" pin="DSI0_L1_M" pad="ME6"/>
+<connect gate="M" pin="DSI0_L1_P" pad="ME4"/>
+<connect gate="M" pin="DSI0_L2_M" pad="ME9"/>
+<connect gate="M" pin="DSI0_L2_P" pad="ME11"/>
+<connect gate="M" pin="DSI0_L3_M" pad="ME15"/>
+<connect gate="M" pin="DSI0_L3_P" pad="ME17"/>
+<connect gate="M" pin="GND" pad="ME1 ME2 ME7 ME8 ME13 ME14 ME19 ME20 ME25 ME26 ME31 ME32 ME37 ME38 ME43 ME44 ME49 ME50 ME55 ME56"/>
+<connect gate="M" pin="VIN" pad="ME57 ME59"/>
+<connect gate="X" pin="+1V8" pad="MS57"/>
+<connect gate="X" pin="+3V3" pad="MS53 MS55"/>
+<connect gate="X" pin="+5V_SYS" pad="MS54 MS56"/>
+<connect gate="X" pin="CRS_SYNC/PA10" pad="MS25"/>
+<connect gate="X" pin="EAR_M_R" pad="MS30"/>
+<connect gate="X" pin="EAR_P_R" pad="MS28"/>
+<connect gate="X" pin="GND" pad="MS26 MS27 MS35 MS44 MS58"/>
+<connect gate="X" pin="HPH_L" pad="MS36"/>
+<connect gate="X" pin="HPH_R" pad="MS38"/>
+<connect gate="X" pin="HPH_REF" pad="MS40"/>
+<connect gate="X" pin="HS_DET" pad="MS42"/>
+<connect gate="X" pin="I2C4_SCL/PF14" pad="MS16"/>
+<connect gate="X" pin="I2C4_SDA/PF15" pad="MS18"/>
+<connect gate="X" pin="LINEOUT_M" pad="MS34"/>
+<connect gate="X" pin="LINEOUT_P" pad="MS32"/>
+<connect gate="X" pin="MCO/PA8" pad="MS23"/>
+<connect gate="X" pin="MIC2_BIAS" pad="MS33"/>
+<connect gate="X" pin="MIC2_INM" pad="MS31"/>
+<connect gate="X" pin="MIC2_INP" pad="MS29"/>
+<connect gate="X" pin="OPAMP1_VINM/PA1" pad="MS24"/>
+<connect gate="X" pin="OPAMP1_VINP/PA0" pad="MS22"/>
+<connect gate="X" pin="OPAMP1_VOUT/PA3" pad="MS20"/>
+<connect gate="X" pin="PE7" pad="MS12"/>
+<connect gate="X" pin="PE8" pad="MS14"/>
+<connect gate="X" pin="PSSI_D0/PC6" pad="MS1"/>
+<connect gate="X" pin="PSSI_D1/PC7" pad="MS3"/>
+<connect gate="X" pin="PSSI_D2/PC8" pad="MS5"/>
+<connect gate="X" pin="PSSI_D3/PC9" pad="MS7"/>
+<connect gate="X" pin="PSSI_D4/PE4" pad="MS9"/>
+<connect gate="X" pin="PSSI_D5/PI4" pad="MS11"/>
+<connect gate="X" pin="PSSI_D6/PI6" pad="MS13"/>
+<connect gate="X" pin="PSSI_D7/PI7" pad="MS15"/>
+<connect gate="X" pin="PSSI_DE/PD8" pad="MS21"/>
+<connect gate="X" pin="PSSI_PDCK/PD9" pad="MS17"/>
+<connect gate="X" pin="PSSI_RDY/PI5" pad="MS19"/>
+<connect gate="X" pin="SDMMC1_CMD/PD2" pad="MS2"/>
+<connect gate="X" pin="SOC_GPIO_0" pad="MS37"/>
+<connect gate="X" pin="SOC_GPIO_1" pad="MS39"/>
+<connect gate="X" pin="SOC_GPIO_100" pad="MS50"/>
+<connect gate="X" pin="SOC_GPIO_101" pad="MS52"/>
+<connect gate="X" pin="SOC_GPIO_18" pad="MS49"/>
+<connect gate="X" pin="SOC_GPIO_2" pad="MS41"/>
+<connect gate="X" pin="SOC_GPIO_28" pad="MS51"/>
+<connect gate="X" pin="SOC_GPIO_3" pad="MS43"/>
+<connect gate="X" pin="SOC_GPIO_82" pad="MS47"/>
+<connect gate="X" pin="SOC_GPIO_86" pad="MS45"/>
+<connect gate="X" pin="SOC_GPIO_98" pad="MS46"/>
+<connect gate="X" pin="SOC_GPIO_99" pad="MS48"/>
+<connect gate="X" pin="TRACE_CLK/PE2" pad="MS4"/>
+<connect gate="X" pin="TRACE_D0/PE3" pad="MS6"/>
+<connect gate="X" pin="TRACE_D2/PE5" pad="MS8"/>
+<connect gate="X" pin="TRACE_D3/PE6" pad="MS10"/>
+<connect gate="X" pin="VBAT" pad="MS60"/>
+<connect gate="X" pin="VCOIN" pad="MS59"/>
+</connects>
+<technologies>
+<technology name="">
+<attribute name="MPN" value="FTSH-130-01-L-DV-P (x2)" constant="no"/>
+<attribute name="MANUFACTURER" value="Samtec" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="UNO_Q_JMEDIA" prefix="J" uservalue="yes">
+<description>&lt;b&gt;UNO Q JMEDIA alone&lt;/b&gt; - FTSH-130-01-L-DV-P. Place at (11.685, 26.67), R0, top layer, in the UNO Q frame.</description>
+<gates>
+<gate name="G$1" symbol="UNOQ_JMEDIA" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="FTSH-130-01-DV">
+<connects>
+<connect gate="G$1" pin="+3V3" pad="58 60"/>
+<connect gate="G$1" pin="CAM_MCLK0/GPIO20" pad="16"/>
+<connect gate="G$1" pin="CAM_MCLK1/GPIO21" pad="18"/>
+<connect gate="G$1" pin="CCI_SCL0/GPIO23" pad="51"/>
+<connect gate="G$1" pin="CCI_SCL1/GPIO30" pad="24"/>
+<connect gate="G$1" pin="CCI_SDA0/GPIO22" pad="53"/>
+<connect gate="G$1" pin="CCI_SDA1/GPIO29" pad="22"/>
+<connect gate="G$1" pin="CSI0_CLK_M" pad="33"/>
+<connect gate="G$1" pin="CSI0_CLK_P" pad="35"/>
+<connect gate="G$1" pin="CSI0_LN0_M" pad="21"/>
+<connect gate="G$1" pin="CSI0_LN0_P" pad="23"/>
+<connect gate="G$1" pin="CSI0_LN1_M" pad="27"/>
+<connect gate="G$1" pin="CSI0_LN1_P" pad="29"/>
+<connect gate="G$1" pin="CSI0_LN2_M" pad="39"/>
+<connect gate="G$1" pin="CSI0_LN2_P" pad="41"/>
+<connect gate="G$1" pin="CSI0_LN3_M" pad="45"/>
+<connect gate="G$1" pin="CSI0_LN3_P" pad="47"/>
+<connect gate="G$1" pin="CSI1_CLK_M" pad="42"/>
+<connect gate="G$1" pin="CSI1_CLK_P" pad="40"/>
+<connect gate="G$1" pin="CSI1_LN0_M" pad="54"/>
+<connect gate="G$1" pin="CSI1_LN0_P" pad="52"/>
+<connect gate="G$1" pin="CSI1_LN1_M" pad="48"/>
+<connect gate="G$1" pin="CSI1_LN1_P" pad="46"/>
+<connect gate="G$1" pin="CSI1_LN2_M" pad="36"/>
+<connect gate="G$1" pin="CSI1_LN2_P" pad="34"/>
+<connect gate="G$1" pin="CSI1_LN3_M" pad="30"/>
+<connect gate="G$1" pin="CSI1_LN3_P" pad="28"/>
+<connect gate="G$1" pin="DSI0_CLK_M" pad="3"/>
+<connect gate="G$1" pin="DSI0_CLK_P" pad="5"/>
+<connect gate="G$1" pin="DSI0_L0_M" pad="12"/>
+<connect gate="G$1" pin="DSI0_L0_P" pad="10"/>
+<connect gate="G$1" pin="DSI0_L1_M" pad="6"/>
+<connect gate="G$1" pin="DSI0_L1_P" pad="4"/>
+<connect gate="G$1" pin="DSI0_L2_M" pad="9"/>
+<connect gate="G$1" pin="DSI0_L2_P" pad="11"/>
+<connect gate="G$1" pin="DSI0_L3_M" pad="15"/>
+<connect gate="G$1" pin="DSI0_L3_P" pad="17"/>
+<connect gate="G$1" pin="GND" pad="1 2 7 8 13 14 19 20 25 26 31 32 37 38 43 44 49 50 55 56"/>
+<connect gate="G$1" pin="VIN" pad="57 59"/>
+</connects>
+<technologies>
+<technology name="">
+<attribute name="MPN" value="FTSH-130-01-L-DV-P" constant="no"/>
+<attribute name="MANUFACTURER" value="Samtec" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="UNO_Q_JMISC" prefix="J" uservalue="yes">
+<description>&lt;b&gt;UNO Q JMISC alone&lt;/b&gt; - FTSH-130-01-L-DV-P. Place at (58.545, 26.67), R0, top layer, in the UNO Q frame.</description>
+<gates>
+<gate name="G$1" symbol="UNOQ_JMISC" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="FTSH-130-01-DV">
+<connects>
+<connect gate="G$1" pin="+1V8" pad="57"/>
+<connect gate="G$1" pin="+3V3" pad="53 55"/>
+<connect gate="G$1" pin="+5V_SYS" pad="54 56"/>
+<connect gate="G$1" pin="CRS_SYNC/PA10" pad="25"/>
+<connect gate="G$1" pin="EAR_M_R" pad="30"/>
+<connect gate="G$1" pin="EAR_P_R" pad="28"/>
+<connect gate="G$1" pin="GND" pad="26 27 35 44 58"/>
+<connect gate="G$1" pin="HPH_L" pad="36"/>
+<connect gate="G$1" pin="HPH_R" pad="38"/>
+<connect gate="G$1" pin="HPH_REF" pad="40"/>
+<connect gate="G$1" pin="HS_DET" pad="42"/>
+<connect gate="G$1" pin="I2C4_SCL/PF14" pad="16"/>
+<connect gate="G$1" pin="I2C4_SDA/PF15" pad="18"/>
+<connect gate="G$1" pin="LINEOUT_M" pad="34"/>
+<connect gate="G$1" pin="LINEOUT_P" pad="32"/>
+<connect gate="G$1" pin="MCO/PA8" pad="23"/>
+<connect gate="G$1" pin="MIC2_BIAS" pad="33"/>
+<connect gate="G$1" pin="MIC2_INM" pad="31"/>
+<connect gate="G$1" pin="MIC2_INP" pad="29"/>
+<connect gate="G$1" pin="OPAMP1_VINM/PA1" pad="24"/>
+<connect gate="G$1" pin="OPAMP1_VINP/PA0" pad="22"/>
+<connect gate="G$1" pin="OPAMP1_VOUT/PA3" pad="20"/>
+<connect gate="G$1" pin="PE7" pad="12"/>
+<connect gate="G$1" pin="PE8" pad="14"/>
+<connect gate="G$1" pin="PSSI_D0/PC6" pad="1"/>
+<connect gate="G$1" pin="PSSI_D1/PC7" pad="3"/>
+<connect gate="G$1" pin="PSSI_D2/PC8" pad="5"/>
+<connect gate="G$1" pin="PSSI_D3/PC9" pad="7"/>
+<connect gate="G$1" pin="PSSI_D4/PE4" pad="9"/>
+<connect gate="G$1" pin="PSSI_D5/PI4" pad="11"/>
+<connect gate="G$1" pin="PSSI_D6/PI6" pad="13"/>
+<connect gate="G$1" pin="PSSI_D7/PI7" pad="15"/>
+<connect gate="G$1" pin="PSSI_DE/PD8" pad="21"/>
+<connect gate="G$1" pin="PSSI_PDCK/PD9" pad="17"/>
+<connect gate="G$1" pin="PSSI_RDY/PI5" pad="19"/>
+<connect gate="G$1" pin="SDMMC1_CMD/PD2" pad="2"/>
+<connect gate="G$1" pin="SOC_GPIO_0" pad="37"/>
+<connect gate="G$1" pin="SOC_GPIO_1" pad="39"/>
+<connect gate="G$1" pin="SOC_GPIO_100" pad="50"/>
+<connect gate="G$1" pin="SOC_GPIO_101" pad="52"/>
+<connect gate="G$1" pin="SOC_GPIO_18" pad="49"/>
+<connect gate="G$1" pin="SOC_GPIO_2" pad="41"/>
+<connect gate="G$1" pin="SOC_GPIO_28" pad="51"/>
+<connect gate="G$1" pin="SOC_GPIO_3" pad="43"/>
+<connect gate="G$1" pin="SOC_GPIO_82" pad="47"/>
+<connect gate="G$1" pin="SOC_GPIO_86" pad="45"/>
+<connect gate="G$1" pin="SOC_GPIO_98" pad="46"/>
+<connect gate="G$1" pin="SOC_GPIO_99" pad="48"/>
+<connect gate="G$1" pin="TRACE_CLK/PE2" pad="4"/>
+<connect gate="G$1" pin="TRACE_D0/PE3" pad="6"/>
+<connect gate="G$1" pin="TRACE_D2/PE5" pad="8"/>
+<connect gate="G$1" pin="TRACE_D3/PE6" pad="10"/>
+<connect gate="G$1" pin="VBAT" pad="60"/>
+<connect gate="G$1" pin="VCOIN" pad="59"/>
+</connects>
+<technologies>
+<technology name="">
+<attribute name="MPN" value="FTSH-130-01-L-DV-P" constant="no"/>
+<attribute name="MANUFACTURER" value="Samtec" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+</devicesets>
+</library>
+</drawing>
+</eagle>
