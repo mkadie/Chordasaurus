@@ -25,7 +25,7 @@ merges.
 | Support frame with board locators (STEP) | `mech/case/fusion/SupportFrameWLocators.step`, notes in `SupportFrameWLocators.md` |
 | Render of the design | `mech/case/fusion/chord_braille_variants_render.png` (*PR 11*) |
 | PCBWay enclosure upload: shell, tray, bezel STEPs and 18 key 3MFs | `mech/case/release/pcbway_upload_cabled_contest/` |
-| Spacers | `mech/case/release/spacers/` |
+| Support frame with board locators | `mech/case/release/pcbway_upload_cabled_contest/SupportFrameWLocators.step` (source `mech/case/fusion/`); the old spacers it replaced are archived in the development repository |
 | Assembly instructions and pictures | `mech/case/ASSEMBLY.md`, `mech/case/ASSEMBLY.pdf`, `mech/case/assembly/` |
 | Case generator (CadQuery) and checks | `mech/case/case.py`, `check.py`, `fusion_variants.py`, `fusion_candidate.py`; overview in `mech/case/README.md` |
 | Bottom key feel models | `mech/bottom-key-feel/` |

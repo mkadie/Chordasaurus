@@ -14,6 +14,41 @@ behind, so do not edit it by hand.
 - **Elevator pitch:** 18 keys and a knob that braille, chord-type into any computer, or speak aloud, with word and
   phrase prediction that finishes what you start.
 - **Cover image:** in the Hackster draft (T-Rex).
+- **Repository:** https://github.com/mkadie/Chordasaurus: the running software and firmware, the bring-up scripts and every design file
+  (Fusion, STEP, 3MF, schematics, board files, BOM, PDFs).
+
+## Things used in this project (Hackster components list)
+
+**Hardware components** (one unit; the full list with every passive is the BOM,
+[`hw/BOM-chord_braille-v2.xlsx`](https://github.com/mkadie/Chordasaurus/blob/main/hw/BOM-chord_braille-v2.xlsx)):
+
+- Arduino UNO Q, 2 GB × 1
+- Chordasaurus primary board × 1: rev3 as built on the units shown; rev4 is the quality-of-life revision going
+  forward (knob lug holes, screen connector turned, centred 8-pin screen option)
+- Chordasaurus bottom board, rev3 × 1
+- Samtec FTSH-130 board-to-board plug, 2 × 30, 1.27 mm × 2
+- 2.4" IPS LCD, 240 × 320, ST7789, 12-way FPC × 1
+- E-Switch PTS526 tactile switch × 18 (10 top, 8 back)
+- Rotary encoder with push switch, EC11 × 1
+- Speaker, 23 mm, 8 Ω 1 W × 1; PAM8302A amplifier × 1
+- DRV2605L haptic driver × 1, with its vibration motor (KOTL Z3OC1T8219731) × 1
+- 3D-printed case: top panel, tub, screen bezel, 18 key caps and one support frame with board locators × 1 set
+- M3 × 35 socket-head screws (self-tapping into the panel) × 4
+- 5 V USB-C power supply (power bank or a computer's USB port), with its USB-C cable × 1
+- For the first bring-up only: a USB-C hub, keyboard, mouse and monitor on the UNO Q; after that it is set up over
+  the LAN or USB
+
+**Software apps and online services:**
+
+- The Chordasaurus software suite running on the UNO Q (talker, braille, chorded keyboard, firmware): https://github.com/mkadie/Chordasaurus
+- Autodesk Fusion: the boards (Fusion Electronics) and the printed case
+- Arduino App Lab and `arduino-app-cli` on the UNO Q
+
+**Hand tools and fabrication machines:**
+
+- Soldering iron (the board-to-board plugs and headers)
+- PCBWay 3D printing service (the case and keys)
+- CadQuery: used to model the printed case
 
 ## Why I built it
 
@@ -104,6 +139,8 @@ this list is generated from that:
 Press the knob to open the spoken menu; turn it to move. A press with no turn flips the screen 180 degrees between
 desk and hand-held grip.
 
+**Use video:** https://youtu.be/RYt4QuFraj4 (embedded in the Hackster story here).
+
 **Build video:** https://www.youtube.com/watch?v=NC1ijwIueTs (embedded in the Hackster story here).
 
 ## How it works
@@ -152,7 +189,8 @@ access to my previous designs. It has let me do this work at a rate I never imag
 toy budget; a free Fusion licence would let the work continue.
 
 - **The case:** every printed variant (panels, five key sets) is a component in one design, switched by configuration
-  (`mech/case/fusion/chord_braille_variants.f3d`). The contest design, `mech/case/fusion/chord_braille_candidate.f3d`,
+  ([`mech/case/fusion/chord_braille_variants.f3d`](https://github.com/mkadie/Chordasaurus/blob/main/mech/case/fusion/chord_braille_variants.f3d)). The contest design,
+  [`mech/case/fusion/chord_braille_candidate.f3d`](https://github.com/mkadie/Chordasaurus/blob/main/mech/case/fusion/chord_braille_candidate.f3d),
   has the case, the 18 PCBWay keys and the boards as reference blocks, each its own component.
 - **The boards:** Fusion Electronics, with part libraries for the UNO Q connectors and both screens.
 - **Exploded-view animation,** made in Fusion's Animation workspace, from assembled to exploded:
@@ -162,7 +200,7 @@ toy budget; a free Fusion licence would let the work continue.
 *The case in Fusion: the contest top panel with braille key caps, the screen bezel and the knob.*
 
 ![The contest design in Fusion](photos/fusion-window.png)
-*The contest design in Fusion (`chord_braille_candidate.f3d`).*
+*The contest design in Fusion ([`chord_braille_candidate.f3d`](https://github.com/mkadie/Chordasaurus/blob/main/mech/case/fusion/chord_braille_candidate.f3d)).*
 
 ## Developed on Arduino boards, tuned by microphone and camera
 
@@ -191,8 +229,8 @@ screen.*
   the contrast. So the screen sleeps when idle and rests on a lit black frame that re-aligns it.
 - **Negative results are written down too:** one boot in eight had no sound card; the player had never applied the
   voice filter; opening a second audio stream wedges the audio DSP.
-- **Details in the repository:** `autotuning.md` (the speaker), `LCD_Mayham.md` (the screen), `RESULTS.md` (all
-  results, negative ones included).
+- **Details in the repository:** [`autotuning.md`](https://github.com/mkadie/Chordasaurus/blob/main/autotuning.md) (the speaker), [`LCD_Mayham.md`](https://github.com/mkadie/Chordasaurus/blob/main/LCD_Mayham.md) (the screen),
+  [`RESULTS.md`](https://github.com/mkadie/Chordasaurus/blob/main/RESULTS.md) (all results, negative ones included).
 
 **Autotuning video:** https://www.youtube.com/watch?v=UvHst8E4qbw (embedded in the Hackster story here).
 
@@ -201,30 +239,35 @@ screen.*
 On Hackster each step starts "Step N:".
 
 1. **Order the boards.** The JLCPCB pack for both rev3 boards (Gerbers, BOM, pick-and-place) is in
-   `hw/as-built/rev3/jlc`. The Samtec plugs (J1) are left off the assembly order. The rev3 knob (ENC1) lug holes were
-   too small, so we had to cut the lugs off. Rev4 (`hw/rev4-wip`) makes one fix and two quality-of-life changes so the
+   [`hw/as-built/rev3/jlc`](https://github.com/mkadie/Chordasaurus/tree/main/hw/as-built/rev3/jlc). The Samtec plugs (J1) are left off the assembly order. The rev3 knob (ENC1) lug holes were
+   too small, so we had to cut the lugs off. Rev4 ([`hw/rev4-wip`](https://github.com/mkadie/Chordasaurus/tree/main/hw/rev4-wip)) makes one fix and two quality-of-life changes so the
    screen sits centred: it enlarges those holes, turns the screen's ribbon connector around, and adds a centred
    through-hole option for a common 8-pin screen.
 2. **Solder.** Hand-solder the two Samtec FTSH-130 plugs on the underside of the primary board, and the UNO R3 headers
    on the bottom board.
-3. **Order the enclosure.** Upload `mech/case/release/pcbway_upload_cabled_contest` to PCBWay: the panel, tub and
-   bezel STEPs and the 18 key 3MFs. The spacers are in `mech/case/release/spacers`.
+3. **Order the enclosure.** Upload [`mech/case/release/pcbway_upload_cabled_contest`](https://github.com/mkadie/Chordasaurus/tree/main/mech/case/release/pcbway_upload_cabled_contest) to PCBWay: the panel, tub and
+   bezel STEPs and the 18 key 3MFs, printed by PCBWay's 3D printing service. The same folder has the support frame with board locators
+   ([`SupportFrameWLocators.step`](https://github.com/mkadie/Chordasaurus/blob/main/mech/case/release/pcbway_upload_cabled_contest/SupportFrameWLocators.step)),
+   which replaces the earlier spacer frame and tube spacers.
 4. **Fit the keys.** Each key cap is named for its switch number. Press SW1 to SW10 into the top panel and SW11 to
    SW18 into the tub until their anchors bottom out.
-5. **Stack the boards.** UNO Q onto the primary's Samtec plugs, the spacer frame between the primary and bottom
-   boards, the two tube spacers on the UNO Q's corner hole, then the bottom board onto the UNO Q's shield headers.
+5. **Stack the boards.** UNO Q onto the primary's Samtec plugs, the support frame between the primary and bottom
+   boards (its locators hold both boards in place), then the bottom board onto the UNO Q's shield headers.
 6. **Close it up.** Lower the stack into the tub with the USB-C in its slot. Put the panel on and drive the four
    M3 × 35 screws in from the back; they cut their own thread. Connect the screen, fold it onto its seats, and press in
    the bezel. On a rev3 primary board the screen needs a ribbon cable extender to reach its connector; on rev4 it plugs
    straight in.
-7. **Load the software.** `Software_Bringup.md` takes a new UNO Q to a working talker in 11 steps: Arduino's setup,
-   SSH, the code from GitHub, two setup scripts, build and flash the firmware on the board, set the app as the boot
+7. **Load the software.** [`Software_Bringup.md`](https://github.com/mkadie/Chordasaurus/blob/main/Software_Bringup.md) takes a new UNO Q to a working talker in 11 steps: Arduino's setup,
+   SSH, the code from GitHub (https://github.com/mkadie/Chordasaurus), two setup scripts, build and flash the firmware on the board, set the app as the boot
    default, pick the screen type, and fill the speech cache.
 8. **Check it.** All 18 keys click and return, the knob turns and clicks, and the Test Hardware app passes.
 
-Files: the BOM for one unit is `hw/BOM-chord_braille-v2.xlsx` (and `.csv`); schematics (PDF) are
-`hw/schematics/primary-rev4.pdf`, `primary-rev3-as-built.pdf` and `bottom-rev3.pdf`; assembly is
-`mech/case/ASSEMBLY.pdf`; the pin map is `docs/PINMAP.md`.
+Files: the BOM for one unit is [`hw/BOM-chord_braille-v2.xlsx`](https://github.com/mkadie/Chordasaurus/blob/main/hw/BOM-chord_braille-v2.xlsx) (and
+[`.csv`](https://github.com/mkadie/Chordasaurus/blob/main/hw/BOM-chord_braille-v2.csv)); schematics (PDF) are
+[`primary-rev4.pdf`](https://github.com/mkadie/Chordasaurus/blob/main/hw/schematics/primary-rev4.pdf),
+[`primary-rev3-as-built.pdf`](https://github.com/mkadie/Chordasaurus/blob/main/hw/schematics/primary-rev3-as-built.pdf) and
+[`bottom-rev3.pdf`](https://github.com/mkadie/Chordasaurus/blob/main/hw/schematics/bottom-rev3.pdf); assembly is [`mech/case/ASSEMBLY.pdf`](https://github.com/mkadie/Chordasaurus/blob/main/mech/case/ASSEMBLY.pdf); the
+pin map is [`docs/PINMAP.md`](https://github.com/mkadie/Chordasaurus/blob/main/docs/PINMAP.md).
 
 ## Where it stands, and honest limits
 
@@ -268,20 +311,22 @@ has also fed many quality-of-life and speed-of-use upgrades back from our other 
 
 ## Files and links
 
-- **Code and every design file:** https://github.com/mkadie/Chordasaurus (`FILES.md` maps where each file is).
+- **Repository:** https://github.com/mkadie/Chordasaurus: the running software ([`aac`](https://github.com/mkadie/Chordasaurus/tree/main/aac), [`app`](https://github.com/mkadie/Chordasaurus/tree/main/app)), the firmware
+  ([`firmware/chord-braille`](https://github.com/mkadie/Chordasaurus/tree/main/firmware/chord-braille)), the bring-up ([`Software_Bringup.md`](https://github.com/mkadie/Chordasaurus/blob/main/Software_Bringup.md), [`setup/unoq`](https://github.com/mkadie/Chordasaurus/tree/main/setup/unoq)) and every design
+  file. [`FILES.md`](https://github.com/mkadie/Chordasaurus/blob/main/FILES.md) maps where each file is.
 - **Videos:** Chordasaurus playlist on YouTube (linked in the Hackster story).
 - **Photos:** Chordasaurus photo album: <https://photos.app.goo.gl/5TufGKTJtt29DNqZ9>
-- **License:** PolyForm Noncommercial 1.0.0; third-party parts keep their own licenses (`NOTICE.md`).
+- **License:** PolyForm Noncommercial 1.0.0; third-party parts keep their own licenses ([`NOTICE.md`](https://github.com/mkadie/Chordasaurus/blob/main/NOTICE.md)).
 - **Credit:** the case's M3 self-tapping screw holes follow Thomas Sanladerer's work at Made with Layers:
   https://www.youtube.com/@MadeWithLayers
 
 ## Hackster attachments
 
-- **Code:** "Chordasaurus firmware, app and design files", linked to https://github.com/mkadie/Chordasaurus (the
+- **Code:** "Chordasaurus software, firmware and design files", linked to https://github.com/mkadie/Chordasaurus (the
   old chord_braille link was removed on 13 Dec).
 - **Schematics:** primary board schematic and layout, rev4; bottom board schematic and layout, rev3 (unchanged in
   rev4). All EAGLE-format files from Fusion.
-- **CAD:** `mech/case/fusion/chord_braille_candidate.f3d` (the contest asks for the Fusion design file).
+- **CAD:** [`mech/case/fusion/chord_braille_candidate.f3d`](https://github.com/mkadie/Chordasaurus/blob/main/mech/case/fusion/chord_braille_candidate.f3d) (the contest asks for the Fusion design file).
 
 ## Submission checklist (delete before publishing)
 
@@ -291,7 +336,7 @@ has also fed many quality-of-life and speed-of-use upgrades back from our other 
 - [x] Code repository public (Chordasaurus, 12 Dec), and the Hackster code link points at it.
 - [x] Exploded-view animation from Fusion: https://youtu.be/JqtC0BCRixw.
 - [x] Bench photos (§ Developed on Arduino boards).
-- [ ] Use video: T-Rex recording a quick one: chord a sentence, braille with speech, Talk.
+- [x] Use video: https://youtu.be/RYt4QuFraj4.
 - [ ] Fusion `.f3d` in the Hackster CAD section: `mech/case/fusion/chord_braille_candidate.f3d`.
 - [ ] Fusion and bench photos uploaded into the Hackster story.
 - [ ] PCBWay enclosure linked.

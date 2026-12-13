@@ -6,7 +6,8 @@ the history (v1 → v12) and the reason behind each dimension.
 | Path | What |
 |---|---|
 | `release/pcbway_upload_cabled_contest/` | The PCBWay upload for the rev4 board: `top_w_tray`, `tub`, `bezel_insert` STEPs + 18 two-colour key 3MFs (21 rows) |
-| `release/spacers/` | `spacer_frame`, `spacer_4`, `spacer_11` |
+| `release/pcbway_upload_cabled_contest/` | the PCBWay order: panel, tub, bezel, the 18 keys and `SupportFrameWLocators.step` |
+| `archive/spacers-superseded-2026-12-12/` | `spacer_frame`, `spacer_4`, `spacer_11`: replaced by the support frame (T-Rex, 12 Dec 2026); not published |
 | `ASSEMBLY.md` / `ASSEMBLY.pdf`, `assembly/` | Assembly instructions and the key-placement pictures (SW numbers) |
 | `drawings/` | Sections and plans used to check the design |
 | `fusion/` | `chord_braille_variants.f3d`: every printed variant as its own component, for a Fusion configured design (see `README_Fusion.md`; `fusion_variants.py` rebuilds it) |

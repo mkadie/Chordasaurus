@@ -11,7 +11,7 @@ The support frame with board locators, designed by T-Rex in Fusion. It sits in `
 | Same as | the `SupportFrameWLocators` body inside `chord_braille_variants.step` (same face count and size) |
 
 The board stack in the Fusion design (UNO Q 7.0 mm below the primary PCB) was inferred from this frame; see
-`README_Fusion.md`. It is a different part from the CadQuery `release/spacers/spacer_frame.step`
+`README_Fusion.md`. It is a different part from the CadQuery `archive/spacers-superseded-2026-12-12/spacer_frame.step`
 (63 faces, about 20.7 × 80.4 × 101.8 mm).
 
 `fusion_variants.py` reads the frame from a hard-coded upload path (`FRAME = ...`); point it at this file to rebuild
