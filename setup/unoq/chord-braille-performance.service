@@ -1,0 +1,17 @@
+# System (root) unit: CPU governor 'performance' from boot. The image reverts to schedutil on
+# every boot; the project rule is "no timing on the wrong governor", and for the device itself
+# latency beats power (RESULTS 2026-11-19: it is a hand-held talker on USB power, not a battery
+# sensor). Installed by setup/unoq/install.sh (root step). Undo: systemctl disable it.
+[Unit]
+Description=chord_braille: CPU governor performance
+DefaultDependencies=no
+After=sysinit.target
+Before=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'for g in /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor; do echo performance > $g; done; cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor'
+StandardOutput=journal
+
+[Install]
+WantedBy=multi-user.target

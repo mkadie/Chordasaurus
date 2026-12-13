@@ -1,0 +1,475 @@
+@title High-school word vocabulary — library tree, draft 2
+@profile student through high school; words for building sentences
+@fill 8
+# Opened with: left thumb + 4 (Words). Fixed tree = the core a student needs;
+# anything else comes from braille, autocomplete, or the user's own Words list.
+# Shelves pinned by finger: 1 people, 4 actions, 2 describing, 5 little words,
+# 3 needs, 6 things, places and time, 7 my topics, 8 Spell it (opens the Spell it mode).
+# Draft 2 (2026-12-04): 7 categories + Spell it (LIBRARY.md). Needs = People/body, People/safety,
+# School/my supports + new; Things and places + Time merged; School + Interests merged into My topics.
+# Indented groups sit one level deeper (depth 4 + 5): see compact_to_lib.py.
+# @fill 8 (2026-12-10, hybrid input): every list may use all 8 keys; words past the free keys are reached by
+# opening the list (tap), not by one chord. Words added 2026-12-10 are appended, so no learned path moved.
+
+== People | say=people | key=1
+-- pronouns
+I: me, my, mine, myself, I'm, I'll, I'd, I've
+you: your, yours, yourself, you're, you all, you'll, you'd, you've
+we: us, our, ours, ourselves, we're, we'll, we'd, we've
+he: him, his, himself, he's, boy, he'll, he'd, man
+she: her, hers, herself, she's, girl, she'll, she'd, woman
+they: them, their, theirs, themselves, they're, they'll, they'd, they've
+each other: one another, themself, yourselves, oneself
+you guys: all of you, all of us, all of them, everyone else
+-- family
+parent: mom, dad, parents, brother, sister, mother, father, stepparent
+grandma: grandpa, grandparent, aunt, uncle, cousin, grandmother, grandfather, great-grandma
+baby: son, daughter, child, kid, twin, children, kids, toddler
+stepmom: stepdad, stepbrother, stepsister, foster parent, guardian, adoptive parent, birth parent, foster family
+pet: dog, cat, fish, bird, hamster, rabbit, guinea pig, turtle
+relative: niece, nephew, godparent, family friend, neighbor, godchild, in-laws, family member
+husband: wife, spouse, fiance, ex, married, divorced
+siblings: older brother, younger sister, half brother, half sister, only child
+-- friends
+friend: best friend, classmate, teammate, partner, buddy, close friend, old friend, new friend
+boyfriend: girlfriend, crush, date, relationship, breakup, dating, ex-boyfriend, ex-girlfriend
+group: squad, team, crew, community, everyone, the class, my people, the gang
+someone: somebody, anyone, nobody, everybody, people I know, someone else, no one, anybody
+name: first name, last name, nickname, username, my pronouns, full name, middle name, nameplate
+guest: visitor, stranger, new kid, roommate, host, newcomer, company, houseguest
+online friend: pen pal, gaming friend, internet friend
+acquaintance: peer, colleague, frenemy, ally
+-- school staff
+teacher: aide, para, substitute, tutor, coach, special ed teacher, homeroom teacher, art teacher
+principal: counselor, school nurse, secretary, librarian, custodian, vice principal, dean, attendance office
+therapist: speech therapist, occupational therapist, physical therapist, case manager, psychologist
+student: freshman, sophomore, junior, senior, graduate, middle schooler, transfer student, classmates
+bus driver: lunch staff, security guard, office staff, parent volunteer, mentor, crossing guard volunteer, janitor, coaches
+boss: coworker, manager, customer, interviewer, employer, supervisor, client, staff
+-- helper
+doctor: specialist, dentist, eye doctor, pharmacist, paramedic, surgeon, therapist on call, vet
+police officer: firefighter, lifeguard, crossing guard, park ranger, soldier, detective, judge, lawyer
+driver: pilot, mechanic, cashier, server, chef, delivery driver, mail carrier, barber
+caregiver: support worker, job coach, interpreter, babysitter, nanny, personal care attendant, home nurse, respite worker
+artist: musician, singer, actor, dancer, writer, photographer, comedian, poet
+scientist: engineer, programmer, designer, builder, farmer, astronaut, inventor, mathematician
+-- groups
+adults: grown-ups, teenagers, seniors, little kids, babies
+men: women, ladies, gentlemen, nonbinary people
+neighbors: locals, tourists, the public, the crowd
+== Actions | say=actions | key=4
+-- moving
+go: come, leave, stay, move, walk, went, going, gone
+run: jump, climb, dance, swim, ride, skip, crawl, roll
+sit: stand, lie down, get up, sleep, wake up, sit down, kneel, lean
+turn: push, pull, carry, lift, drop, bring, put, pick up
+stop: start, wait, hurry, finish, continue, begin, pause, quit
+drive: fly, travel, visit, return, arrive, commute, sail, ride the bus
+-- core verbs
+want: need, like, love, hate, prefer, wanted, wants, would like
+have: get, give, take, keep, share, got, gave, lend
+make: do, use, try, fix, build, made, break, put together
+help: let, allow, ask, tell, show, helped, support, guide
+be: is, am, are, was, were, become
+can: can't, will, won't, should, must, cannot, shouldn't, need to
+-- thinking
+think: know, remember, forget, understand, believe, thought, knew, realize
+learn: study, practice, teach, explain, solve, get better at, memorize, figure out
+decide: choose, plan, guess, wonder, imagine, pick, vote on, make up my mind
+feel: hope, worry, care, miss, wish, felt, fear, enjoy
+notice: pay attention, focus, ignore, compare, check, look at, observe, double-check
+mean: matter, seem, depend, happen, change, meant, lead to, appear
+-- talking
+say: talk, speak, call, text, chat, said, tell me, communicate
+listen: hear, answer, reply, repeat, interrupt, respond, mention, announce
+read: write, spell, type, draw, print, sign, copy, underline
+agree: disagree, argue, discuss, apologize, complain, promise, forgive, compromise
+joke: laugh, smile, cry, yell, whisper, giggle, frown, scream
+greet: invite, introduce, welcome, congratulate, thank, meet, wave, say hi
+-- senses
+see: look, watch, find, search, hide, saw, seen, spot
+touch: hold, hug, shake, squeeze, tap, pat, rub, kiss
+taste: smell, sniff, chew, swallow, bite, lick, sip, spit
+eat: drink, cook, bake, order, feed, ate, snack on, have lunch
+wear: get dressed, wash, brush, shower, tidy up, put on, take off, change clothes
+open: close, lock, unlock, turn on, turn off, plug in, unplug, shut
+-- free time
+play: win, lose, score, throw, catch, kick, bounce, tag
+post: record, upload, download, stream, scroll, follow, unfollow, mute
+sing: hum, rap, perform, rehearse, act, play music, whistle, clap
+create: paint, design, sew, craft, invent, knit, color in, sculpt
+shop: buy, sell, pay, spend, save, borrow, return it, trade
+celebrate: party, relax, chill, hang out, have fun, go out, sleep over, take a trip
+-- jobs and tasks
+work: earn, apply, volunteer, intern, hire, get paid, clock in, clock out
+submit: turn in, hand in, complete, redo, review, start over, proofread, email it
+test: quiz, grade, pass, fail, retake, cheat, cram, study for it
+present: research, edit, revise, cite, outline, summarize, brainstorm, draft
+organize: sort, list, label, prepare, arrange, clean out, put away, plan ahead
+count: add, subtract, multiply, divide, measure, estimate, round up, calculate
+-- chores
+clean up: wash dishes, vacuum, do laundry, take out the trash, make the bed
+set the table: clear the table, load the dishwasher, wipe the table, sweep
+get ready: pack, unpack, get my stuff
+go to bed: brush my teeth, take a bath, turn out the light
+take care of: water the plants, walk the dog, feed the cat
+
+== Describing | say=describe | key=2
+-- judging
+good: bad, great, okay, fine, terrible, so-so, excellent, not bad
+right: wrong, true, false, correct, incorrect, exactly, mistake, accurate
+easy: hard, simple, difficult, tricky, confusing, complicated, challenging, clear
+fun: boring, interesting, funny, weird, cool, exciting, silly, scary
+same: different, similar, opposite, other, another, equal, alike, unique
+important: special, normal, strange, real, fake, serious, urgent, typical
+-- size and amount
+big: little, small, huge, tiny, medium, large, giant, bigger
+long: short, tall, wide, narrow, thick, longer, shorter, taller
+heavy: light, full, empty, thin, flat, round, straight, curved
+more: less, most, least, enough, too much, too many, not enough, extra
+all: some, none, many, few, every, a lot, a little, plenty
+whole: half, part, piece, each, both, double, a pair, neither
+-- feelings
+happy: sad, mad, scared, calm, proud, angry, upset, glad
+excited: nervous, anxious, bored, embarrassed, jealous, frustrated, annoyed, shy
+tired: sleepy, awake, energetic, relaxed, stressed, exhausted, hyper, sick of it
+confused | key=7: certain, unsure, curious, surprised, lonely, hopeful, grateful, disappointed
+worried: afraid, terrified, shocked, overjoyed
+loved: cared for, respected, ignored, left out, included
+-- colors and shapes
+color: red, orange, yellow, green, blue, teal, navy, light blue
+purple: pink, brown, black, white, gray, beige, maroon, turquoise
+gold: silver, rainbow, bright, dark, pale, neon, colorful, see-through
+shape: circle, square, triangle, rectangle, star, heart shape, hexagon, line
+oval: diamond, cube, sphere, cylinder, cone, pyramid, arrow, curve
+pattern: stripes, dots, plaid, solid, shiny, spots, checkered, sparkly
+-- qualities
+fast: slow, quick, early, late, on time, speedy, delayed, right away
+loud: quiet, noisy, silent, soft, rough, deafening, muffled, gentle
+clean: dirty, messy, neat, wet, dry, spotless, smelly, tidy
+new: old, young, fresh, used, modern, ancient, brand new, vintage
+high: low, nearby, far, deep, shallow, far away, upstairs, downstairs
+nice: kind, rude, polite, friendly, unkind, generous, selfish, thoughtful
+-- adverbs
+always: never, sometimes, often, usually, again, once, twice, forever
+very: really, extremely, too, almost, just, super, pretty much, kind of
+maybe: probably, definitely, actually, already, still, certainly, of course, perhaps
+together: alone, apart, instead, also, only, either, as well, except
+well: badly, carefully, quickly, slowly, quietly, easily, loudly, gently
+first: next, then, last, finally, later, third, fourth, at the end
+-- my opinion
+favorite: best, worst, better, worse, perfect, best ever, top, least favorite
+beautiful: pretty, ugly, cute, handsome, gorgeous, lovely, stunning, plain
+awesome: amazing, awful, gross, delicious, yummy, incredible, fantastic, horrible
+smart: creative, brave, honest, patient, lazy, clever, strong, independent
+busy: free, ready, done, available, missing, occupied, unavailable, finished
+possible: impossible, necessary, fair, unfair, allowed, required, optional, not allowed
+-- touch and taste
+smooth: bumpy, sticky, slippery, fluffy, squishy
+sweet: sour, salty, spicy, bitter, crunchy, juicy
+
+== Little words | say=little words | key=5
+-- pointing words
+the: a, an, this, that, these, that one, this one, which one
+those: any, such, which, whose, whatever, whoever, whichever, whenever
+here: there, where, everywhere, somewhere, nowhere, over here, over there, anywhere
+it: its, it's, thing, something, nothing, itself, the thing, one thing
+one: ones, own, else, everything, anything, another one, each one
+and: but, or, so, because, if, however, therefore, or else
+-- position
+in: on, at, to, into, onto, within, upon
+up: down, over, under, above, below, upside down, underneath, on top
+out: off, inside, outside, through, around, out of, beyond, away from
+by: next to, near, beside, between, behind, close to, among, in the middle
+in front of: across, along, against, toward, away, ahead, backward, forward
+with: without, for, of, from, about, per, except for, instead of
+-- questions
+what: who, when, why, how, whom, what's, who's, how's
+how many: how much, how long, how often, what time, what kind, how far, how old, which way
+does: did, doing, don't, didn't, has done, do you, does it, did it
+could: would, might, may, shall, ought to, couldn't, wouldn't, gonna
+has: had, having, been, being, isn't, hadn't, will be
+wasn't: weren't, aren't, doesn't, haven't, hasn't
+-- social words
+not: no, yes, nope, yeah, sure, maybe not, of course not, not really
+please: thank you, sorry, excuse me, you're welcome, bless you, thanks, no thank you, pardon
+hi: hello, bye, goodbye, see you, good morning, good night, good afternoon, hey
+oh: wow, oops, uh-oh, hmm, yay, ouch, yuck, whoa
+um: uh, you know, anyway, by the way, I mean, basically, I guess, like I said
+than: as, even, though, although, unless, whether, otherwise, rather than
+-- time order
+before: after, during, until, since, while, afterward, by then, in time
+right now: at first, at last, soon enough, meanwhile, eventually, at once, from now on, for now
+every time: each time, any time, this time, next time, last time
+earlier: later on, in a while, just now, a long time ago
+-- punctuation | say=punctuation
+period | text=. : comma, question mark, exclamation point, colon, semicolon
+quotation marks: apostrophe, hyphen, dash, parentheses, slash
+capital letter: lowercase, space, new line, new paragraph, bullet
+at sign: hashtag, ampersand, dollar sign, percent sign, asterisk
+-- endings | say=word endings
+-s: -es, -ed, -ing, 's, n't
+-er: -est, -ly, -ful, -less, -ness
+un-: re-, pre-, dis-, non-, mis-
+-- numbers
+two: three, four, five, six, seven, eight, nine
+ten: eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen
+eighteen: nineteen, twenty, thirty, forty, fifty, sixty, seventy
+eighty: ninety, hundred, thousand, million, billion
+zero: number, plus, minus, equals, percent
+
+== Needs | say=I need | key=3
+-- basic needs
+bathroom: toilet, pee, poop, wash hands, change me, diaper, pad, catheter
+hungry: thirsty, starving, stuffed, picky, satisfied, had enough, snack time, more please
+comfortable: uncomfortable, hot, cold, warm, sweaty, freezing, chilly, cool down
+move me: turn me, sit up, scoot over, stretch, help me up, lower me, reposition, roll over
+rest: nap, take a break, lie back, quiet time, sleep in, quiet please, close my eyes
+glasses: hearing aid, wheelchair, walker, crutches, cane, brace, splint, prosthetic
+-- medical
+hurt: pain, sick, injured, bleeding, broken, bruise, cut, sprain
+dizzy: nauseous, itchy, sore, headache, cough, weak, faint, short of breath
+fever: chills, rash, cramps, stomachache, throw up, allergic reaction, diarrhea, sneeze
+sharp: dull, burning, throbbing, aching, numb, stabbing, tingling, pressure
+medicine: allergy, inhaler, seizure, shot, appointment, pills, dose, prescription
+nurse: hospital, clinic, emergency room, x-ray, waiting room, ambulance, surgery, checkup
+-- my supports | say=I need support
+extra time: quiet space, copy of notes, read aloud, larger print, movement break, breaks, visual schedule, fidget tool
+accommodation: IEP, 504 plan, my aide, my device, my schedule, modified work, assistive technology, my plan
+explain again: show me, slow down, one more time, give an example, check my work, say it again, write it down, in other words
+my turn: your turn, partner work, group work, by myself, take turns, your choice, my choice, whose turn
+raise hand: call on me, I know, I'm done, I need help, I'm stuck, I have a question, may I go, I agree
+talker: battery, charge it, my voice, volume, update, turn up, low battery, it's broken
+-- safety
+safe: unsafe, danger, emergency, careful, warning, in danger, help now, call for help
+bully: tease, hit, shove, mean to me, threat, pushed me, kicked me, cyberbully
+private: my body, unwanted touch, not okay, secret, trust, don't touch, tell an adult, feels wrong
+leave me alone: give me space, not now, stop it, go away, back off, don't do that, let go, I said no
+privacy: boundaries, consent, personal space, permission, my password, my rights, my information, keep out
+-- body
+head: face, eyes, ears, nose, mouth, cheek, forehead, eyebrows
+hand: arm, finger, thumb, wrist, elbow, fingers, nails, palm
+leg: foot, knee, toes, ankle, hip, feet, thigh, heel
+back: neck, shoulder, chest, stomach, skin, belly, waist, bottom
+teeth: tongue, lips, throat, hair, chin, gums, jaw, beard
+heart: lungs, brain, bones, muscles, blood, kidneys, liver, nerves
+-- calm down
+stress: anxiety, depression, coping, self-care, mental health, grief, trauma, wellness
+overwhelmed: sensory overload, meltdown, shutdown, panic attack, breathe, need quiet, need space, count to ten
+too loud: too bright, too crowded, too fast, too close, too many people, too dark, too noisy
+earplugs: sunglasses, weighted blanket, stress ball, chew toy, dim the lights, noise-canceling headphones, fidget toy, quiet corner
+therapy: counseling, support group, check-in, safe person, talk to someone, mindfulness, journal, meditation
+-- help me
+help me with: open this, reach it, pick it up, put it back, hold this
+come here: come with me, wait for me, follow me, find my mom
+phone home: call my mom, call my dad, call 911, call my caregiver
+I'm lost: where am I, take me home, I can't find it, lost and found
+
+== Things, places and time | say=things | key=6
+-- food
+breakfast: cereal, eggs, toast, pancakes, waffles, oatmeal, bagel, yogurt
+sandwich: pizza, burger, hot dog, tacos, pasta, noodles, rice, soup
+fruit: apple, banana, grapes, strawberry, watermelon, pear, peach, blueberries
+vegetable: carrot, salad, broccoli, corn, potato, peas, beans, tomato
+snack: chips, cookie, candy, popcorn, ice cream, crackers, pretzels, chocolate
+water: juice, milk, soda, coffee, tea, hot chocolate, smoothie, lemonade
+dinner: supper, dessert, leftovers, takeout, meal, lunchbox
+meat: chicken, beef, pork, turkey, bacon, steak, ham
+-- clothes
+shirt: pants, shorts, dress, skirt, hoodie, jeans, sweater, t-shirt
+shoes: socks, boots, sneakers, sandals, slippers, flip-flops, heels, shoelaces
+jacket: coat, hat, gloves, scarf, raincoat, mittens, beanie, cap
+pajamas: underwear, swimsuit, uniform, jersey, costume, robe, bra, leggings
+jewelry: wristwatch, earrings, necklace, bracelet, ring, hair tie, makeup, belt
+bag: wallet, purse, keys, umbrella, face mask, suitcase, lunch bag, ID card
+outfit: style, size, fits, too big, too small
+-- technology
+phone: computer, TV, game console, smartwatch, speaker, earbuds, landline, smart speaker
+internet: wifi, password, account, email, website, login, search engine, link
+app: video, photo, playlist, podcast, message, game app, selfie, GIF
+social media: follower, comment, profile, reel, notification, DM, status, viral
+screen: keyboard, mouse, camera, microphone, printer, touchscreen, cable, USB
+robot: 3D printer, drone, Arduino, circuit, code, AI, sensor, motor
+-- at home
+home: house, apartment, bedroom, living room, kitchen, garage, basement, dining room
+bed: pillow, blanket, couch, desk, lamp, chair, shelf, closet
+door: window, wall, floor, ceiling, yard, roof, porch, mailbox
+sink: bathtub, towel, soap, toothbrush, shampoo, toilet paper, mirror, hairbrush
+fridge: stove, microwave, oven, dishwasher, freezer, toaster, blender, trash can
+plate: cup, bowl, fork, spoon, knife, glass, napkin, straw
+-- places
+store: mall, grocery store, pharmacy, bank, gas station, post office, hair salon, laundromat
+restaurant: cafe, fast food, food court, pizza place, bakery, coffee shop, diner, ice cream shop
+park: beach, pool, zoo, museum, movie theater, playground, aquarium, bowling alley
+transportation:
+  car: truck, van, taxi, motorcycle, SUV, minivan, rideshare
+  bike: scooter, skateboard, e-bike, tricycle
+  train: subway, plane, helicopter, tram
+  boat: ship, ferry, canoe, kayak
+town:
+  city: neighborhood, street, downtown, country, village, suburb
+  airport: train station, bus station, port
+  hotel: camp, stadium, church, mosque, temple, synagogue
+road:
+  sidewalk: crosswalk, ramp, traffic light, highway, parking space, stop sign, bike lane
+  ticket: bus pass, pickup, seat belt, gas, fare, map, directions
+  left: straight ahead, turn left, turn right, go back
+  north: south, east, west
+  accessible
+-- time
+today:
+  now: soon, later today, this morning
+  tomorrow: yesterday, tonight, the day after tomorrow, last night
+  morning: afternoon, evening, night
+  noon: midnight
+week:
+  day: hour, minute, second, moment, a while, all day
+  weekend
+  month: year, decade, century
+  o'clock: half past, quarter past, quarter to
+calendar:
+  the date: birthday, anniversary, deadline, due date
+  Monday: Tuesday, Wednesday, Thursday, Friday
+  Saturday: Sunday, weekday, no school, day off
+  this week: every day, someday, next week, last week, this weekend
+  past: the future, ago, recently, lately, back then, nowadays
+weather:
+  sunny: cloudy, rainy, windy, snowy, foggy, stormy, humid
+  temperature: degrees, forecast, heat wave, hot outside, cold outside
+  storm: thunder, lightning, hail, tornado, hurricane, flood
+  rain: snow, fog, ice, drizzle, puddle, sleet
+season:
+  January: February, March, April
+  May: June, July, August
+  September: October, November, December
+  spring: summer, fall, winter, school holidays
+holiday:
+  New Year: Valentine's Day, Independence Day, Halloween, Thanksgiving
+  winter holidays: Christmas, Hanukkah, Kwanzaa, Lunar New Year
+  celebration: wedding, reunion, festival, birthday party
+  Eid: Diwali, Passover, Easter, Ramadan
+-- stuff
+money: dollar, cent, cash, card, coins, bill, budget, allowance
+price: cost, sale, cheap, expensive, tax, discount, receipt, refund
+box: bottle, tin can, jar, package, container, basket, envelope, bucket
+tool: hammer, screwdriver, tape, glue, scissors, wrench, drill, stapler
+toy: ball, puzzle, fidget, playing cards, building blocks, doll, stuffed animal, LEGO
+gift: birthday present, balloon, cake, candle, wrapping paper, gift card, party favor, thank-you card
+
+== My topics | say=my topics | key=7
+# Thematic: meant to be swapped per user (school, work, hobbies) like the phrase tree's topic shelf.
+-- classes
+English: reading, writing, literature, grammar, poetry, vocabulary, book report, speech
+math: algebra, geometry, statistics, calculus, trigonometry, fractions, equations, graphs
+science: biology, chemistry, physics, earth science, lab report, experiment, hypothesis, microscope
+history: social studies, government, geography, economics, civics, war, ancient history, timeline
+electives:
+  art: photography, drama, ceramics, painting
+  music class: band, choir
+  PE: health class
+  computer class: coding, career tech
+  world language
+exam:
+  midterm: final, unit test, pop quiz
+  standardized test: SAT, ACT
+  report card: GPA, credit, transcript, diploma
+  honor roll
+-- school
+homework:
+  assignment: project, essay, worksheet, packet
+  book: notebook, folder, binder, textbook
+  dictionary
+schedule:
+  first period: second period, third period, fourth period, fifth period
+  sixth period
+  class period: block, bell, passing period, homeroom
+  free period: study hall, advisory, assembly, lunch break
+  early release
+classroom:
+  hallway: locker, stairs, elevator
+  library: auditorium, computer lab, art room, music room
+  office: nurse's office, counselor's office, main office
+  cafeteria: lunch, lunch line, tray, lunch card
+  resource room: sensory room
+pencil:
+  pen: eraser, highlighter, ruler
+  paper
+  calculator: laptop, tablet, charger
+  headphones
+  backpack
+semester:
+  quarter: trimester, summer school, school year, vacation
+  absent: tardy, excused, unexcused
+  detention: suspension
+  field trip: pep rally, prom, homecoming, graduation
+  game day
+campus:
+  building: entrance, exit, portable
+  bus: bus stop, parking lot
+  field: track, courtyard
+  gym
+  table: seat
+-- learning
+example: idea, topic, fact, opinion, evidence, theory, concept, question
+problem: solution, result, method, process, step, error, strategy, formula
+main idea: detail, summary, conclusion, introduction, thesis, paragraph, sentence, theme
+source: article, web page, citation, quotation, chapter, encyclopedia, documentary, author
+define: definition, analyze, evaluate, predict, infer, illustrate, classify, interpret
+cause: effect, reason, purpose, contrast, compare and contrast, consequence, impact, connection
+-- sports and games
+sports: basketball, football, soccer, baseball, softball, lacrosse, cheerleading, rugby
+tennis: volleyball, golf, hockey, wrestling, track and field, badminton, bowling, pickleball
+swimming: running, cycling, gymnastics, martial arts, skating, skiing, snowboarding, yoga
+player: fan, referee, trophy, championship, highlight, goalie, captain, mascot
+adaptive sports: wheelchair basketball, sled hockey, boccia, power soccer, Special Olympics, goalball, wheelchair racing, adaptive skiing
+games:
+  video game: level, boss fight, controller, character
+  multiplayer
+  board game: chess, checkers, dice, card game
+  trivia
+-- music and shows
+music: song, album, concert, lyrics, beat, melody, rhythm, radio
+pop: rock, hip hop, country music, jazz, classical, R&B, metal, k-pop
+guitar: piano, drums, violin, trumpet, ukulele, flute, saxophone, bass
+karaoke: duet, solo, high note, harmony, cover song
+movie:
+  TV show: series, episode, cartoon, anime
+  streamer: channel, subscribe, livestream, creator
+  vlog
+  comedy: horror, action movie, mystery, fantasy
+  sci-fi
+story: novel, comic, graphic novel, manga, audiobook, fairy tale, poem, biography
+-- after school
+club: robotics, debate, yearbook, student council, theater, chess club, band practice, drama club
+tryouts: game, match, tournament, sports season, team practice, warm-up, halftime, overtime
+driver's license: learner's permit, driving test, car insurance, parking pass, car keys
+college: university, community college, trade school, apprenticeship, scholarship, major, dorm, campus tour
+career: resume, interview, job application, paycheck, internship, job, salary, promotion
+future: goal, dream, independence, adulthood, moving out, plans, retirement, success
+-- world
+animal: horse, cow, lion, bear, snake, elephant, monkey, tiger
+nature:
+  tree: flower, grass, leaf, plant, bush, seed
+  garden
+  ocean: river, lake, pond, waterfall
+  mountain: forest, desert, hill, valley
+sky:
+  sun: moon, stars, planet, comet
+  cloud
+  earth: environment, climate, energy, solar power
+  recycle: pollution
+news:
+  election: vote, law, rights, president, mayor, governor, congress
+  culture: language, tradition, religion, heritage
+  flag
+disability:
+  accessibility: ADA, autism, blind, deaf, wheelchair user, sign language, low vision
+  justice: equality, fairness, protest, charity
+  kindness
+identity:
+  hobby: collecting, gardening, fishing, hiking
+  camping
+  gender: values, beliefs, personality, self-advocacy
+
+== Spell it | say=spell it | key=8 | kind=spell
+# No children: committing it opens the Spell it mode (aac/app/device.py _commit, docs/SPELL.md).

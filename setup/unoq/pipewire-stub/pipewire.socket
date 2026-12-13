@@ -1,0 +1,7 @@
+[Unit]
+Description=PipeWire stub socket (chord_braille: satisfies arduino-app-cli's start command; no PipeWire here)
+[Socket]
+ListenStream=%t/chord-braille-pipewire-stub
+Service=pipewire-stub.service
+[Install]
+WantedBy=sockets.target

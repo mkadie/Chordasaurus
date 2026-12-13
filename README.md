@@ -33,6 +33,8 @@ raised braille; [`docs/KEY-LABELS.md`](docs/KEY-LABELS.md) explains the labels a
 | Schematics and BOM | [`hw/schematics/`](hw/schematics/), [`hw/BOM-chord_braille-v2.xlsx`](hw/BOM-chord_braille-v2.xlsx) |
 | Assembly and key labels | [`mech/case/ASSEMBLY.md`](mech/case/ASSEMBLY.md), [`docs/KEY-LABELS.md`](docs/KEY-LABELS.md) |
 | Printed parts | [`mech/case/release/`](mech/case/release/) (STEP and 3MF, the PCBWay set) |
+| Setting up a unit | [`Software_Bringup.md`](Software_Bringup.md), then [`setup/unoq/install.sh`](setup/unoq/install.sh) on the board |
+| The software | [`aac/`](aac/) (the talker, on the Linux side), [`app/`](app/) (the Arduino App), [`firmware/`](firmware/) (the keys, knob and screen, on the MCU), [`bin/`](bin/) (board checks and flashing) |
 | Write-ups | [`LCD_Mayham.md`](LCD_Mayham.md) (screens), [`autotuning.md`](autotuning.md) (sound and picture testing) |
 | Videos and photos | [Chordasaurus on YouTube](https://www.youtube.com/playlist?list=PLUwFmgm2PZjk) · [photo album](https://photos.app.goo.gl/5TufGKTJtt29DNqZ9) |
 
@@ -41,10 +43,11 @@ raised braille; [`docs/KEY-LABELS.md`](docs/KEY-LABELS.md) explains the labels a
 Assistive devices are our passion. We build them and give them away, one person, one device. The software was
 written with the help of Claude (Anthropic), which shows in the commit trailers.
 
-**What is here:** the results: the Fusion design, the printed-part files, schematics, board files, BOM, the
-write-ups and photos. **What is not:** the software, firmware, generator scripts and lab notes stay in our private
-development repository, which this one is published from. Docs that mention a script or a code path refer to
-that repository.
+**What is here:** everything to build and run one: the full running software and firmware, the bring-up scripts,
+the final design files (Fusion, STEP, 3MF, schematics, board files, gerbers, PDFs, BOM), the docs and photos. The
+tests of the software run with no hardware attached: `pytest tests/ -q`. **What is not:** the scripts that
+generated the design files and some docs (the CAD, schematic and BOM generators, measurement scripts) stay in our
+private development repository, which this one is published from; docs that mention them refer to that repository.
 
 ## Credits
 

@@ -1,0 +1,228 @@
+#!/usr/bin/env python3
+"""Walk every input and every command of the rev3 boards through the running firmware.
+
+Runs on the UNO Q host (where app/chord-braille's relay sends its events), in a terminal,
+with the App Lab app `chord braille` running:
+
+    ~/.local/share/chord_braille/venv/bin/python ~/chord_braille/bin/boardcheck [--skip-keys]
+
+It listens on the relay's events port, waits for the relay's hello, then asks for each key,
+the encoder, and a yes/no per command, and writes
+~/.local/share/chord_braille/boardcheck-YYYYMMDD-HHMM.json. docs/BRINGUP-BOARDS.md §6.2 says
+what each step means and what a failure points at. Percentiles, not means: a relay that
+stalls once every few keys feels broken and a mean hides it.
+
+No hardware in tests/test_boardcheck.py: the walk takes the BridgeKeys instance and an `ask`
+callable, and the test drives it with the fake relay from test_bridge_keys.
+"""
+import argparse, json, os, pathlib, sys, time
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "aac" / "app"))
+from bridge_keys import BridgeKeys, now_ms     # noqa: E402
+
+TOP = [(0, d, n) for d, n in zip(range(1, 11), ["DOT1", "DOT2", "DOT3", "DOT4", "DOT5", "DOT6",
+                                                 "DOT7 backspace (left pinky)", "DOT8 enter (right pinky)",
+                                                 "SL (left thumb)", "SR (right thumb)"])]
+BOT = [(1, d, n) for d, n in zip(range(1, 9), ["DOT1", "DOT2", "DOT3", "DOT4", "DOT5", "DOT6",
+                                                "DOT7 backspace", "DOT8 enter"])]   # bottom: as seen from above (hw/gen_pins_h.py)
+KEY_NAMES = {1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 6, 7: 7, 8: 8, 9: "SL", 10: "SR"}   # dot -> Device key
+EFFECTS = [(1, "strong click"), (4, "sharp click"), (7, "soft bump"), (10, "double click"),
+           (12, "triple click"), (14, "strong buzz")]
+DETENTS_PER_TURN = 30
+
+
+def percentiles(xs):
+    """p50 / p95 / max of a list (nearest-rank). Empty -> None."""
+    if not xs:
+        return None
+    s = sorted(xs)
+    def p(q):
+        return s[min(len(s) - 1, max(0, int(round(q * len(s) + 0.5)) - 1))]
+    return {"n": len(s), "p50": p(0.50), "p95": p(0.95), "max": s[-1]}
+
+
+def wait_events(bk, want, timeout_s, clock=time.monotonic):
+    """Collect poll() items until want(items) is true or the timeout passes. Returns the items."""
+    items, t0 = [], clock()
+    while clock() - t0 < timeout_s:
+        new = bk.poll()
+        if new:
+            items += new
+            if want(items):
+                return items
+        time.sleep(0.002)
+    return items
+
+
+def wait_link(bk, timeout_s, say=print):
+    got = wait_events(bk, lambda it: any(k in ("hello", "boot", "key") for k, _, _ in it), timeout_s)
+    hellos = [m for k, m, _ in got if k == "hello"]
+    if hellos:
+        say(f"relay heard from {bk.peer}: mcu_seen={hellos[-1].get('mcu_seen')} mcu_age_ms={hellos[-1].get('mcu_age_ms')}")
+    boots = [m for k, m, _ in got if k == "boot"]
+    return {"linked": bool(got), "hellos": len(hellos), "boot": boots[-1] if boots else None}
+
+
+def probe_info(bk, timeout_s=5.0, say=print):
+    """Ask the firmware what it found (display controller, haptics). Returns the parsed dict or {}.
+    This replaces the boot notify, which the relay nearly always misses (MCU boots first)."""
+    bk.poll()
+    bk.send("get_info")
+    got = wait_events(bk, lambda it: any(k == "other" and m.get("ev") == "info" for k, m, _ in it), timeout_s)
+    texts = [m["text"] for k, m, _ in got if k == "other" and m.get("ev") == "info"]
+    if not texts:
+        say("no get_info answer (older firmware?): display and haptics unknown")
+        return {}
+    info = dict(kv.split("=", 1) for kv in texts[-1].split() if "=" in kv)
+    say(f"firmware says: {texts[-1]}")
+    return info
+
+
+def walk_keys(bk, keys, ask=None, say=print, timeout_s=20.0):
+    """For each (set, dot, name): prompt, wait for a press+release, judge it. Returns per-key records."""
+    out = []
+    for kset, dot, name in keys:
+        bk.poll()                                             # drop anything stale
+        say(f"\n>>> press and release:  {'TOP' if kset == 0 else 'BOTTOM'}  {name}")
+        t_ask = now_ms()
+        got = wait_events(bk, lambda it: sum(1 for k, p, _ in it if k == "key" and not p["pressed"]) >= 1
+                          and sum(1 for k, p, _ in it if k == "key" and p["pressed"]) >= 1, timeout_s)
+        # settle: any bounce after the release arrives within a few ms
+        got += wait_events(bk, lambda it: False, 0.05)
+        edges = [(p, t) for k, p, t in got if k == "key"]
+        rec = {"set": kset, "dot": dot, "name": name, "edges": len(edges), "ok": False,
+               "got": [{"set": p["set"], "k": p["k"], "pressed": p["pressed"], "t": t, "t_rx": p.get("t_rx")} for p, t in edges],
+               "press_ms": None}
+        if not edges:
+            rec["why"] = "nothing arrived"
+        else:
+            first = edges[0][0]
+            expect_k = KEY_NAMES[dot]
+            if first["set"] != kset or first["k"] != expect_k:
+                rec["why"] = f"expected set {kset} key {expect_k}, got set {first['set']} key {first['k']}"
+            elif not first["pressed"]:
+                rec["why"] = "first edge was a release (key was already down?)"
+            elif len(edges) != 2:
+                rec["why"] = f"{len(edges)} edges for one press (bounce or extra key)"
+            else:
+                rec["ok"] = True
+            if len(edges) == 2 and edges[0][0]["pressed"] and not edges[1][0]["pressed"]:
+                rec["press_ms"] = edges[1][1] - edges[0][1]
+        say(("    ok" if rec["ok"] else "    FAIL: " + rec.get("why", "?")) + f"   edges={rec['edges']} press_ms={rec['press_ms']}")
+        out.append(rec)
+    return out
+
+
+def walk_encoder(bk, ask, say=print, timeout_s=15.0):
+    res = {}
+    for label, sign in (("clockwise", 1), ("counter-clockwise", -1)):
+        bk.poll()
+        say(f"\n>>> turn the encoder ONE full slow turn {label}, then press it once")
+        got = wait_events(bk, lambda it: any(k == "encoder" and p["what"] == "ENC_PRESS" for k, p, _ in it), timeout_s)
+        steps = [p["what"] for k, p, _ in got if k == "encoder" and p["what"] != "ENC_PRESS"]
+        down = steps.count("ENC_DOWN"); up = steps.count("ENC_UP")
+        pressed = any(k == "encoder" and p["what"] == "ENC_PRESS" for k, p, _ in got)
+        res[label] = {"down": down, "up": up, "press_seen": pressed,
+                      "ok": pressed and (down if sign > 0 else up) == DETENTS_PER_TURN and (up if sign > 0 else down) == 0}
+        say(f"    steps: +{down} -{up}  press={'yes' if pressed else 'NO'}  expected {DETENTS_PER_TURN} one way, 0 the other")
+    return res
+
+
+def walk_commands(bk, ask, say=print, haptics=True, backlight_wired=False):
+    """backlight_wired: the 14-pin ALI module's LED pin is tied to +3V3 through the BACKLIGHT 0R
+    jumper, so the backlight command cannot do anything there; record that instead of asking."""
+    res = {}
+    if haptics:
+        for fx, name in EFFECTS:
+            bk.send("haptic", fx); time.sleep(0.6)
+            res[f"haptic_{fx}"] = {"name": name, "felt": ask(f"effect {fx} ({name}): felt it?")}
+        bk.send("haptic_autocal")
+        res["haptic_autocal"] = {"ran": ask("auto-calibration (a ~1 s buzz): heard/felt it?")}
+    else:
+        res["haptics"] = "skipped: firmware reported no DRV2605L"
+    if backlight_wired:
+        bk.send("backlight", False); bk.send("backlight", True)
+        res["backlight"] = "n/a: 14-pin module, LED hard-wired to +3V3 (BACKLIGHT 0R)"
+    else:
+        bk.send("backlight", False); res["backlight_off"] = ask("backlight OFF now?")
+        bk.send("backlight", True);  res["backlight_on"] = ask("backlight back ON?")
+    bk.send("flip", True);       res["flip"] = ask("screen upside down now?")
+    bk.send("flip", False);      res["unflip"] = ask("screen the right way up again?")
+    bk.send("amp_enable", True); res["amp_on"] = ask("amp ON: a soft pop or hiss at the speaker is fine, so is silence. Anything loud or hot? (answer y if OK)")
+    bk.send("amp_enable", False); res["amp_off"] = ask("amp OFF again (silence)?")
+    bk.send("bottom_enable", False); say("\n>>> bottom keys DISABLED: press any bottom key for 3 s")
+    bk.poll(); got = wait_events(bk, lambda it: any(k == "key" for k, _, _ in it), 3.0)
+    res["bottom_disabled_silent"] = not any(k == "key" for k, _, _ in got)
+    bk.send("bottom_enable", True)
+    say("    " + ("ok, nothing arrived" if res["bottom_disabled_silent"] else "FAIL: a key event arrived while disabled"))
+    return res
+
+
+def summarise(keys, bk):
+    """Percentiles of press duration and of the relay delay above best case. The latter is
+    t_rx - t_host per edge: the MCU stamp placed on the host clock by the running-MINIMUM
+    offset, so the fastest edge seen defines zero and every other edge shows what the
+    container / UDP path added on top. Absolute MCU -> host latency is not observable here."""
+    press = [r["press_ms"] for r in keys if r["press_ms"] is not None]
+    delays = [g["t_rx"] - g["t"] for r in keys for g in r["got"] if g.get("t_rx") is not None]
+    return {"keys_ok": sum(1 for r in keys if r["ok"]), "keys_total": len(keys),
+            "press_ms": percentiles(press), "relay_delay_above_min_ms": percentiles(delays),
+            "resyncs": bk.stats["resyncs"], "bad": bk.stats["bad"]}
+
+
+def yes_no(prompt):
+    while True:
+        a = input(f"    {prompt} [y/n] ").strip().lower()
+        if a in ("y", "yes"):
+            return True
+        if a in ("n", "no"):
+            return False
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--skip-keys", action="store_true")
+    ap.add_argument("--skip-encoder", action="store_true")
+    ap.add_argument("--skip-commands", action="store_true")
+    ap.add_argument("--link-timeout", type=float, default=30.0)
+    a = ap.parse_args(argv)
+    bk = BridgeKeys()
+    print(f"listening on UDP {bk.port}; waiting up to {a.link_timeout:.0f} s for the relay (is `chord braille` running?)")
+    link = wait_link(bk, a.link_timeout)
+    if not link["linked"]:
+        print("no relay heard. On the board: arduino-app-cli app ps / app logs; then run this again.")
+        return 2
+    bk.send("set_status", "boardcheck running")
+    info = probe_info(bk)
+    report = {"when": time.strftime("%Y-%m-%d %H:%M:%S"), "link": link, "info": info}
+    if "haptics" in info:
+        haptics = info["haptics"] == "1"
+    else:
+        haptics = True if link["boot"] is None else bool(link["boot"].get("haptics"))
+    backlight_wired = info.get("display", "").startswith(("ILI9341", "ST7735"))   # a module on the 14-pin ALI header (device 2: ST7735)
+    if not a.skip_keys:
+        report["keys"] = walk_keys(bk, TOP + BOT)
+    if not a.skip_encoder:
+        report["encoder"] = walk_encoder(bk, yes_no)
+    if not a.skip_commands:
+        report["commands"] = walk_commands(bk, yes_no, haptics=haptics, backlight_wired=backlight_wired)
+    report["summary"] = summarise(report.get("keys", []), bk)
+    bk.send("set_status", "boardcheck done")
+    out = pathlib.Path(os.environ.get("CHORD_BRAILLE_DATA", os.path.expanduser("~/.local/share/chord_braille")))
+    out.mkdir(parents=True, exist_ok=True)
+    path = out / time.strftime("boardcheck-%Y%m%d-%H%M.json")
+    path.write_text(json.dumps(report, indent=1))
+    s = report["summary"]
+    print(f"\nkeys {s['keys_ok']}/{s['keys_total']} ok; resyncs {s['resyncs']}; bad datagrams {s['bad']}")
+    print(f"press duration ms        {s['press_ms']}")
+    print(f"relay delay above min ms {s['relay_delay_above_min_ms']}   (p95 is the number for RESULTS.md)")
+    for r in report.get("keys", []):
+        if not r["ok"]:
+            print(f"  FAIL {'top' if r['set'] == 0 else 'bot'} {r['name']}: {r.get('why')}")
+    print(f"written: {path}")
+    return 0 if s["keys_ok"] == s["keys_total"] else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

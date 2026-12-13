@@ -1,0 +1,2785 @@
+path,depth,label,say,text,kind,icon,lehmer,line,menu
+1,1,People,people,people,,,0,5,0
+1-4,2,pronouns,pronouns,pronouns,,,2,6,0
+1-4-2,3,I,I,I,,,12,7,0
+1-4-2-5,4,me,me,me,,,61,8,0
+1-4-2-6,4,my,my,my,,,62,9,0
+1-4-2-3,4,mine,mine,mine,,,60,10,0
+1-4-2-8,4,myself,myself,myself,,,64,11,0
+1-4-2-7,4,I'm,I'm,I'm,,,63,12,0
+1-4-2-1,4,I'll,I'll,I'll,,,,13,1
+1-4-2-4,4,I'd,I'd,I'd,,,,14,1
+1-4-2-2,4,I've,I've,I've,,,,15,1
+1-4-5,3,you,you,you,,,14,16,0
+1-4-5-2,4,your,your,your,,,70,17,0
+1-4-5-3,4,yours,yours,yours,,,71,18,0
+1-4-5-6,4,yourself,yourself,yourself,,,72,19,0
+1-4-5-7,4,you're,you're,you're,,,73,20,0
+1-4-5-8,4,you all,you all,you all,,,74,21,0
+1-4-5-1,4,you'll,you'll,you'll,,,,22,1
+1-4-5-4,4,you'd,you'd,you'd,,,,23,1
+1-4-5-5,4,you've,you've,you've,,,,24,1
+1-4-3,3,we,we,we,,,13,25,0
+1-4-3-5,4,us,us,us,,,66,26,0
+1-4-3-2,4,our,our,our,,,65,27,0
+1-4-3-6,4,ours,ours,ours,,,67,28,0
+1-4-3-8,4,ourselves,ourselves,ourselves,,,69,29,0
+1-4-3-7,4,we're,we're,we're,,,68,30,0
+1-4-3-1,4,we'll,we'll,we'll,,,,31,1
+1-4-3-4,4,we'd,we'd,we'd,,,,32,1
+1-4-3-3,4,we've,we've,we've,,,,33,1
+1-4-6,3,he,he,he,,,15,34,0
+1-4-6-2,4,him,him,him,,,75,35,0
+1-4-6-5,4,his,his,his,,,77,36,0
+1-4-6-3,4,himself,himself,himself,,,76,37,0
+1-4-6-7,4,he's,he's,he's,,,78,38,0
+1-4-6-8,4,boy,boy,boy,,,79,39,0
+1-4-6-1,4,he'll,he'll,he'll,,,,40,1
+1-4-6-4,4,he'd,he'd,he'd,,,,41,1
+1-4-6-6,4,man,man,man,,,,42,1
+1-4-7,3,she,she,she,,,16,43,0
+1-4-7-5,4,her,her,her,,,82,44,0
+1-4-7-2,4,hers,hers,hers,,,80,45,0
+1-4-7-6,4,herself,herself,herself,,,83,46,0
+1-4-7-3,4,she's,she's,she's,,,81,47,0
+1-4-7-8,4,girl,girl,girl,,,84,48,0
+1-4-7-1,4,she'll,she'll,she'll,,,,49,1
+1-4-7-4,4,she'd,she'd,she'd,,,,50,1
+1-4-7-7,4,woman,woman,woman,,,,51,1
+1-4-8,3,they,they,they,,,17,52,0
+1-4-8-2,4,them,them,them,,,85,53,0
+1-4-8-5,4,their,their,their,,,87,54,0
+1-4-8-3,4,theirs,theirs,theirs,,,86,55,0
+1-4-8-6,4,themselves,themselves,themselves,,,88,56,0
+1-4-8-7,4,they're,they're,they're,,,89,57,0
+1-4-8-1,4,they'll,they'll,they'll,,,,58,1
+1-4-8-4,4,they'd,they'd,they'd,,,,59,1
+1-4-8-8,4,they've,they've,they've,,,,60,1
+1-4-1,3,each other,each other,each other,,,,61,1
+1-4-1-5,4,one another,one another,one another,,,,62,1
+1-4-1-2,4,themself,themself,themself,,,,63,1
+1-4-1-6,4,yourselves,yourselves,yourselves,,,,64,1
+1-4-1-3,4,oneself,oneself,oneself,,,,65,1
+1-4-4,3,you guys,you guys,you guys,,,,66,1
+1-4-4-2,4,all of you,all of you,all of you,,,,67,1
+1-4-4-5,4,all of us,all of us,all of us,,,,68,1
+1-4-4-3,4,all of them,all of them,all of them,,,,69,1
+1-4-4-6,4,everyone else,everyone else,everyone else,,,,70,1
+1-5,2,family,family,family,,,3,71,0
+1-5-4,3,parent,parent,parent,,,20,72,0
+1-5-4-2,4,mom,mom,mom,,,100,73,0
+1-5-4-3,4,dad,dad,dad,,,101,74,0
+1-5-4-6,4,parents,parents,parents,,,102,75,0
+1-5-4-7,4,brother,brother,brother,,,103,76,0
+1-5-4-8,4,sister,sister,sister,,,104,77,0
+1-5-4-1,4,mother,mother,mother,,,,78,1
+1-5-4-4,4,father,father,father,,,,79,1
+1-5-4-5,4,stepparent,stepparent,stepparent,,,,80,1
+1-5-2,3,grandma,grandma,grandma,,,18,81,0
+1-5-2-4,4,grandpa,grandpa,grandpa,,,91,82,0
+1-5-2-6,4,grandparent,grandparent,grandparent,,,92,83,0
+1-5-2-3,4,aunt,aunt,aunt,,,90,84,0
+1-5-2-8,4,uncle,uncle,uncle,,,94,85,0
+1-5-2-7,4,cousin,cousin,cousin,,,93,86,0
+1-5-2-1,4,grandmother,grandmother,grandmother,,,,87,1
+1-5-2-2,4,grandfather,grandfather,grandfather,,,,88,1
+1-5-2-5,4,great-grandma,great-grandma,great-grandma,,,,89,1
+1-5-3,3,baby,baby,baby,,,19,90,0
+1-5-3-4,4,son,son,son,,,96,91,0
+1-5-3-2,4,daughter,daughter,daughter,,,95,92,0
+1-5-3-6,4,child,child,child,,,97,93,0
+1-5-3-8,4,kid,kid,kid,,,99,94,0
+1-5-3-7,4,twin,twin,twin,,,98,95,0
+1-5-3-1,4,children,children,children,,,,96,1
+1-5-3-5,4,kids,kids,kids,,,,97,1
+1-5-3-3,4,toddler,toddler,toddler,,,,98,1
+1-5-6,3,stepmom,stepmom,stepmom,,,21,99,0
+1-5-6-4,4,stepdad,stepdad,stepdad,,,107,100,0
+1-5-6-2,4,stepbrother,stepbrother,stepbrother,,,105,101,0
+1-5-6-3,4,stepsister,stepsister,stepsister,,,106,102,0
+1-5-6-7,4,foster parent,foster parent,foster parent,,,108,103,0
+1-5-6-8,4,guardian,guardian,guardian,,,109,104,0
+1-5-6-1,4,adoptive parent,adoptive parent,adoptive parent,,,,105,1
+1-5-6-5,4,birth parent,birth parent,birth parent,,,,106,1
+1-5-6-6,4,foster family,foster family,foster family,,,,107,1
+1-5-7,3,pet,pet,pet,,,22,108,0
+1-5-7-4,4,dog,dog,dog,,,112,109,0
+1-5-7-2,4,cat,cat,cat,,,110,110,0
+1-5-7-6,4,fish,fish,fish,,,113,111,0
+1-5-7-3,4,bird,bird,bird,,,111,112,0
+1-5-7-8,4,hamster,hamster,hamster,,,114,113,0
+1-5-7-1,4,rabbit,rabbit,rabbit,,,,114,1
+1-5-7-5,4,guinea pig,guinea pig,guinea pig,,,,115,1
+1-5-7-7,4,turtle,turtle,turtle,,,,116,1
+1-5-8,3,relative,relative,relative,,,23,117,0
+1-5-8-4,4,niece,niece,niece,,,117,118,0
+1-5-8-2,4,nephew,nephew,nephew,,,115,119,0
+1-5-8-3,4,godparent,godparent,godparent,,,116,120,0
+1-5-8-6,4,family friend,family friend,family friend,,,118,121,0
+1-5-8-7,4,neighbor,neighbor,neighbor,,,119,122,0
+1-5-8-1,4,godchild,godchild,godchild,,,,123,1
+1-5-8-5,4,in-laws,in-laws,in-laws,,,,124,1
+1-5-8-8,4,family member,family member,family member,,,,125,1
+1-5-1,3,husband,husband,husband,,,,126,1
+1-5-1-4,4,wife,wife,wife,,,,127,1
+1-5-1-2,4,spouse,spouse,spouse,,,,128,1
+1-5-1-6,4,fiance,fiance,fiance,,,,129,1
+1-5-1-3,4,ex,ex,ex,,,,130,1
+1-5-1-8,4,married,married,married,,,,131,1
+1-5-1-7,4,divorced,divorced,divorced,,,,132,1
+1-5-5,3,siblings,siblings,siblings,,,,133,1
+1-5-5-4,4,older brother,older brother,older brother,,,,134,1
+1-5-5-2,4,younger sister,younger sister,younger sister,,,,135,1
+1-5-5-3,4,half brother,half brother,half brother,,,,136,1
+1-5-5-6,4,half sister,half sister,half sister,,,,137,1
+1-5-5-7,4,only child,only child,only child,,,,138,1
+1-2,2,friends,friends,friends,,,0,139,0
+1-2-4,3,friend,friend,friend,,,1,140,0
+1-2-4-5,4,best friend,best friend,best friend,,,6,141,0
+1-2-4-3,4,classmate,classmate,classmate,,,5,142,0
+1-2-4-6,4,teammate,teammate,teammate,,,7,143,0
+1-2-4-7,4,partner,partner,partner,,,8,144,0
+1-2-4-8,4,buddy,buddy,buddy,,,9,145,0
+1-2-4-1,4,close friend,close friend,close friend,,,,146,1
+1-2-4-4,4,old friend,old friend,old friend,,,,147,1
+1-2-4-2,4,new friend,new friend,new friend,,,,148,1
+1-2-5,3,boyfriend,boyfriend,boyfriend,,,2,149,0
+1-2-5-4,4,girlfriend,girlfriend,girlfriend,,,11,150,0
+1-2-5-3,4,crush,crush,crush,,,10,151,0
+1-2-5-6,4,date,date,date,,,12,152,0
+1-2-5-7,4,relationship,relationship,relationship,,,13,153,0
+1-2-5-8,4,breakup,breakup,breakup,,,14,154,0
+1-2-5-1,4,dating,dating,dating,,,,155,1
+1-2-5-2,4,ex-boyfriend,ex-boyfriend,ex-boyfriend,,,,156,1
+1-2-5-5,4,ex-girlfriend,ex-girlfriend,ex-girlfriend,,,,157,1
+1-2-6,3,group,group,group,,,3,158,0
+1-2-6-4,4,squad,squad,squad,,,16,159,0
+1-2-6-5,4,team,team,team,,,17,160,0
+1-2-6-3,4,crew,crew,crew,,,15,161,0
+1-2-6-7,4,community,community,community,,,18,162,0
+1-2-6-8,4,everyone,everyone,everyone,,,19,163,0
+1-2-6-1,4,the class,the class,the class,,,,164,1
+1-2-6-2,4,my people,my people,my people,,,,165,1
+1-2-6-6,4,the gang,the gang,the gang,,,,166,1
+1-2-3,3,someone,someone,someone,,,0,167,0
+1-2-3-4,4,somebody,somebody,somebody,,,0,168,0
+1-2-3-5,4,anyone,anyone,anyone,,,1,169,0
+1-2-3-6,4,nobody,nobody,nobody,,,2,170,0
+1-2-3-8,4,everybody,everybody,everybody,,,4,171,0
+1-2-3-7,4,people I know,people I know,people I know,,,3,172,0
+1-2-3-1,4,someone else,someone else,someone else,,,,173,1
+1-2-3-2,4,no one,no one,no one,,,,174,1
+1-2-3-3,4,anybody,anybody,anybody,,,,175,1
+1-2-8,3,name,name,name,,,5,176,0
+1-2-8-4,4,first name,first name,first name,,,26,177,0
+1-2-8-5,4,last name,last name,last name,,,27,178,0
+1-2-8-3,4,nickname,nickname,nickname,,,25,179,0
+1-2-8-6,4,username,username,username,,,28,180,0
+1-2-8-7,4,my pronouns,my pronouns,my pronouns,,,29,181,0
+1-2-8-1,4,full name,full name,full name,,,,182,1
+1-2-8-2,4,middle name,middle name,middle name,,,,183,1
+1-2-8-8,4,nameplate,nameplate,nameplate,,,,184,1
+1-2-7,3,guest,guest,guest,,,4,185,0
+1-2-7-4,4,visitor,visitor,visitor,,,21,186,0
+1-2-7-5,4,stranger,stranger,stranger,,,22,187,0
+1-2-7-6,4,new kid,new kid,new kid,,,23,188,0
+1-2-7-3,4,roommate,roommate,roommate,,,20,189,0
+1-2-7-8,4,host,host,host,,,24,190,0
+1-2-7-1,4,newcomer,newcomer,newcomer,,,,191,1
+1-2-7-2,4,company,company,company,,,,192,1
+1-2-7-7,4,houseguest,houseguest,houseguest,,,,193,1
+1-2-1,3,online friend,online friend,online friend,,,,194,1
+1-2-1-4,4,pen pal,pen pal,pen pal,,,,195,1
+1-2-1-5,4,gaming friend,gaming friend,gaming friend,,,,196,1
+1-2-1-6,4,internet friend,internet friend,internet friend,,,,197,1
+1-2-2,3,acquaintance,acquaintance,acquaintance,,,,198,1
+1-2-2-4,4,peer,peer,peer,,,,199,1
+1-2-2-5,4,colleague,colleague,colleague,,,,200,1
+1-2-2-6,4,frenemy,frenemy,frenemy,,,,201,1
+1-2-2-3,4,ally,ally,ally,,,,202,1
+1-6,2,school staff,school staff,school staff,,,4,203,0
+1-6-4,3,teacher,teacher,teacher,,,26,204,0
+1-6-4-2,4,aide,aide,aide,,,130,205,0
+1-6-4-5,4,para,para,para,,,132,206,0
+1-6-4-3,4,substitute,substitute,substitute,,,131,207,0
+1-6-4-7,4,tutor,tutor,tutor,,,133,208,0
+1-6-4-8,4,coach,coach,coach,,,134,209,0
+1-6-4-1,4,special ed teacher,special ed teacher,special ed teacher,,,,210,1
+1-6-4-4,4,homeroom teacher,homeroom teacher,homeroom teacher,,,,211,1
+1-6-4-6,4,art teacher,art teacher,art teacher,,,,212,1
+1-6-2,3,principal,principal,principal,,,24,213,0
+1-6-2-4,4,counselor,counselor,counselor,,,121,214,0
+1-6-2-5,4,school nurse,school nurse,school nurse,,,122,215,0
+1-6-2-3,4,secretary,secretary,secretary,,,120,216,0
+1-6-2-8,4,librarian,librarian,librarian,,,124,217,0
+1-6-2-7,4,custodian,custodian,custodian,,,123,218,0
+1-6-2-1,4,vice principal,vice principal,vice principal,,,,219,1
+1-6-2-2,4,dean,dean,dean,,,,220,1
+1-6-2-6,4,attendance office,attendance office,attendance office,,,,221,1
+1-6-5,3,therapist,therapist,therapist,,,27,222,0
+1-6-5-4,4,speech therapist,speech therapist,speech therapist,,,137,223,0
+1-6-5-2,4,occupational therapist,occupational therapist,occupational therapist,,,135,224,0
+1-6-5-3,4,physical therapist,physical therapist,physical therapist,,,136,225,0
+1-6-5-7,4,case manager,case manager,case manager,,,138,226,0
+1-6-5-8,4,psychologist,psychologist,psychologist,,,139,227,0
+1-6-3,3,student,student,student,,,25,228,0
+1-6-3-4,4,freshman,freshman,freshman,,,126,229,0
+1-6-3-5,4,sophomore,sophomore,sophomore,,,127,230,0
+1-6-3-2,4,junior,junior,junior,,,125,231,0
+1-6-3-8,4,senior,senior,senior,,,129,232,0
+1-6-3-7,4,graduate,graduate,graduate,,,128,233,0
+1-6-3-1,4,middle schooler,middle schooler,middle schooler,,,,234,1
+1-6-3-3,4,transfer student,transfer student,transfer student,,,,235,1
+1-6-3-6,4,classmates,classmates,classmates,,,,236,1
+1-6-7,3,bus driver,bus driver,bus driver,,,28,237,0
+1-6-7-4,4,lunch staff,lunch staff,lunch staff,,,142,238,0
+1-6-7-5,4,security guard,security guard,security guard,,,143,239,0
+1-6-7-2,4,office staff,office staff,office staff,,,140,240,0
+1-6-7-3,4,parent volunteer,parent volunteer,parent volunteer,,,141,241,0
+1-6-7-8,4,mentor,mentor,mentor,,,144,242,0
+1-6-7-1,4,crossing guard volunteer,crossing guard volunteer,crossing guard volunteer,,,,243,1
+1-6-7-6,4,janitor,janitor,janitor,,,,244,1
+1-6-7-7,4,coaches,coaches,coaches,,,,245,1
+1-6-8,3,boss,boss,boss,,,29,246,0
+1-6-8-4,4,coworker,coworker,coworker,,,147,247,0
+1-6-8-2,4,manager,manager,manager,,,145,248,0
+1-6-8-5,4,customer,customer,customer,,,148,249,0
+1-6-8-3,4,interviewer,interviewer,interviewer,,,146,250,0
+1-6-8-7,4,employer,employer,employer,,,149,251,0
+1-6-8-1,4,supervisor,supervisor,supervisor,,,,252,1
+1-6-8-6,4,client,client,client,,,,253,1
+1-6-8-8,4,staff,staff,staff,,,,254,1
+1-3,2,helper,helper,helper,,,1,255,0
+1-3-4,3,doctor,doctor,doctor,,,7,256,0
+1-3-4-2,4,specialist,specialist,specialist,,,35,257,0
+1-3-4-5,4,dentist,dentist,dentist,,,36,258,0
+1-3-4-6,4,eye doctor,eye doctor,eye doctor,,,37,259,0
+1-3-4-7,4,pharmacist,pharmacist,pharmacist,,,38,260,0
+1-3-4-8,4,paramedic,paramedic,paramedic,,,39,261,0
+1-3-4-1,4,surgeon,surgeon,surgeon,,,,262,1
+1-3-4-4,4,therapist on call,therapist on call,therapist on call,,,,263,1
+1-3-4-3,4,vet,vet,vet,,,,264,1
+1-3-5,3,police officer,police officer,police officer,,,8,265,0
+1-3-5-4,4,firefighter,firefighter,firefighter,,,41,266,0
+1-3-5-2,4,lifeguard,lifeguard,lifeguard,,,40,267,0
+1-3-5-6,4,crossing guard,crossing guard,crossing guard,,,42,268,0
+1-3-5-7,4,park ranger,park ranger,park ranger,,,43,269,0
+1-3-5-8,4,soldier,soldier,soldier,,,44,270,0
+1-3-5-1,4,detective,detective,detective,,,,271,1
+1-3-5-5,4,judge,judge,judge,,,,272,1
+1-3-5-3,4,lawyer,lawyer,lawyer,,,,273,1
+1-3-2,3,driver,driver,driver,,,6,274,0
+1-3-2-4,4,pilot,pilot,pilot,,,30,275,0
+1-3-2-5,4,mechanic,mechanic,mechanic,,,31,276,0
+1-3-2-6,4,cashier,cashier,cashier,,,32,277,0
+1-3-2-8,4,server,server,server,,,34,278,0
+1-3-2-7,4,chef,chef,chef,,,33,279,0
+1-3-2-1,4,delivery driver,delivery driver,delivery driver,,,,280,1
+1-3-2-2,4,mail carrier,mail carrier,mail carrier,,,,281,1
+1-3-2-3,4,barber,barber,barber,,,,282,1
+1-3-6,3,caregiver,caregiver,caregiver,,,9,283,0
+1-3-6-4,4,support worker,support worker,support worker,,,46,284,0
+1-3-6-2,4,job coach,job coach,job coach,,,45,285,0
+1-3-6-5,4,interpreter,interpreter,interpreter,,,47,286,0
+1-3-6-7,4,babysitter,babysitter,babysitter,,,48,287,0
+1-3-6-8,4,nanny,nanny,nanny,,,49,288,0
+1-3-6-1,4,personal care attendant,personal care attendant,personal care attendant,,,,289,1
+1-3-6-3,4,home nurse,home nurse,home nurse,,,,290,1
+1-3-6-6,4,respite worker,respite worker,respite worker,,,,291,1
+1-3-8,3,artist,artist,artist,,,11,292,0
+1-3-8-4,4,musician,musician,musician,,,56,293,0
+1-3-8-2,4,singer,singer,singer,,,55,294,0
+1-3-8-5,4,actor,actor,actor,,,57,295,0
+1-3-8-6,4,dancer,dancer,dancer,,,58,296,0
+1-3-8-7,4,writer,writer,writer,,,59,297,0
+1-3-8-1,4,photographer,photographer,photographer,,,,298,1
+1-3-8-3,4,comedian,comedian,comedian,,,,299,1
+1-3-8-8,4,poet,poet,poet,,,,300,1
+1-3-7,3,scientist,scientist,scientist,,,10,301,0
+1-3-7-4,4,engineer,engineer,engineer,,,51,302,0
+1-3-7-5,4,programmer,programmer,programmer,,,52,303,0
+1-3-7-2,4,designer,designer,designer,,,50,304,0
+1-3-7-6,4,builder,builder,builder,,,53,305,0
+1-3-7-8,4,farmer,farmer,farmer,,,54,306,0
+1-3-7-1,4,astronaut,astronaut,astronaut,,,,307,1
+1-3-7-3,4,inventor,inventor,inventor,,,,308,1
+1-3-7-7,4,mathematician,mathematician,mathematician,,,,309,1
+1-8,2,groups,groups,groups,,,6,310,0
+1-8-4,3,adults,adults,adults,,,38,311,0
+1-8-4-2,4,grown-ups,grown-ups,grown-ups,,,190,312,0
+1-8-4-5,4,teenagers,teenagers,teenagers,,,192,313,0
+1-8-4-3,4,seniors,seniors,seniors,,,191,314,0
+1-8-4-6,4,little kids,little kids,little kids,,,193,315,0
+1-8-4-7,4,babies,babies,babies,,,194,316,0
+1-8-2,3,men,men,men,,,36,317,0
+1-8-2-4,4,women,women,women,,,181,318,0
+1-8-2-5,4,ladies,ladies,ladies,,,182,319,0
+1-8-2-6,4,gentlemen,gentlemen,gentlemen,,,183,320,0
+1-8-2-3,4,nonbinary people,nonbinary people,nonbinary people,,,180,321,0
+1-8-5,3,neighbors,neighbors,neighbors,,,39,322,0
+1-8-5-4,4,locals,locals,locals,,,197,323,0
+1-8-5-2,4,tourists,tourists,tourists,,,195,324,0
+1-8-5-3,4,the public,the public,the public,,,196,325,0
+1-8-5-6,4,the crowd,the crowd,the crowd,,,198,326,0
+4,1,Actions,actions,actions,,,3,327,0
+4-1,2,moving,moving,moving,,,21,328,0
+4-1-5,3,go,go,go,,,128,329,0
+4-1-5-2,4,come,come,come,,,640,330,0
+4-1-5-3,4,leave,leave,leave,,,641,331,0
+4-1-5-6,4,stay,stay,stay,,,642,332,0
+4-1-5-7,4,move,move,move,,,643,333,0
+4-1-5-8,4,walk,walk,walk,,,644,334,0
+4-1-5-1,4,went,went,went,,,,335,1
+4-1-5-4,4,going,going,going,,,,336,1
+4-1-5-5,4,gone,gone,gone,,,,337,1
+4-1-2,3,run,run,run,,,126,338,0
+4-1-2-5,4,jump,jump,jump,,,631,339,0
+4-1-2-6,4,climb,climb,climb,,,632,340,0
+4-1-2-3,4,dance,dance,dance,,,630,341,0
+4-1-2-8,4,swim,swim,swim,,,634,342,0
+4-1-2-7,4,ride,ride,ride,,,633,343,0
+4-1-2-1,4,skip,skip,skip,,,,344,1
+4-1-2-4,4,crawl,crawl,crawl,,,,345,1
+4-1-2-2,4,roll,roll,roll,,,,346,1
+4-1-6,3,sit,sit,sit,,,129,347,0
+4-1-6-2,4,stand,stand,stand,,,645,348,0
+4-1-6-5,4,lie down,lie down,lie down,,,647,349,0
+4-1-6-3,4,get up,get up,get up,,,646,350,0
+4-1-6-7,4,sleep,sleep,sleep,,,648,351,0
+4-1-6-8,4,wake up,wake up,wake up,,,649,352,0
+4-1-6-1,4,sit down,sit down,sit down,,,,353,1
+4-1-6-4,4,kneel,kneel,kneel,,,,354,1
+4-1-6-6,4,lean,lean,lean,,,,355,1
+4-1-3,3,turn,turn,turn,,,127,356,0
+4-1-3-5,4,push,push,push,,,636,357,0
+4-1-3-2,4,pull,pull,pull,,,635,358,0
+4-1-3-6,4,carry,carry,carry,,,637,359,0
+4-1-3-8,4,lift,lift,lift,,,639,360,0
+4-1-3-7,4,drop,drop,drop,,,638,361,0
+4-1-3-1,4,bring,bring,bring,,,,362,1
+4-1-3-4,4,put,put,put,,,,363,1
+4-1-3-3,4,pick up,pick up,pick up,,,,364,1
+4-1-8,3,stop,stop,stop,,,131,365,0
+4-1-8-2,4,start,start,start,,,655,366,0
+4-1-8-5,4,wait,wait,wait,,,657,367,0
+4-1-8-3,4,hurry,hurry,hurry,,,656,368,0
+4-1-8-6,4,finish,finish,finish,,,658,369,0
+4-1-8-7,4,continue,continue,continue,,,659,370,0
+4-1-8-1,4,begin,begin,begin,,,,371,1
+4-1-8-4,4,pause,pause,pause,,,,372,1
+4-1-8-8,4,quit,quit,quit,,,,373,1
+4-1-7,3,drive,drive,drive,,,130,374,0
+4-1-7-5,4,fly,fly,fly,,,652,375,0
+4-1-7-2,4,travel,travel,travel,,,650,376,0
+4-1-7-6,4,visit,visit,visit,,,653,377,0
+4-1-7-3,4,return,return,return,,,651,378,0
+4-1-7-8,4,arrive,arrive,arrive,,,654,379,0
+4-1-7-1,4,commute,commute,commute,,,,380,1
+4-1-7-4,4,sail,sail,sail,,,,381,1
+4-1-7-7,4,ride the bus,ride the bus,ride the bus,,,,382,1
+4-2,2,core verbs,core verbs,core verbs,,,22,383,0
+4-2-1,3,want,want,want,,,132,384,0
+4-2-1-5,4,need,need,need,,,661,385,0
+4-2-1-6,4,like,like,like,,,662,386,0
+4-2-1-3,4,love,love,love,,,660,387,0
+4-2-1-8,4,hate,hate,hate,,,664,388,0
+4-2-1-7,4,prefer,prefer,prefer,,,663,389,0
+4-2-1-1,4,wanted,wanted,wanted,,,,390,1
+4-2-1-4,4,wants,wants,wants,,,,391,1
+4-2-1-2,4,would like,would like,would like,,,,392,1
+4-2-5,3,have,have,have,,,134,393,0
+4-2-5-1,4,get,get,get,,,670,394,0
+4-2-5-3,4,give,give,give,,,671,395,0
+4-2-5-6,4,take,take,take,,,672,396,0
+4-2-5-7,4,keep,keep,keep,,,673,397,0
+4-2-5-8,4,share,share,share,,,674,398,0
+4-2-5-4,4,got,got,got,,,,399,1
+4-2-5-2,4,gave,gave,gave,,,,400,1
+4-2-5-5,4,lend,lend,lend,,,,401,1
+4-2-6,3,make,make,make,,,135,402,0
+4-2-6-1,4,do,do,do,,,675,403,0
+4-2-6-5,4,use,use,use,,,677,404,0
+4-2-6-3,4,try,try,try,,,676,405,0
+4-2-6-7,4,fix,fix,fix,,,678,406,0
+4-2-6-8,4,build,build,build,,,679,407,0
+4-2-6-4,4,made,made,made,,,,408,1
+4-2-6-2,4,break,break,break,,,,409,1
+4-2-6-6,4,put together,put together,put together,,,,410,1
+4-2-3,3,help,help,help,,,133,411,0
+4-2-3-1,4,let,let,let,,,665,412,0
+4-2-3-5,4,allow,allow,allow,,,666,413,0
+4-2-3-6,4,ask,ask,ask,,,667,414,0
+4-2-3-8,4,tell,tell,tell,,,669,415,0
+4-2-3-7,4,show,show,show,,,668,416,0
+4-2-3-4,4,helped,helped,helped,,,,417,1
+4-2-3-2,4,support,support,support,,,,418,1
+4-2-3-3,4,guide,guide,guide,,,,419,1
+4-2-8,3,be,be,be,,,137,420,0
+4-2-8-1,4,is,is,is,,,685,421,0
+4-2-8-5,4,am,am,am,,,687,422,0
+4-2-8-3,4,are,are,are,,,686,423,0
+4-2-8-6,4,was,was,was,,,688,424,0
+4-2-8-7,4,were,were,were,,,689,425,0
+4-2-8-4,4,become,become,become,,,,426,1
+4-2-7,3,can,can,can,,,136,427,0
+4-2-7-1,4,can't,can't,can't,,,680,428,0
+4-2-7-5,4,will,will,will,,,682,429,0
+4-2-7-6,4,won't,won't,won't,,,683,430,0
+4-2-7-3,4,should,should,should,,,681,431,0
+4-2-7-8,4,must,must,must,,,684,432,0
+4-2-7-4,4,cannot,cannot,cannot,,,,433,1
+4-2-7-2,4,shouldn't,shouldn't,shouldn't,,,,434,1
+4-2-7-7,4,need to,need to,need to,,,,435,1
+4-5,2,thinking,thinking,thinking,,,24,436,0
+4-5-1,3,think,think,think,,,144,437,0
+4-5-1-2,4,know,know,know,,,720,438,0
+4-5-1-6,4,remember,remember,remember,,,722,439,0
+4-5-1-3,4,forget,forget,forget,,,721,440,0
+4-5-1-8,4,understand,understand,understand,,,724,441,0
+4-5-1-7,4,believe,believe,believe,,,723,442,0
+4-5-1-1,4,thought,thought,thought,,,,443,1
+4-5-1-4,4,knew,knew,knew,,,,444,1
+4-5-1-5,4,realize,realize,realize,,,,445,1
+4-5-2,3,learn,learn,learn,,,145,446,0
+4-5-2-1,4,study,study,study,,,725,447,0
+4-5-2-6,4,practice,practice,practice,,,727,448,0
+4-5-2-3,4,teach,teach,teach,,,726,449,0
+4-5-2-8,4,explain,explain,explain,,,729,450,0
+4-5-2-7,4,solve,solve,solve,,,728,451,0
+4-5-2-4,4,get better at,get better at,get better at,,,,452,1
+4-5-2-2,4,memorize,memorize,memorize,,,,453,1
+4-5-2-5,4,figure out,figure out,figure out,,,,454,1
+4-5-3,3,decide,decide,decide,,,146,455,0
+4-5-3-1,4,choose,choose,choose,,,730,456,0
+4-5-3-2,4,plan,plan,plan,,,731,457,0
+4-5-3-6,4,guess,guess,guess,,,732,458,0
+4-5-3-8,4,wonder,wonder,wonder,,,734,459,0
+4-5-3-7,4,imagine,imagine,imagine,,,733,460,0
+4-5-3-4,4,pick,pick,pick,,,,461,1
+4-5-3-5,4,vote on,vote on,vote on,,,,462,1
+4-5-3-3,4,make up my mind,make up my mind,make up my mind,,,,463,1
+4-5-6,3,feel,feel,feel,,,147,464,0
+4-5-6-1,4,hope,hope,hope,,,735,465,0
+4-5-6-2,4,worry,worry,worry,,,736,466,0
+4-5-6-3,4,care,care,care,,,737,467,0
+4-5-6-7,4,miss,miss,miss,,,738,468,0
+4-5-6-8,4,wish,wish,wish,,,739,469,0
+4-5-6-4,4,felt,felt,felt,,,,470,1
+4-5-6-5,4,fear,fear,fear,,,,471,1
+4-5-6-6,4,enjoy,enjoy,enjoy,,,,472,1
+4-5-7,3,notice,notice,notice,,,148,473,0
+4-5-7-1,4,pay attention,pay attention,pay attention,,,740,474,0
+4-5-7-2,4,focus,focus,focus,,,741,475,0
+4-5-7-6,4,ignore,ignore,ignore,,,743,476,0
+4-5-7-3,4,compare,compare,compare,,,742,477,0
+4-5-7-8,4,check,check,check,,,744,478,0
+4-5-7-4,4,look at,look at,look at,,,,479,1
+4-5-7-5,4,observe,observe,observe,,,,480,1
+4-5-7-7,4,double-check,double-check,double-check,,,,481,1
+4-5-8,3,mean,mean,mean,,,149,482,0
+4-5-8-1,4,matter,matter,matter,,,745,483,0
+4-5-8-2,4,seem,seem,seem,,,746,484,0
+4-5-8-3,4,depend,depend,depend,,,747,485,0
+4-5-8-6,4,happen,happen,happen,,,748,486,0
+4-5-8-7,4,change,change,change,,,749,487,0
+4-5-8-4,4,meant,meant,meant,,,,488,1
+4-5-8-5,4,lead to,lead to,lead to,,,,489,1
+4-5-8-8,4,appear,appear,appear,,,,490,1
+4-3,2,talking,talking,talking,,,23,491,0
+4-3-1,3,say,say,say,,,138,492,0
+4-3-1-5,4,talk,talk,talk,,,691,493,0
+4-3-1-2,4,speak,speak,speak,,,690,494,0
+4-3-1-6,4,call,call,call,,,692,495,0
+4-3-1-8,4,text,text,text,,,694,496,0
+4-3-1-7,4,chat,chat,chat,,,693,497,0
+4-3-1-1,4,said,said,said,,,,498,1
+4-3-1-4,4,tell me,tell me,tell me,,,,499,1
+4-3-1-3,4,communicate,communicate,communicate,,,,500,1
+4-3-5,3,listen,listen,listen,,,140,501,0
+4-3-5-1,4,hear,hear,hear,,,700,502,0
+4-3-5-2,4,answer,answer,answer,,,701,503,0
+4-3-5-6,4,reply,reply,reply,,,702,504,0
+4-3-5-7,4,repeat,repeat,repeat,,,703,505,0
+4-3-5-8,4,interrupt,interrupt,interrupt,,,704,506,0
+4-3-5-4,4,respond,respond,respond,,,,507,1
+4-3-5-5,4,mention,mention,mention,,,,508,1
+4-3-5-3,4,announce,announce,announce,,,,509,1
+4-3-2,3,read,read,read,,,139,510,0
+4-3-2-1,4,write,write,write,,,695,511,0
+4-3-2-5,4,spell,spell,spell,,,696,512,0
+4-3-2-6,4,type,type,type,,,697,513,0
+4-3-2-8,4,draw,draw,draw,,,699,514,0
+4-3-2-7,4,print,print,print,,,698,515,0
+4-3-2-4,4,sign,sign,sign,,,,516,1
+4-3-2-2,4,copy,copy,copy,,,,517,1
+4-3-2-3,4,underline,underline,underline,,,,518,1
+4-3-6,3,agree,agree,agree,,,141,519,0
+4-3-6-1,4,disagree,disagree,disagree,,,705,520,0
+4-3-6-2,4,argue,argue,argue,,,706,521,0
+4-3-6-5,4,discuss,discuss,discuss,,,707,522,0
+4-3-6-7,4,apologize,apologize,apologize,,,708,523,0
+4-3-6-8,4,complain,complain,complain,,,709,524,0
+4-3-6-4,4,promise,promise,promise,,,,525,1
+4-3-6-3,4,forgive,forgive,forgive,,,,526,1
+4-3-6-6,4,compromise,compromise,compromise,,,,527,1
+4-3-8,3,joke,joke,joke,,,143,528,0
+4-3-8-1,4,laugh,laugh,laugh,,,715,529,0
+4-3-8-2,4,smile,smile,smile,,,716,530,0
+4-3-8-5,4,cry,cry,cry,,,717,531,0
+4-3-8-6,4,yell,yell,yell,,,718,532,0
+4-3-8-7,4,whisper,whisper,whisper,,,719,533,0
+4-3-8-4,4,giggle,giggle,giggle,,,,534,1
+4-3-8-3,4,frown,frown,frown,,,,535,1
+4-3-8-8,4,scream,scream,scream,,,,536,1
+4-3-7,3,greet,greet,greet,,,142,537,0
+4-3-7-1,4,invite,invite,invite,,,710,538,0
+4-3-7-5,4,introduce,introduce,introduce,,,712,539,0
+4-3-7-2,4,welcome,welcome,welcome,,,711,540,0
+4-3-7-6,4,congratulate,congratulate,congratulate,,,713,541,0
+4-3-7-8,4,thank,thank,thank,,,714,542,0
+4-3-7-4,4,meet,meet,meet,,,,543,1
+4-3-7-3,4,wave,wave,wave,,,,544,1
+4-3-7-7,4,say hi,say hi,say hi,,,,545,1
+4-6,2,senses,senses,senses,,,25,546,0
+4-6-1,3,see,see,see,,,150,547,0
+4-6-1-5,4,look,look,look,,,752,548,0
+4-6-1-2,4,watch,watch,watch,,,750,549,0
+4-6-1-3,4,find,find,find,,,751,550,0
+4-6-1-8,4,search,search,search,,,754,551,0
+4-6-1-7,4,hide,hide,hide,,,753,552,0
+4-6-1-1,4,saw,saw,saw,,,,553,1
+4-6-1-4,4,seen,seen,seen,,,,554,1
+4-6-1-6,4,spot,spot,spot,,,,555,1
+4-6-2,3,touch,touch,touch,,,151,556,0
+4-6-2-1,4,hold,hold,hold,,,755,557,0
+4-6-2-5,4,hug,hug,hug,,,757,558,0
+4-6-2-3,4,shake,shake,shake,,,756,559,0
+4-6-2-8,4,squeeze,squeeze,squeeze,,,759,560,0
+4-6-2-7,4,tap,tap,tap,,,758,561,0
+4-6-2-4,4,pat,pat,pat,,,,562,1
+4-6-2-2,4,rub,rub,rub,,,,563,1
+4-6-2-6,4,kiss,kiss,kiss,,,,564,1
+4-6-5,3,taste,taste,taste,,,153,565,0
+4-6-5-1,4,smell,smell,smell,,,765,566,0
+4-6-5-2,4,sniff,sniff,sniff,,,766,567,0
+4-6-5-3,4,chew,chew,chew,,,767,568,0
+4-6-5-7,4,swallow,swallow,swallow,,,768,569,0
+4-6-5-8,4,bite,bite,bite,,,769,570,0
+4-6-5-4,4,lick,lick,lick,,,,571,1
+4-6-5-5,4,sip,sip,sip,,,,572,1
+4-6-5-6,4,spit,spit,spit,,,,573,1
+4-6-3,3,eat,eat,eat,,,152,574,0
+4-6-3-1,4,drink,drink,drink,,,760,575,0
+4-6-3-5,4,cook,cook,cook,,,762,576,0
+4-6-3-2,4,bake,bake,bake,,,761,577,0
+4-6-3-8,4,order,order,order,,,764,578,0
+4-6-3-7,4,feed,feed,feed,,,763,579,0
+4-6-3-4,4,ate,ate,ate,,,,580,1
+4-6-3-3,4,snack on,snack on,snack on,,,,581,1
+4-6-3-6,4,have lunch,have lunch,have lunch,,,,582,1
+4-6-7,3,wear,wear,wear,,,154,583,0
+4-6-7-1,4,get dressed,get dressed,get dressed,,,770,584,0
+4-6-7-5,4,wash,wash,wash,,,773,585,0
+4-6-7-2,4,brush,brush,brush,,,771,586,0
+4-6-7-3,4,shower,shower,shower,,,772,587,0
+4-6-7-8,4,tidy up,tidy up,tidy up,,,774,588,0
+4-6-7-4,4,put on,put on,put on,,,,589,1
+4-6-7-6,4,take off,take off,take off,,,,590,1
+4-6-7-7,4,change clothes,change clothes,change clothes,,,,591,1
+4-6-8,3,open,open,open,,,155,592,0
+4-6-8-1,4,close,close,close,,,775,593,0
+4-6-8-2,4,lock,lock,lock,,,776,594,0
+4-6-8-5,4,unlock,unlock,unlock,,,778,595,0
+4-6-8-3,4,turn on,turn on,turn on,,,777,596,0
+4-6-8-7,4,turn off,turn off,turn off,,,779,597,0
+4-6-8-4,4,plug in,plug in,plug in,,,,598,1
+4-6-8-6,4,unplug,unplug,unplug,,,,599,1
+4-6-8-8,4,shut,shut,shut,,,,600,1
+4-7,2,free time,free time,free time,,,26,601,0
+4-7-1,3,play,play,play,,,156,602,0
+4-7-1-5,4,win,win,win,,,782,603,0
+4-7-1-2,4,lose,lose,lose,,,780,604,0
+4-7-1-6,4,score,score,score,,,783,605,0
+4-7-1-3,4,throw,throw,throw,,,781,606,0
+4-7-1-8,4,catch,catch,catch,,,784,607,0
+4-7-1-1,4,kick,kick,kick,,,,608,1
+4-7-1-4,4,bounce,bounce,bounce,,,,609,1
+4-7-1-7,4,tag,tag,tag,,,,610,1
+4-7-5,3,post,post,post,,,159,611,0
+4-7-5-1,4,record,record,record,,,795,612,0
+4-7-5-2,4,upload,upload,upload,,,796,613,0
+4-7-5-3,4,download,download,download,,,797,614,0
+4-7-5-6,4,stream,stream,stream,,,798,615,0
+4-7-5-8,4,scroll,scroll,scroll,,,799,616,0
+4-7-5-4,4,follow,follow,follow,,,,617,1
+4-7-5-5,4,unfollow,unfollow,unfollow,,,,618,1
+4-7-5-7,4,mute,mute,mute,,,,619,1
+4-7-2,3,sing,sing,sing,,,157,620,0
+4-7-2-1,4,hum,hum,hum,,,785,621,0
+4-7-2-5,4,rap,rap,rap,,,787,622,0
+4-7-2-6,4,perform,perform,perform,,,788,623,0
+4-7-2-3,4,rehearse,rehearse,rehearse,,,786,624,0
+4-7-2-8,4,act,act,act,,,789,625,0
+4-7-2-4,4,play music,play music,play music,,,,626,1
+4-7-2-2,4,whistle,whistle,whistle,,,,627,1
+4-7-2-7,4,clap,clap,clap,,,,628,1
+4-7-6,3,create,create,create,,,160,629,0
+4-7-6-1,4,paint,paint,paint,,,800,630,0
+4-7-6-2,4,design,design,design,,,801,631,0
+4-7-6-5,4,sew,sew,sew,,,803,632,0
+4-7-6-3,4,craft,craft,craft,,,802,633,0
+4-7-6-8,4,invent,invent,invent,,,804,634,0
+4-7-6-4,4,knit,knit,knit,,,,635,1
+4-7-6-6,4,color in,color in,color in,,,,636,1
+4-7-6-7,4,sculpt,sculpt,sculpt,,,,637,1
+4-7-3,3,shop,shop,shop,,,158,638,0
+4-7-3-1,4,buy,buy,buy,,,790,639,0
+4-7-3-5,4,sell,sell,sell,,,792,640,0
+4-7-3-2,4,pay,pay,pay,,,791,641,0
+4-7-3-6,4,spend,spend,spend,,,793,642,0
+4-7-3-8,4,save,save,save,,,794,643,0
+4-7-3-4,4,borrow,borrow,borrow,,,,644,1
+4-7-3-3,4,return it,return it,return it,,,,645,1
+4-7-3-7,4,trade,trade,trade,,,,646,1
+4-7-8,3,celebrate,celebrate,celebrate,,,161,647,0
+4-7-8-1,4,party,party,party,,,805,648,0
+4-7-8-2,4,relax,relax,relax,,,806,649,0
+4-7-8-5,4,chill,chill,chill,,,808,650,0
+4-7-8-3,4,hang out,hang out,hang out,,,807,651,0
+4-7-8-6,4,have fun,have fun,have fun,,,809,652,0
+4-7-8-4,4,go out,go out,go out,,,,653,1
+4-7-8-7,4,sleep over,sleep over,sleep over,,,,654,1
+4-7-8-8,4,take a trip,take a trip,take a trip,,,,655,1
+4-8,2,jobs and tasks,jobs and tasks,jobs and tasks,,,27,656,0
+4-8-1,3,work,work,work,,,162,657,0
+4-8-1-5,4,earn,earn,earn,,,812,658,0
+4-8-1-2,4,apply,apply,apply,,,810,659,0
+4-8-1-6,4,volunteer,volunteer,volunteer,,,813,660,0
+4-8-1-3,4,intern,intern,intern,,,811,661,0
+4-8-1-7,4,hire,hire,hire,,,814,662,0
+4-8-1-1,4,get paid,get paid,get paid,,,,663,1
+4-8-1-4,4,clock in,clock in,clock in,,,,664,1
+4-8-1-8,4,clock out,clock out,clock out,,,,665,1
+4-8-2,3,submit,submit,submit,,,163,666,0
+4-8-2-1,4,turn in,turn in,turn in,,,815,667,0
+4-8-2-5,4,hand in,hand in,hand in,,,817,668,0
+4-8-2-6,4,complete,complete,complete,,,818,669,0
+4-8-2-3,4,redo,redo,redo,,,816,670,0
+4-8-2-7,4,review,review,review,,,819,671,0
+4-8-2-4,4,start over,start over,start over,,,,672,1
+4-8-2-2,4,proofread,proofread,proofread,,,,673,1
+4-8-2-8,4,email it,email it,email it,,,,674,1
+4-8-5,3,test,test,test,,,165,675,0
+4-8-5-1,4,quiz,quiz,quiz,,,825,676,0
+4-8-5-2,4,grade,grade,grade,,,826,677,0
+4-8-5-3,4,pass,pass,pass,,,827,678,0
+4-8-5-6,4,fail,fail,fail,,,828,679,0
+4-8-5-7,4,retake,retake,retake,,,829,680,0
+4-8-5-4,4,cheat,cheat,cheat,,,,681,1
+4-8-5-5,4,cram,cram,cram,,,,682,1
+4-8-5-8,4,study for it,study for it,study for it,,,,683,1
+4-8-3,3,present,present,present,,,164,684,0
+4-8-3-1,4,research,research,research,,,820,685,0
+4-8-3-5,4,edit,edit,edit,,,822,686,0
+4-8-3-2,4,revise,revise,revise,,,821,687,0
+4-8-3-6,4,cite,cite,cite,,,823,688,0
+4-8-3-7,4,outline,outline,outline,,,824,689,0
+4-8-3-4,4,summarize,summarize,summarize,,,,690,1
+4-8-3-3,4,brainstorm,brainstorm,brainstorm,,,,691,1
+4-8-3-8,4,draft,draft,draft,,,,692,1
+4-8-6,3,organize,organize,organize,,,166,693,0
+4-8-6-1,4,sort,sort,sort,,,830,694,0
+4-8-6-2,4,list,list,list,,,831,695,0
+4-8-6-5,4,label,label,label,,,833,696,0
+4-8-6-3,4,prepare,prepare,prepare,,,832,697,0
+4-8-6-7,4,arrange,arrange,arrange,,,834,698,0
+4-8-6-4,4,clean out,clean out,clean out,,,,699,1
+4-8-6-6,4,put away,put away,put away,,,,700,1
+4-8-6-8,4,plan ahead,plan ahead,plan ahead,,,,701,1
+4-8-7,3,count,count,count,,,167,702,0
+4-8-7-1,4,add,add,add,,,835,703,0
+4-8-7-5,4,subtract,subtract,subtract,,,838,704,0
+4-8-7-2,4,multiply,multiply,multiply,,,836,705,0
+4-8-7-6,4,divide,divide,divide,,,839,706,0
+4-8-7-3,4,measure,measure,measure,,,837,707,0
+4-8-7-4,4,estimate,estimate,estimate,,,,708,1
+4-8-7-7,4,round up,round up,round up,,,,709,1
+4-8-7-8,4,calculate,calculate,calculate,,,,710,1
+4-4,2,chores,chores,chores,,,,711,1
+4-4-1,3,clean up,clean up,clean up,,,,712,1
+4-4-1-5,4,wash dishes,wash dishes,wash dishes,,,,713,1
+4-4-1-2,4,vacuum,vacuum,vacuum,,,,714,1
+4-4-1-6,4,do laundry,do laundry,do laundry,,,,715,1
+4-4-1-3,4,take out the trash,take out the trash,take out the trash,,,,716,1
+4-4-1-8,4,make the bed,make the bed,make the bed,,,,717,1
+4-4-2,3,set the table,set the table,set the table,,,,718,1
+4-4-2-1,4,clear the table,clear the table,clear the table,,,,719,1
+4-4-2-5,4,load the dishwasher,load the dishwasher,load the dishwasher,,,,720,1
+4-4-2-6,4,wipe the table,wipe the table,wipe the table,,,,721,1
+4-4-2-3,4,sweep,sweep,sweep,,,,722,1
+4-4-5,3,get ready,get ready,get ready,,,,723,1
+4-4-5-1,4,pack,pack,pack,,,,724,1
+4-4-5-2,4,unpack,unpack,unpack,,,,725,1
+4-4-5-3,4,get my stuff,get my stuff,get my stuff,,,,726,1
+4-4-3,3,go to bed,go to bed,go to bed,,,,727,1
+4-4-3-1,4,brush my teeth,brush my teeth,brush my teeth,,,,728,1
+4-4-3-5,4,take a bath,take a bath,take a bath,,,,729,1
+4-4-3-2,4,turn out the light,turn out the light,turn out the light,,,,730,1
+4-4-6,3,take care of,take care of,take care of,,,,731,1
+4-4-6-1,4,water the plants,water the plants,water the plants,,,,732,1
+4-4-6-2,4,walk the dog,walk the dog,walk the dog,,,,733,1
+4-4-6-5,4,feed the cat,feed the cat,feed the cat,,,,734,1
+2,1,Describing,describe,describe,,,1,735,0
+2-4,2,judging,judging,judging,,,9,736,0
+2-4-1,3,good,good,good,,,54,737,0
+2-4-1-5,4,bad,bad,bad,,,271,738,0
+2-4-1-6,4,great,great,great,,,272,739,0
+2-4-1-3,4,okay,okay,okay,,,270,740,0
+2-4-1-8,4,fine,fine,fine,,,274,741,0
+2-4-1-7,4,terrible,terrible,terrible,,,273,742,0
+2-4-1-1,4,so-so,so-so,so-so,,,,743,1
+2-4-1-4,4,excellent,excellent,excellent,,,,744,1
+2-4-1-2,4,not bad,not bad,not bad,,,,745,1
+2-4-5,3,right,right,right,,,56,746,0
+2-4-5-1,4,wrong,wrong,wrong,,,280,747,0
+2-4-5-3,4,true,true,true,,,281,748,0
+2-4-5-6,4,false,false,false,,,282,749,0
+2-4-5-7,4,correct,correct,correct,,,283,750,0
+2-4-5-8,4,incorrect,incorrect,incorrect,,,284,751,0
+2-4-5-4,4,exactly,exactly,exactly,,,,752,1
+2-4-5-2,4,mistake,mistake,mistake,,,,753,1
+2-4-5-5,4,accurate,accurate,accurate,,,,754,1
+2-4-3,3,easy,easy,easy,,,55,755,0
+2-4-3-1,4,hard,hard,hard,,,275,756,0
+2-4-3-5,4,simple,simple,simple,,,276,757,0
+2-4-3-6,4,difficult,difficult,difficult,,,277,758,0
+2-4-3-8,4,tricky,tricky,tricky,,,279,759,0
+2-4-3-7,4,confusing,confusing,confusing,,,278,760,0
+2-4-3-4,4,complicated,complicated,complicated,,,,761,1
+2-4-3-2,4,challenging,challenging,challenging,,,,762,1
+2-4-3-3,4,clear,clear,clear,,,,763,1
+2-4-6,3,fun,fun,fun,,,57,764,0
+2-4-6-1,4,boring,boring,boring,,,285,765,0
+2-4-6-5,4,interesting,interesting,interesting,,,287,766,0
+2-4-6-3,4,funny,funny,funny,,,286,767,0
+2-4-6-7,4,weird,weird,weird,,,288,768,0
+2-4-6-8,4,cool,cool,cool,,,289,769,0
+2-4-6-4,4,exciting,exciting,exciting,,,,770,1
+2-4-6-2,4,silly,silly,silly,,,,771,1
+2-4-6-6,4,scary,scary,scary,,,,772,1
+2-4-7,3,same,same,same,,,58,773,0
+2-4-7-1,4,different,different,different,,,290,774,0
+2-4-7-5,4,similar,similar,similar,,,292,775,0
+2-4-7-6,4,opposite,opposite,opposite,,,293,776,0
+2-4-7-3,4,other,other,other,,,291,777,0
+2-4-7-8,4,another,another,another,,,294,778,0
+2-4-7-4,4,equal,equal,equal,,,,779,1
+2-4-7-2,4,alike,alike,alike,,,,780,1
+2-4-7-7,4,unique,unique,unique,,,,781,1
+2-4-8,3,important,important,important,,,59,782,0
+2-4-8-1,4,special,special,special,,,295,783,0
+2-4-8-5,4,normal,normal,normal,,,297,784,0
+2-4-8-3,4,strange,strange,strange,,,296,785,0
+2-4-8-6,4,real,real,real,,,298,786,0
+2-4-8-7,4,fake,fake,fake,,,299,787,0
+2-4-8-4,4,serious,serious,serious,,,,788,1
+2-4-8-2,4,urgent,urgent,urgent,,,,789,1
+2-4-8-8,4,typical,typical,typical,,,,790,1
+2-1,2,size and amount,size and amount,size and amount,,,7,791,0
+2-1-4,3,big,big,big,,,43,792,0
+2-1-4-5,4,little,little,little,,,216,793,0
+2-1-4-3,4,small,small,small,,,215,794,0
+2-1-4-6,4,huge,huge,huge,,,217,795,0
+2-1-4-7,4,tiny,tiny,tiny,,,218,796,0
+2-1-4-8,4,medium,medium,medium,,,219,797,0
+2-1-4-1,4,large,large,large,,,,798,1
+2-1-4-4,4,giant,giant,giant,,,,799,1
+2-1-4-2,4,bigger,bigger,bigger,,,,800,1
+2-1-5,3,long,long,long,,,44,801,0
+2-1-5-4,4,short,short,short,,,221,802,0
+2-1-5-3,4,tall,tall,tall,,,220,803,0
+2-1-5-6,4,wide,wide,wide,,,222,804,0
+2-1-5-7,4,narrow,narrow,narrow,,,223,805,0
+2-1-5-8,4,thick,thick,thick,,,224,806,0
+2-1-5-1,4,longer,longer,longer,,,,807,1
+2-1-5-2,4,shorter,shorter,shorter,,,,808,1
+2-1-5-5,4,taller,taller,taller,,,,809,1
+2-1-6,3,heavy,heavy,heavy,,,45,810,0
+2-1-6-4,4,light,light,light,,,226,811,0
+2-1-6-5,4,full,full,full,,,227,812,0
+2-1-6-3,4,empty,empty,empty,,,225,813,0
+2-1-6-7,4,thin,thin,thin,,,228,814,0
+2-1-6-8,4,flat,flat,flat,,,229,815,0
+2-1-6-1,4,round,round,round,,,,816,1
+2-1-6-2,4,straight,straight,straight,,,,817,1
+2-1-6-6,4,curved,curved,curved,,,,818,1
+2-1-3,3,more,more,more,,,42,819,0
+2-1-3-4,4,less,less,less,,,210,820,0
+2-1-3-5,4,most,most,most,,,211,821,0
+2-1-3-6,4,least,least,least,,,212,822,0
+2-1-3-8,4,enough,enough,enough,,,214,823,0
+2-1-3-7,4,too much,too much,too much,,,213,824,0
+2-1-3-1,4,too many,too many,too many,,,,825,1
+2-1-3-2,4,not enough,not enough,not enough,,,,826,1
+2-1-3-3,4,extra,extra,extra,,,,827,1
+2-1-8,3,all,all,all,,,47,828,0
+2-1-8-4,4,some,some,some,,,236,829,0
+2-1-8-5,4,none,none,none,,,237,830,0
+2-1-8-3,4,many,many,many,,,235,831,0
+2-1-8-6,4,few,few,few,,,238,832,0
+2-1-8-7,4,every,every,every,,,239,833,0
+2-1-8-1,4,a lot,a lot,a lot,,,,834,1
+2-1-8-2,4,a little,a little,a little,,,,835,1
+2-1-8-8,4,plenty,plenty,plenty,,,,836,1
+2-1-7,3,whole,whole,whole,,,46,837,0
+2-1-7-4,4,half,half,half,,,231,838,0
+2-1-7-5,4,part,part,part,,,232,839,0
+2-1-7-6,4,piece,piece,piece,,,233,840,0
+2-1-7-3,4,each,each,each,,,230,841,0
+2-1-7-8,4,both,both,both,,,234,842,0
+2-1-7-1,4,double,double,double,,,,843,1
+2-1-7-2,4,a pair,a pair,a pair,,,,844,1
+2-1-7-7,4,neither,neither,neither,,,,845,1
+2-5,2,feelings,feelings,feelings,,,10,846,0
+2-5-1,3,happy,happy,happy,,,60,847,0
+2-5-1-4,4,sad,sad,sad,,,301,848,0
+2-5-1-6,4,mad,mad,mad,,,302,849,0
+2-5-1-3,4,scared,scared,scared,,,300,850,0
+2-5-1-8,4,calm,calm,calm,,,304,851,0
+2-5-1-7,4,proud,proud,proud,,,303,852,0
+2-5-1-1,4,angry,angry,angry,,,,853,1
+2-5-1-2,4,upset,upset,upset,,,,854,1
+2-5-1-5,4,glad,glad,glad,,,,855,1
+2-5-4,3,excited,excited,excited,,,62,856,0
+2-5-4-1,4,nervous,nervous,nervous,,,310,857,0
+2-5-4-3,4,anxious,anxious,anxious,,,311,858,0
+2-5-4-6,4,bored,bored,bored,,,312,859,0
+2-5-4-7,4,embarrassed,embarrassed,embarrassed,,,313,860,0
+2-5-4-8,4,jealous,jealous,jealous,,,314,861,0
+2-5-4-4,4,frustrated,frustrated,frustrated,,,,862,1
+2-5-4-2,4,annoyed,annoyed,annoyed,,,,863,1
+2-5-4-5,4,shy,shy,shy,,,,864,1
+2-5-3,3,tired,tired,tired,,,61,865,0
+2-5-3-4,4,sleepy,sleepy,sleepy,,,306,866,0
+2-5-3-1,4,awake,awake,awake,,,305,867,0
+2-5-3-6,4,energetic,energetic,energetic,,,307,868,0
+2-5-3-8,4,relaxed,relaxed,relaxed,,,309,869,0
+2-5-3-7,4,stressed,stressed,stressed,,,308,870,0
+2-5-3-2,4,exhausted,exhausted,exhausted,,,,871,1
+2-5-3-5,4,hyper,hyper,hyper,,,,872,1
+2-5-3-3,4,sick of it,sick of it,sick of it,,,,873,1
+2-5-7,3,confused,confused,confused,,,64,874,0
+2-5-7-4,4,certain,certain,certain,,,322,875,0
+2-5-7-1,4,unsure,unsure,unsure,,,320,876,0
+2-5-7-6,4,curious,curious,curious,,,323,877,0
+2-5-7-3,4,surprised,surprised,surprised,,,321,878,0
+2-5-7-8,4,lonely,lonely,lonely,,,324,879,0
+2-5-7-2,4,hopeful,hopeful,hopeful,,,,880,1
+2-5-7-5,4,grateful,grateful,grateful,,,,881,1
+2-5-7-7,4,disappointed,disappointed,disappointed,,,,882,1
+2-5-6,3,worried,worried,worried,,,63,883,0
+2-5-6-1,4,afraid,afraid,afraid,,,315,884,0
+2-5-6-4,4,terrified,terrified,terrified,,,317,885,0
+2-5-6-3,4,shocked,shocked,shocked,,,316,886,0
+2-5-6-7,4,overjoyed,overjoyed,overjoyed,,,318,887,0
+2-5-8,3,loved,loved,loved,,,65,888,0
+2-5-8-1,4,cared for,cared for,cared for,,,325,889,0
+2-5-8-4,4,respected,respected,respected,,,327,890,0
+2-5-8-3,4,ignored,ignored,ignored,,,326,891,0
+2-5-8-6,4,left out,left out,left out,,,328,892,0
+2-5-8-7,4,included,included,included,,,329,893,0
+2-6,2,colors and shapes,colors and shapes,colors and shapes,,,11,894,0
+2-6-1,3,color,color,color,,,66,895,0
+2-6-1-4,4,red,red,red,,,331,896,0
+2-6-1-5,4,orange,orange,orange,,,332,897,0
+2-6-1-3,4,yellow,yellow,yellow,,,330,898,0
+2-6-1-8,4,green,green,green,,,334,899,0
+2-6-1-7,4,blue,blue,blue,,,333,900,0
+2-6-1-1,4,teal,teal,teal,,,,901,1
+2-6-1-2,4,navy,navy,navy,,,,902,1
+2-6-1-6,4,light blue,light blue,light blue,,,,903,1
+2-6-4,3,purple,purple,purple,,,68,904,0
+2-6-4-1,4,pink,pink,pink,,,340,905,0
+2-6-4-5,4,brown,brown,brown,,,342,906,0
+2-6-4-3,4,black,black,black,,,341,907,0
+2-6-4-7,4,white,white,white,,,343,908,0
+2-6-4-8,4,gray,gray,gray,,,344,909,0
+2-6-4-4,4,beige,beige,beige,,,,910,1
+2-6-4-2,4,maroon,maroon,maroon,,,,911,1
+2-6-4-6,4,turquoise,turquoise,turquoise,,,,912,1
+2-6-5,3,gold,gold,gold,,,69,913,0
+2-6-5-1,4,silver,silver,silver,,,345,914,0
+2-6-5-4,4,rainbow,rainbow,rainbow,,,347,915,0
+2-6-5-3,4,bright,bright,bright,,,346,916,0
+2-6-5-7,4,dark,dark,dark,,,348,917,0
+2-6-5-8,4,pale,pale,pale,,,349,918,0
+2-6-5-2,4,neon,neon,neon,,,,919,1
+2-6-5-5,4,colorful,colorful,colorful,,,,920,1
+2-6-5-6,4,see-through,see-through,see-through,,,,921,1
+2-6-3,3,shape,shape,shape,,,67,922,0
+2-6-3-4,4,circle,circle,circle,,,336,923,0
+2-6-3-1,4,square,square,square,,,335,924,0
+2-6-3-5,4,triangle,triangle,triangle,,,337,925,0
+2-6-3-8,4,rectangle,rectangle,rectangle,,,339,926,0
+2-6-3-7,4,star,star,star,,,338,927,0
+2-6-3-2,4,heart shape,heart shape,heart shape,,,,928,1
+2-6-3-3,4,hexagon,hexagon,hexagon,,,,929,1
+2-6-3-6,4,line,line,line,,,,930,1
+2-6-7,3,oval,oval,oval,,,70,931,0
+2-6-7-4,4,diamond,diamond,diamond,,,352,932,0
+2-6-7-1,4,cube,cube,cube,,,350,933,0
+2-6-7-5,4,sphere,sphere,sphere,,,353,934,0
+2-6-7-3,4,cylinder,cylinder,cylinder,,,351,935,0
+2-6-7-8,4,cone,cone,cone,,,354,936,0
+2-6-7-2,4,pyramid,pyramid,pyramid,,,,937,1
+2-6-7-6,4,arrow,arrow,arrow,,,,938,1
+2-6-7-7,4,curve,curve,curve,,,,939,1
+2-6-8,3,pattern,pattern,pattern,,,71,940,0
+2-6-8-1,4,stripes,stripes,stripes,,,355,941,0
+2-6-8-4,4,dots,dots,dots,,,357,942,0
+2-6-8-5,4,plaid,plaid,plaid,,,358,943,0
+2-6-8-3,4,solid,solid,solid,,,356,944,0
+2-6-8-7,4,shiny,shiny,shiny,,,359,945,0
+2-6-8-2,4,spots,spots,spots,,,,946,1
+2-6-8-6,4,checkered,checkered,checkered,,,,947,1
+2-6-8-8,4,sparkly,sparkly,sparkly,,,,948,1
+2-3,2,qualities,qualities,qualities,,,8,949,0
+2-3-4,3,fast,fast,fast,,,49,950,0
+2-3-4-1,4,slow,slow,slow,,,245,951,0
+2-3-4-5,4,quick,quick,quick,,,246,952,0
+2-3-4-6,4,early,early,early,,,247,953,0
+2-3-4-7,4,late,late,late,,,248,954,0
+2-3-4-8,4,on time,on time,on time,,,249,955,0
+2-3-4-4,4,speedy,speedy,speedy,,,,956,1
+2-3-4-2,4,delayed,delayed,delayed,,,,957,1
+2-3-4-3,4,right away,right away,right away,,,,958,1
+2-3-1,3,loud,loud,loud,,,48,959,0
+2-3-1-4,4,quiet,quiet,quiet,,,240,960,0
+2-3-1-5,4,noisy,noisy,noisy,,,241,961,0
+2-3-1-6,4,silent,silent,silent,,,242,962,0
+2-3-1-8,4,soft,soft,soft,,,244,963,0
+2-3-1-7,4,rough,rough,rough,,,243,964,0
+2-3-1-1,4,deafening,deafening,deafening,,,,965,1
+2-3-1-2,4,muffled,muffled,muffled,,,,966,1
+2-3-1-3,4,gentle,gentle,gentle,,,,967,1
+2-3-5,3,clean,clean,clean,,,50,968,0
+2-3-5-1,4,dirty,dirty,dirty,,,250,969,0
+2-3-5-4,4,messy,messy,messy,,,251,970,0
+2-3-5-6,4,neat,neat,neat,,,252,971,0
+2-3-5-7,4,wet,wet,wet,,,253,972,0
+2-3-5-8,4,dry,dry,dry,,,254,973,0
+2-3-5-2,4,spotless,spotless,spotless,,,,974,1
+2-3-5-5,4,smelly,smelly,smelly,,,,975,1
+2-3-5-3,4,tidy,tidy,tidy,,,,976,1
+2-3-6,3,new,new,new,,,51,977,0
+2-3-6-1,4,old,old,old,,,255,978,0
+2-3-6-4,4,young,young,young,,,256,979,0
+2-3-6-5,4,fresh,fresh,fresh,,,257,980,0
+2-3-6-7,4,used,used,used,,,258,981,0
+2-3-6-8,4,modern,modern,modern,,,259,982,0
+2-3-6-2,4,ancient,ancient,ancient,,,,983,1
+2-3-6-3,4,brand new,brand new,brand new,,,,984,1
+2-3-6-6,4,vintage,vintage,vintage,,,,985,1
+2-3-8,3,high,high,high,,,53,986,0
+2-3-8-1,4,low,low,low,,,265,987,0
+2-3-8-4,4,nearby,nearby,nearby,,,266,988,0
+2-3-8-5,4,far,far,far,,,267,989,0
+2-3-8-6,4,deep,deep,deep,,,268,990,0
+2-3-8-7,4,shallow,shallow,shallow,,,269,991,0
+2-3-8-2,4,far away,far away,far away,,,,992,1
+2-3-8-3,4,upstairs,upstairs,upstairs,,,,993,1
+2-3-8-8,4,downstairs,downstairs,downstairs,,,,994,1
+2-3-7,3,nice,nice,nice,,,52,995,0
+2-3-7-4,4,kind,kind,kind,,,261,996,0
+2-3-7-1,4,rude,rude,rude,,,260,997,0
+2-3-7-5,4,polite,polite,polite,,,262,998,0
+2-3-7-6,4,friendly,friendly,friendly,,,263,999,0
+2-3-7-8,4,unkind,unkind,unkind,,,264,1000,0
+2-3-7-2,4,generous,generous,generous,,,,1001,1
+2-3-7-3,4,selfish,selfish,selfish,,,,1002,1
+2-3-7-7,4,thoughtful,thoughtful,thoughtful,,,,1003,1
+2-8,2,adverbs,adverbs,adverbs,,,13,1004,0
+2-8-1,3,always,always,always,,,78,1005,0
+2-8-1-4,4,never,never,never,,,391,1006,0
+2-8-1-5,4,sometimes,sometimes,sometimes,,,392,1007,0
+2-8-1-6,4,often,often,often,,,393,1008,0
+2-8-1-3,4,usually,usually,usually,,,390,1009,0
+2-8-1-7,4,again,again,again,,,394,1010,0
+2-8-1-1,4,once,once,once,,,,1011,1
+2-8-1-2,4,twice,twice,twice,,,,1012,1
+2-8-1-8,4,forever,forever,forever,,,,1013,1
+2-8-4,3,very,very,very,,,80,1014,0
+2-8-4-1,4,really,really,really,,,400,1015,0
+2-8-4-5,4,extremely,extremely,extremely,,,402,1016,0
+2-8-4-3,4,too,too,too,,,401,1017,0
+2-8-4-6,4,almost,almost,almost,,,403,1018,0
+2-8-4-7,4,just,just,just,,,404,1019,0
+2-8-4-4,4,super,super,super,,,,1020,1
+2-8-4-2,4,pretty much,pretty much,pretty much,,,,1021,1
+2-8-4-8,4,kind of,kind of,kind of,,,,1022,1
+2-8-5,3,maybe,maybe,maybe,,,81,1023,0
+2-8-5-1,4,probably,probably,probably,,,405,1024,0
+2-8-5-4,4,definitely,definitely,definitely,,,407,1025,0
+2-8-5-3,4,actually,actually,actually,,,406,1026,0
+2-8-5-6,4,already,already,already,,,408,1027,0
+2-8-5-7,4,still,still,still,,,409,1028,0
+2-8-5-2,4,certainly,certainly,certainly,,,,1029,1
+2-8-5-5,4,of course,of course,of course,,,,1030,1
+2-8-5-8,4,perhaps,perhaps,perhaps,,,,1031,1
+2-8-3,3,together,together,together,,,79,1032,0
+2-8-3-4,4,alone,alone,alone,,,396,1033,0
+2-8-3-1,4,apart,apart,apart,,,395,1034,0
+2-8-3-5,4,instead,instead,instead,,,397,1035,0
+2-8-3-6,4,also,also,also,,,398,1036,0
+2-8-3-7,4,only,only,only,,,399,1037,0
+2-8-3-2,4,either,either,either,,,,1038,1
+2-8-3-3,4,as well,as well,as well,,,,1039,1
+2-8-3-8,4,except,except,except,,,,1040,1
+2-8-6,3,well,well,well,,,82,1041,0
+2-8-6-1,4,badly,badly,badly,,,410,1042,0
+2-8-6-4,4,carefully,carefully,carefully,,,412,1043,0
+2-8-6-5,4,quickly,quickly,quickly,,,413,1044,0
+2-8-6-3,4,slowly,slowly,slowly,,,411,1045,0
+2-8-6-7,4,quietly,quietly,quietly,,,414,1046,0
+2-8-6-2,4,easily,easily,easily,,,,1047,1
+2-8-6-6,4,loudly,loudly,loudly,,,,1048,1
+2-8-6-8,4,gently,gently,gently,,,,1049,1
+2-8-7,3,first,first,first,,,83,1050,0
+2-8-7-4,4,next,next,next,,,417,1051,0
+2-8-7-1,4,then,then,then,,,415,1052,0
+2-8-7-5,4,last,last,last,,,418,1053,0
+2-8-7-6,4,finally,finally,finally,,,419,1054,0
+2-8-7-3,4,later,later,later,,,416,1055,0
+2-8-7-2,4,third,third,third,,,,1056,1
+2-8-7-7,4,fourth,fourth,fourth,,,,1057,1
+2-8-7-8,4,at the end,at the end,at the end,,,,1058,1
+2-7,2,my opinion,my opinion,my opinion,,,12,1059,0
+2-7-4,3,favorite,favorite,favorite,,,74,1060,0
+2-7-4-1,4,best,best,best,,,370,1061,0
+2-7-4-5,4,worst,worst,worst,,,372,1062,0
+2-7-4-3,4,better,better,better,,,371,1063,0
+2-7-4-6,4,worse,worse,worse,,,373,1064,0
+2-7-4-8,4,perfect,perfect,perfect,,,374,1065,0
+2-7-4-4,4,best ever,best ever,best ever,,,,1066,1
+2-7-4-2,4,top,top,top,,,,1067,1
+2-7-4-7,4,least favorite,least favorite,least favorite,,,,1068,1
+2-7-1,3,beautiful,beautiful,beautiful,,,72,1069,0
+2-7-1-4,4,pretty,pretty,pretty,,,361,1070,0
+2-7-1-5,4,ugly,ugly,ugly,,,362,1071,0
+2-7-1-6,4,cute,cute,cute,,,363,1072,0
+2-7-1-3,4,handsome,handsome,handsome,,,360,1073,0
+2-7-1-8,4,gorgeous,gorgeous,gorgeous,,,364,1074,0
+2-7-1-1,4,lovely,lovely,lovely,,,,1075,1
+2-7-1-2,4,stunning,stunning,stunning,,,,1076,1
+2-7-1-7,4,plain,plain,plain,,,,1077,1
+2-7-5,3,awesome,awesome,awesome,,,75,1078,0
+2-7-5-1,4,amazing,amazing,amazing,,,375,1079,0
+2-7-5-4,4,awful,awful,awful,,,377,1080,0
+2-7-5-3,4,gross,gross,gross,,,376,1081,0
+2-7-5-6,4,delicious,delicious,delicious,,,378,1082,0
+2-7-5-8,4,yummy,yummy,yummy,,,379,1083,0
+2-7-5-2,4,incredible,incredible,incredible,,,,1084,1
+2-7-5-5,4,fantastic,fantastic,fantastic,,,,1085,1
+2-7-5-7,4,horrible,horrible,horrible,,,,1086,1
+2-7-6,3,smart,smart,smart,,,76,1087,0
+2-7-6-1,4,creative,creative,creative,,,380,1088,0
+2-7-6-4,4,brave,brave,brave,,,382,1089,0
+2-7-6-5,4,honest,honest,honest,,,383,1090,0
+2-7-6-3,4,patient,patient,patient,,,381,1091,0
+2-7-6-8,4,lazy,lazy,lazy,,,384,1092,0
+2-7-6-2,4,clever,clever,clever,,,,1093,1
+2-7-6-6,4,strong,strong,strong,,,,1094,1
+2-7-6-7,4,independent,independent,independent,,,,1095,1
+2-7-3,3,busy,busy,busy,,,73,1096,0
+2-7-3-4,4,free,free,free,,,366,1097,0
+2-7-3-1,4,ready,ready,ready,,,365,1098,0
+2-7-3-5,4,done,done,done,,,367,1099,0
+2-7-3-6,4,available,available,available,,,368,1100,0
+2-7-3-8,4,missing,missing,missing,,,369,1101,0
+2-7-3-2,4,occupied,occupied,occupied,,,,1102,1
+2-7-3-3,4,unavailable,unavailable,unavailable,,,,1103,1
+2-7-3-7,4,finished,finished,finished,,,,1104,1
+2-7-8,3,possible,possible,possible,,,77,1105,0
+2-7-8-1,4,impossible,impossible,impossible,,,385,1106,0
+2-7-8-4,4,necessary,necessary,necessary,,,387,1107,0
+2-7-8-5,4,fair,fair,fair,,,388,1108,0
+2-7-8-3,4,unfair,unfair,unfair,,,386,1109,0
+2-7-8-6,4,allowed,allowed,allowed,,,389,1110,0
+2-7-8-2,4,required,required,required,,,,1111,1
+2-7-8-7,4,optional,optional,optional,,,,1112,1
+2-7-8-8,4,not allowed,not allowed,not allowed,,,,1113,1
+2-2,2,touch and taste,touch and taste,touch and taste,,,,1114,1
+2-2-4,3,smooth,smooth,smooth,,,,1115,1
+2-2-4-1,4,bumpy,bumpy,bumpy,,,,1116,1
+2-2-4-5,4,sticky,sticky,sticky,,,,1117,1
+2-2-4-3,4,slippery,slippery,slippery,,,,1118,1
+2-2-4-6,4,fluffy,fluffy,fluffy,,,,1119,1
+2-2-4-7,4,squishy,squishy,squishy,,,,1120,1
+2-2-1,3,sweet,sweet,sweet,,,,1121,1
+2-2-1-4,4,sour,sour,sour,,,,1122,1
+2-2-1-5,4,salty,salty,salty,,,,1123,1
+2-2-1-6,4,spicy,spicy,spicy,,,,1124,1
+2-2-1-3,4,bitter,bitter,bitter,,,,1125,1
+2-2-1-8,4,crunchy,crunchy,crunchy,,,,1126,1
+2-2-1-7,4,juicy,juicy,juicy,,,,1127,1
+5,1,Little words,little words,little words,,,4,1128,0
+5-1,2,pointing words,pointing words,pointing words,,,28,1129,0
+5-1-4,3,the,the,the,,,170,1130,0
+5-1-4-2,4,a,a,a,,,850,1131,0
+5-1-4-3,4,an,an,an,,,851,1132,0
+5-1-4-6,4,this,this,this,,,852,1133,0
+5-1-4-7,4,that,that,that,,,853,1134,0
+5-1-4-8,4,these,these,these,,,854,1135,0
+5-1-4-1,4,that one,that one,that one,,,,1136,1
+5-1-4-4,4,this one,this one,this one,,,,1137,1
+5-1-4-5,4,which one,which one,which one,,,,1138,1
+5-1-2,3,those,those,those,,,168,1139,0
+5-1-2-4,4,any,any,any,,,841,1140,0
+5-1-2-6,4,such,such,such,,,842,1141,0
+5-1-2-3,4,which,which,which,,,840,1142,0
+5-1-2-8,4,whose,whose,whose,,,844,1143,0
+5-1-2-7,4,whatever,whatever,whatever,,,843,1144,0
+5-1-2-1,4,whoever,whoever,whoever,,,,1145,1
+5-1-2-2,4,whichever,whichever,whichever,,,,1146,1
+5-1-2-5,4,whenever,whenever,whenever,,,,1147,1
+5-1-6,3,here,here,here,,,171,1148,0
+5-1-6-4,4,there,there,there,,,857,1149,0
+5-1-6-2,4,where,where,where,,,855,1150,0
+5-1-6-3,4,everywhere,everywhere,everywhere,,,856,1151,0
+5-1-6-7,4,somewhere,somewhere,somewhere,,,858,1152,0
+5-1-6-8,4,nowhere,nowhere,nowhere,,,859,1153,0
+5-1-6-1,4,over here,over here,over here,,,,1154,1
+5-1-6-5,4,over there,over there,over there,,,,1155,1
+5-1-6-6,4,anywhere,anywhere,anywhere,,,,1156,1
+5-1-3,3,it,it,it,,,169,1157,0
+5-1-3-4,4,its,its,its,,,846,1158,0
+5-1-3-2,4,it's,it's,it's,,,845,1159,0
+5-1-3-6,4,thing,thing,thing,,,847,1160,0
+5-1-3-8,4,something,something,something,,,849,1161,0
+5-1-3-7,4,nothing,nothing,nothing,,,848,1162,0
+5-1-3-1,4,itself,itself,itself,,,,1163,1
+5-1-3-5,4,the thing,the thing,the thing,,,,1164,1
+5-1-3-3,4,one thing,one thing,one thing,,,,1165,1
+5-1-8,3,one,one,one,,,173,1166,0
+5-1-8-4,4,ones,ones,ones,,,867,1167,0
+5-1-8-2,4,own,own,own,,,865,1168,0
+5-1-8-3,4,else,else,else,,,866,1169,0
+5-1-8-6,4,everything,everything,everything,,,868,1170,0
+5-1-8-7,4,anything,anything,anything,,,869,1171,0
+5-1-8-1,4,another one,another one,another one,,,,1172,1
+5-1-8-5,4,each one,each one,each one,,,,1173,1
+5-1-7,3,and,and,and,,,172,1174,0
+5-1-7-4,4,but,but,but,,,862,1175,0
+5-1-7-2,4,or,or,or,,,860,1176,0
+5-1-7-6,4,so,so,so,,,863,1177,0
+5-1-7-3,4,because,because,because,,,861,1178,0
+5-1-7-8,4,if,if,if,,,864,1179,0
+5-1-7-1,4,however,however,however,,,,1180,1
+5-1-7-5,4,therefore,therefore,therefore,,,,1181,1
+5-1-7-7,4,or else,or else,or else,,,,1182,1
+5-4,2,position,position,position,,,31,1183,0
+5-4-1,3,in,in,in,,,186,1184,0
+5-4-1-2,4,on,on,on,,,930,1185,0
+5-4-1-6,4,at,at,at,,,932,1186,0
+5-4-1-3,4,to,to,to,,,931,1187,0
+5-4-1-8,4,into,into,into,,,934,1188,0
+5-4-1-7,4,onto,onto,onto,,,933,1189,0
+5-4-1-1,4,within,within,within,,,,1190,1
+5-4-1-4,4,upon,upon,upon,,,,1191,1
+5-4-2,3,up,up,up,,,187,1192,0
+5-4-2-1,4,down,down,down,,,935,1193,0
+5-4-2-6,4,over,over,over,,,937,1194,0
+5-4-2-3,4,under,under,under,,,936,1195,0
+5-4-2-8,4,above,above,above,,,939,1196,0
+5-4-2-7,4,below,below,below,,,938,1197,0
+5-4-2-4,4,upside down,upside down,upside down,,,,1198,1
+5-4-2-2,4,underneath,underneath,underneath,,,,1199,1
+5-4-2-5,4,on top,on top,on top,,,,1200,1
+5-4-3,3,out,out,out,,,188,1201,0
+5-4-3-1,4,off,off,off,,,940,1202,0
+5-4-3-2,4,inside,inside,inside,,,941,1203,0
+5-4-3-6,4,outside,outside,outside,,,942,1204,0
+5-4-3-8,4,through,through,through,,,944,1205,0
+5-4-3-7,4,around,around,around,,,943,1206,0
+5-4-3-4,4,out of,out of,out of,,,,1207,1
+5-4-3-5,4,beyond,beyond,beyond,,,,1208,1
+5-4-3-3,4,away from,away from,away from,,,,1209,1
+5-4-6,3,by,by,by,,,189,1210,0
+5-4-6-1,4,next to,next to,next to,,,945,1211,0
+5-4-6-2,4,near,near,near,,,946,1212,0
+5-4-6-3,4,beside,beside,beside,,,947,1213,0
+5-4-6-7,4,between,between,between,,,948,1214,0
+5-4-6-8,4,behind,behind,behind,,,949,1215,0
+5-4-6-4,4,close to,close to,close to,,,,1216,1
+5-4-6-5,4,among,among,among,,,,1217,1
+5-4-6-6,4,in the middle,in the middle,in the middle,,,,1218,1
+5-4-7,3,in front of,in front of,in front of,,,190,1219,0
+5-4-7-1,4,across,across,across,,,950,1220,0
+5-4-7-2,4,along,along,along,,,951,1221,0
+5-4-7-6,4,against,against,against,,,953,1222,0
+5-4-7-3,4,toward,toward,toward,,,952,1223,0
+5-4-7-8,4,away,away,away,,,954,1224,0
+5-4-7-4,4,ahead,ahead,ahead,,,,1225,1
+5-4-7-5,4,backward,backward,backward,,,,1226,1
+5-4-7-7,4,forward,forward,forward,,,,1227,1
+5-4-8,3,with,with,with,,,191,1228,0
+5-4-8-1,4,without,without,without,,,955,1229,0
+5-4-8-2,4,for,for,for,,,956,1230,0
+5-4-8-3,4,of,of,of,,,957,1231,0
+5-4-8-6,4,from,from,from,,,958,1232,0
+5-4-8-7,4,about,about,about,,,959,1233,0
+5-4-8-4,4,per,per,per,,,,1234,1
+5-4-8-5,4,except for,except for,except for,,,,1235,1
+5-4-8-8,4,instead of,instead of,instead of,,,,1236,1
+5-2,2,questions,questions,questions,,,29,1237,0
+5-2-4,3,what,what,what,,,176,1238,0
+5-2-4-1,4,who,who,who,,,880,1239,0
+5-2-4-3,4,when,when,when,,,881,1240,0
+5-2-4-6,4,why,why,why,,,882,1241,0
+5-2-4-7,4,how,how,how,,,883,1242,0
+5-2-4-8,4,whom,whom,whom,,,884,1243,0
+5-2-4-4,4,what's,what's,what's,,,,1244,1
+5-2-4-2,4,who's,who's,who's,,,,1245,1
+5-2-4-5,4,how's,how's,how's,,,,1246,1
+5-2-1,3,how many,how many,how many,,,174,1247,0
+5-2-1-4,4,how much,how much,how much,,,871,1248,0
+5-2-1-6,4,how long,how long,how long,,,872,1249,0
+5-2-1-3,4,how often,how often,how often,,,870,1250,0
+5-2-1-8,4,what time,what time,what time,,,874,1251,0
+5-2-1-7,4,what kind,what kind,what kind,,,873,1252,0
+5-2-1-1,4,how far,how far,how far,,,,1253,1
+5-2-1-2,4,how old,how old,how old,,,,1254,1
+5-2-1-5,4,which way,which way,which way,,,,1255,1
+5-2-6,3,does,does,does,,,177,1256,0
+5-2-6-1,4,did,did,did,,,885,1257,0
+5-2-6-4,4,doing,doing,doing,,,887,1258,0
+5-2-6-3,4,don't,don't,don't,,,886,1259,0
+5-2-6-7,4,didn't,didn't,didn't,,,888,1260,0
+5-2-6-8,4,has done,has done,has done,,,889,1261,0
+5-2-6-2,4,do you,do you,do you,,,,1262,1
+5-2-6-5,4,does it,does it,does it,,,,1263,1
+5-2-6-6,4,did it,did it,did it,,,,1264,1
+5-2-3,3,could,could,could,,,175,1265,0
+5-2-3-4,4,would,would,would,,,876,1266,0
+5-2-3-1,4,might,might,might,,,875,1267,0
+5-2-3-6,4,may,may,may,,,877,1268,0
+5-2-3-8,4,shall,shall,shall,,,879,1269,0
+5-2-3-7,4,ought to,ought to,ought to,,,878,1270,0
+5-2-3-2,4,couldn't,couldn't,couldn't,,,,1271,1
+5-2-3-5,4,wouldn't,wouldn't,wouldn't,,,,1272,1
+5-2-3-3,4,gonna,gonna,gonna,,,,1273,1
+5-2-8,3,has,has,has,,,179,1274,0
+5-2-8-1,4,had,had,had,,,895,1275,0
+5-2-8-4,4,having,having,having,,,897,1276,0
+5-2-8-3,4,been,been,been,,,896,1277,0
+5-2-8-6,4,being,being,being,,,898,1278,0
+5-2-8-7,4,isn't,isn't,isn't,,,899,1279,0
+5-2-8-2,4,hadn't,hadn't,hadn't,,,,1280,1
+5-2-8-5,4,will be,will be,will be,,,,1281,1
+5-2-7,3,wasn't,wasn't,wasn't,,,178,1282,0
+5-2-7-4,4,weren't,weren't,weren't,,,892,1283,0
+5-2-7-1,4,aren't,aren't,aren't,,,890,1284,0
+5-2-7-6,4,doesn't,doesn't,doesn't,,,893,1285,0
+5-2-7-3,4,haven't,haven't,haven't,,,891,1286,0
+5-2-7-8,4,hasn't,hasn't,hasn't,,,894,1287,0
+5-3,2,social words,social words,social words,,,30,1288,0
+5-3-4,3,not,not,not,,,182,1289,0
+5-3-4-1,4,no,no,no,,,910,1290,0
+5-3-4-2,4,yes,yes,yes,,,911,1291,0
+5-3-4-6,4,nope,nope,nope,,,912,1292,0
+5-3-4-7,4,yeah,yeah,yeah,,,913,1293,0
+5-3-4-8,4,sure,sure,sure,,,914,1294,0
+5-3-4-4,4,maybe not,maybe not,maybe not,,,,1295,1
+5-3-4-5,4,of course not,of course not,of course not,,,,1296,1
+5-3-4-3,4,not really,not really,not really,,,,1297,1
+5-3-1,3,please,please,please,,,180,1298,0
+5-3-1-4,4,thank you,thank you,thank you,,,901,1299,0
+5-3-1-2,4,sorry,sorry,sorry,,,900,1300,0
+5-3-1-6,4,excuse me,excuse me,excuse me,,,902,1301,0
+5-3-1-8,4,you're welcome,you're welcome,you're welcome,,,904,1302,0
+5-3-1-7,4,bless you,bless you,bless you,,,903,1303,0
+5-3-1-1,4,thanks,thanks,thanks,,,,1304,1
+5-3-1-5,4,no thank you,no thank you,no thank you,,,,1305,1
+5-3-1-3,4,pardon,pardon,pardon,,,,1306,1
+5-3-2,3,hi,hi,hi,,,181,1307,0
+5-3-2-4,4,hello,hello,hello,,,906,1308,0
+5-3-2-1,4,bye,bye,bye,,,905,1309,0
+5-3-2-6,4,goodbye,goodbye,goodbye,,,907,1310,0
+5-3-2-8,4,see you,see you,see you,,,909,1311,0
+5-3-2-7,4,good morning,good morning,good morning,,,908,1312,0
+5-3-2-2,4,good night,good night,good night,,,,1313,1
+5-3-2-5,4,good afternoon,good afternoon,good afternoon,,,,1314,1
+5-3-2-3,4,hey,hey,hey,,,,1315,1
+5-3-6,3,oh,oh,oh,,,183,1316,0
+5-3-6-1,4,wow,wow,wow,,,915,1317,0
+5-3-6-4,4,oops,oops,oops,,,917,1318,0
+5-3-6-2,4,uh-oh,uh-oh,uh-oh,,,916,1319,0
+5-3-6-7,4,hmm,hmm,hmm,,,918,1320,0
+5-3-6-8,4,yay,yay,yay,,,919,1321,0
+5-3-6-5,4,ouch,ouch,ouch,,,,1322,1
+5-3-6-3,4,yuck,yuck,yuck,,,,1323,1
+5-3-6-6,4,whoa,whoa,whoa,,,,1324,1
+5-3-8,3,um,um,um,,,185,1325,0
+5-3-8-1,4,uh,uh,uh,,,925,1326,0
+5-3-8-4,4,you know,you know,you know,,,927,1327,0
+5-3-8-2,4,anyway,anyway,anyway,,,926,1328,0
+5-3-8-6,4,by the way,by the way,by the way,,,928,1329,0
+5-3-8-7,4,I mean,I mean,I mean,,,929,1330,0
+5-3-8-5,4,basically,basically,basically,,,,1331,1
+5-3-8-3,4,I guess,I guess,I guess,,,,1332,1
+5-3-8-8,4,like I said,like I said,like I said,,,,1333,1
+5-3-7,3,than,than,than,,,184,1334,0
+5-3-7-4,4,as,as,as,,,922,1335,0
+5-3-7-1,4,even,even,even,,,920,1336,0
+5-3-7-2,4,though,though,though,,,921,1337,0
+5-3-7-6,4,although,although,although,,,923,1338,0
+5-3-7-8,4,unless,unless,unless,,,924,1339,0
+5-3-7-5,4,whether,whether,whether,,,,1340,1
+5-3-7-3,4,otherwise,otherwise,otherwise,,,,1341,1
+5-3-7-7,4,rather than,rather than,rather than,,,,1342,1
+5-6,2,time order,time order,time order,,,32,1343,0
+5-6-1,3,before,before,before,,,192,1344,0
+5-6-1-4,4,after,after,after,,,962,1345,0
+5-6-1-2,4,during,during,during,,,960,1346,0
+5-6-1-3,4,until,until,until,,,961,1347,0
+5-6-1-8,4,since,since,since,,,964,1348,0
+5-6-1-7,4,while,while,while,,,963,1349,0
+5-6-1-1,4,afterward,afterward,afterward,,,,1350,1
+5-6-1-5,4,by then,by then,by then,,,,1351,1
+5-6-1-6,4,in time,in time,in time,,,,1352,1
+5-6-4,3,right now,right now,right now,,,195,1353,0
+5-6-4-1,4,at first,at first,at first,,,975,1354,0
+5-6-4-2,4,at last,at last,at last,,,976,1355,0
+5-6-4-3,4,soon enough,soon enough,soon enough,,,977,1356,0
+5-6-4-7,4,meanwhile,meanwhile,meanwhile,,,978,1357,0
+5-6-4-8,4,eventually,eventually,eventually,,,979,1358,0
+5-6-4-4,4,at once,at once,at once,,,,1359,1
+5-6-4-5,4,from now on,from now on,from now on,,,,1360,1
+5-6-4-6,4,for now,for now,for now,,,,1361,1
+5-6-2,3,every time,every time,every time,,,193,1362,0
+5-6-2-4,4,each time,each time,each time,,,967,1363,0
+5-6-2-1,4,any time,any time,any time,,,965,1364,0
+5-6-2-3,4,this time,this time,this time,,,966,1365,0
+5-6-2-8,4,next time,next time,next time,,,969,1366,0
+5-6-2-7,4,last time,last time,last time,,,968,1367,0
+5-6-3,3,earlier,earlier,earlier,,,194,1368,0
+5-6-3-4,4,later on,later on,later on,,,972,1369,0
+5-6-3-1,4,in a while,in a while,in a while,,,970,1370,0
+5-6-3-2,4,just now,just now,just now,,,971,1371,0
+5-6-3-8,4,a long time ago,a long time ago,a long time ago,,,974,1372,0
+5-7,2,punctuation,punctuation,punctuation,,,33,1373,0
+5-7-4,3,period,period,.,,,201,1374,0
+5-7-4-1,4,comma,comma,comma,,,1005,1375,0
+5-7-4-2,4,question mark,question mark,question mark,,,1006,1376,0
+5-7-4-3,4,exclamation point,exclamation point,exclamation point,,,1007,1377,0
+5-7-4-6,4,colon,colon,colon,,,1008,1378,0
+5-7-4-8,4,semicolon,semicolon,semicolon,,,1009,1379,0
+5-7-1,3,quotation marks,quotation marks,quotation marks,,,198,1380,0
+5-7-1-4,4,apostrophe,apostrophe,apostrophe,,,992,1381,0
+5-7-1-2,4,hyphen,hyphen,hyphen,,,990,1382,0
+5-7-1-6,4,dash,dash,dash,,,993,1383,0
+5-7-1-3,4,parentheses,parentheses,parentheses,,,991,1384,0
+5-7-1-8,4,slash,slash,slash,,,994,1385,0
+5-7-2,3,capital letter,capital letter,capital letter,,,199,1386,0
+5-7-2-4,4,lowercase,lowercase,lowercase,,,997,1387,0
+5-7-2-1,4,space,space,space,,,995,1388,0
+5-7-2-6,4,new line,new line,new line,,,998,1389,0
+5-7-2-3,4,new paragraph,new paragraph,new paragraph,,,996,1390,0
+5-7-2-8,4,bullet,bullet,bullet,,,999,1391,0
+5-7-6,3,at sign,at sign,at sign,,,202,1392,0
+5-7-6-1,4,hashtag,hashtag,hashtag,,,1010,1393,0
+5-7-6-4,4,ampersand,ampersand,ampersand,,,1013,1394,0
+5-7-6-2,4,dollar sign,dollar sign,dollar sign,,,1011,1395,0
+5-7-6-3,4,percent sign,percent sign,percent sign,,,1012,1396,0
+5-7-6-8,4,asterisk,asterisk,asterisk,,,1014,1397,0
+5-8,2,endings,word endings,word endings,,,34,1398,0
+5-8-1,3,-s,ending s,s,suffix,,204,1399,0
+5-8-1-4,4,-es,ending es,es,suffix,,1022,1400,0
+5-8-1-2,4,-ed,ending ed,ed,suffix,,1020,1401,0
+5-8-1-6,4,-ing,ending ing,ing,suffix,,1023,1402,0
+5-8-1-3,4,'s,ending apostrophe s,'s,suffix,,1021,1403,0
+5-8-1-7,4,n't,ending n t,n't,suffix,,1024,1404,0
+5-8-4,3,-er,ending er,er,suffix,,207,1405,0
+5-8-4-1,4,-est,ending est,est,suffix,,1035,1406,0
+5-8-4-2,4,-ly,ending ly,ly,suffix,,1036,1407,0
+5-8-4-3,4,-ful,ending ful,ful,suffix,,1037,1408,0
+5-8-4-6,4,-less,ending less,less,suffix,,1038,1409,0
+5-8-4-7,4,-ness,ending ness,ness,suffix,,1039,1410,0
+5-8-2,3,un-,prefix un,un,prefix,,205,1411,0
+5-8-2-4,4,re-,prefix re,re,prefix,,1027,1412,0
+5-8-2-1,4,pre-,prefix pre,pre,prefix,,1025,1413,0
+5-8-2-6,4,dis-,prefix dis,dis,prefix,,1028,1414,0
+5-8-2-3,4,non-,prefix non,non,prefix,,1026,1415,0
+5-8-2-7,4,mis-,prefix mis,mis,prefix,,1029,1416,0
+5-5,2,numbers,numbers,numbers,,,,1417,1
+5-5-1,3,two,two,two,,,,1418,1
+5-5-1-4,4,three,three,three,,,,1419,1
+5-5-1-2,4,four,four,four,,,,1420,1
+5-5-1-6,4,five,five,five,,,,1421,1
+5-5-1-3,4,six,six,six,,,,1422,1
+5-5-1-8,4,seven,seven,seven,,,,1423,1
+5-5-1-7,4,eight,eight,eight,,,,1424,1
+5-5-1-1,4,nine,nine,nine,,,,1425,1
+5-5-4,3,ten,ten,ten,,,,1426,1
+5-5-4-1,4,eleven,eleven,eleven,,,,1427,1
+5-5-4-2,4,twelve,twelve,twelve,,,,1428,1
+5-5-4-3,4,thirteen,thirteen,thirteen,,,,1429,1
+5-5-4-6,4,fourteen,fourteen,fourteen,,,,1430,1
+5-5-4-7,4,fifteen,fifteen,fifteen,,,,1431,1
+5-5-4-8,4,sixteen,sixteen,sixteen,,,,1432,1
+5-5-4-4,4,seventeen,seventeen,seventeen,,,,1433,1
+5-5-2,3,eighteen,eighteen,eighteen,,,,1434,1
+5-5-2-4,4,nineteen,nineteen,nineteen,,,,1435,1
+5-5-2-1,4,twenty,twenty,twenty,,,,1436,1
+5-5-2-6,4,thirty,thirty,thirty,,,,1437,1
+5-5-2-3,4,forty,forty,forty,,,,1438,1
+5-5-2-8,4,fifty,fifty,fifty,,,,1439,1
+5-5-2-7,4,sixty,sixty,sixty,,,,1440,1
+5-5-2-2,4,seventy,seventy,seventy,,,,1441,1
+5-5-3,3,eighty,eighty,eighty,,,,1442,1
+5-5-3-4,4,ninety,ninety,ninety,,,,1443,1
+5-5-3-1,4,hundred,hundred,hundred,,,,1444,1
+5-5-3-2,4,thousand,thousand,thousand,,,,1445,1
+5-5-3-6,4,million,million,million,,,,1446,1
+5-5-3-8,4,billion,billion,billion,,,,1447,1
+5-5-6,3,zero,zero,zero,,,,1448,1
+5-5-6-1,4,number,number,number,,,,1449,1
+5-5-6-4,4,plus,plus,plus,,,,1450,1
+5-5-6-2,4,minus,minus,minus,,,,1451,1
+5-5-6-3,4,equals,equals,equals,,,,1452,1
+5-5-6-7,4,percent,percent,percent,,,,1453,1
+3,1,Needs,I need,I need,,,2,1454,0
+3-4,2,basic needs,basic needs,basic needs,,,16,1455,0
+3-4-1,3,bathroom,bathroom,bathroom,,,96,1456,0
+3-4-1-5,4,toilet,toilet,toilet,,,481,1457,0
+3-4-1-2,4,pee,pee,pee,,,480,1458,0
+3-4-1-6,4,poop,poop,poop,,,482,1459,0
+3-4-1-8,4,wash hands,wash hands,wash hands,,,484,1460,0
+3-4-1-7,4,change me,change me,change me,,,483,1461,0
+3-4-1-1,4,diaper,diaper,diaper,,,,1462,1
+3-4-1-4,4,pad,pad,pad,,,,1463,1
+3-4-1-3,4,catheter,catheter,catheter,,,,1464,1
+3-4-2,3,hungry,hungry,hungry,,,97,1465,0
+3-4-2-1,4,thirsty,thirsty,thirsty,,,485,1466,0
+3-4-2-5,4,starving,starving,starving,,,486,1467,0
+3-4-2-6,4,stuffed,stuffed,stuffed,,,487,1468,0
+3-4-2-8,4,picky,picky,picky,,,489,1469,0
+3-4-2-7,4,satisfied,satisfied,satisfied,,,488,1470,0
+3-4-2-4,4,had enough,had enough,had enough,,,,1471,1
+3-4-2-2,4,snack time,snack time,snack time,,,,1472,1
+3-4-2-3,4,more please,more please,more please,,,,1473,1
+3-4-5,3,comfortable,comfortable,comfortable,,,98,1474,0
+3-4-5-1,4,uncomfortable,uncomfortable,uncomfortable,,,490,1475,0
+3-4-5-2,4,hot,hot,hot,,,491,1476,0
+3-4-5-6,4,cold,cold,cold,,,492,1477,0
+3-4-5-7,4,warm,warm,warm,,,493,1478,0
+3-4-5-8,4,sweaty,sweaty,sweaty,,,494,1479,0
+3-4-5-4,4,freezing,freezing,freezing,,,,1480,1
+3-4-5-5,4,chilly,chilly,chilly,,,,1481,1
+3-4-5-3,4,cool down,cool down,cool down,,,,1482,1
+3-4-6,3,move me,move me,move me,,,99,1483,0
+3-4-6-1,4,turn me,turn me,turn me,,,495,1484,0
+3-4-6-2,4,sit up,sit up,sit up,,,496,1485,0
+3-4-6-5,4,scoot over,scoot over,scoot over,,,497,1486,0
+3-4-6-7,4,stretch,stretch,stretch,,,498,1487,0
+3-4-6-8,4,help me up,help me up,help me up,,,499,1488,0
+3-4-6-4,4,lower me,lower me,lower me,,,,1489,1
+3-4-6-3,4,reposition,reposition,reposition,,,,1490,1
+3-4-6-6,4,roll over,roll over,roll over,,,,1491,1
+3-4-7,3,rest,rest,rest,,,100,1492,0
+3-4-7-1,4,nap,nap,nap,,,500,1493,0
+3-4-7-5,4,take a break,take a break,take a break,,,502,1494,0
+3-4-7-2,4,lie back,lie back,lie back,,,501,1495,0
+3-4-7-6,4,quiet time,quiet time,quiet time,,,503,1496,0
+3-4-7-8,4,sleep in,sleep in,sleep in,,,504,1497,0
+3-4-7-4,4,quiet please,quiet please,quiet please,,,,1498,1
+3-4-7-3,4,close my eyes,close my eyes,close my eyes,,,,1499,1
+3-4-8,3,glasses,glasses,glasses,,,101,1500,0
+3-4-8-1,4,hearing aid,hearing aid,hearing aid,,,505,1501,0
+3-4-8-2,4,wheelchair,wheelchair,wheelchair,,,506,1502,0
+3-4-8-5,4,walker,walker,walker,,,507,1503,0
+3-4-8-6,4,crutches,crutches,crutches,,,508,1504,0
+3-4-8-7,4,cane,cane,cane,,,509,1505,0
+3-4-8-4,4,brace,brace,brace,,,,1506,1
+3-4-8-3,4,splint,splint,splint,,,,1507,1
+3-4-8-8,4,prosthetic,prosthetic,prosthetic,,,,1508,1
+3-1,2,medical,medical,medical,,,14,1509,0
+3-1-4,3,hurt,hurt,hurt,,,85,1510,0
+3-1-4-2,4,pain,pain,pain,,,425,1511,0
+3-1-4-5,4,sick,sick,sick,,,426,1512,0
+3-1-4-6,4,injured,injured,injured,,,427,1513,0
+3-1-4-7,4,bleeding,bleeding,bleeding,,,428,1514,0
+3-1-4-8,4,broken,broken,broken,,,429,1515,0
+3-1-4-1,4,bruise,bruise,bruise,,,,1516,1
+3-1-4-4,4,cut,cut,cut,,,,1517,1
+3-1-4-3,4,sprain,sprain,sprain,,,,1518,1
+3-1-5,3,dizzy,dizzy,dizzy,,,86,1519,0
+3-1-5-4,4,nauseous,nauseous,nauseous,,,431,1520,0
+3-1-5-2,4,itchy,itchy,itchy,,,430,1521,0
+3-1-5-6,4,sore,sore,sore,,,432,1522,0
+3-1-5-7,4,headache,headache,headache,,,433,1523,0
+3-1-5-8,4,cough,cough,cough,,,434,1524,0
+3-1-5-1,4,weak,weak,weak,,,,1525,1
+3-1-5-5,4,faint,faint,faint,,,,1526,1
+3-1-5-3,4,short of breath,short of breath,short of breath,,,,1527,1
+3-1-2,3,fever,fever,fever,,,84,1528,0
+3-1-2-4,4,chills,chills,chills,,,420,1529,0
+3-1-2-5,4,rash,rash,rash,,,421,1530,0
+3-1-2-6,4,cramps,cramps,cramps,,,422,1531,0
+3-1-2-8,4,stomachache,stomachache,stomachache,,,424,1532,0
+3-1-2-7,4,throw up,throw up,throw up,,,423,1533,0
+3-1-2-1,4,allergic reaction,allergic reaction,allergic reaction,,,,1534,1
+3-1-2-2,4,diarrhea,diarrhea,diarrhea,,,,1535,1
+3-1-2-3,4,sneeze,sneeze,sneeze,,,,1536,1
+3-1-6,3,sharp,sharp,sharp,,,87,1537,0
+3-1-6-4,4,dull,dull,dull,,,436,1538,0
+3-1-6-2,4,burning,burning,burning,,,435,1539,0
+3-1-6-5,4,throbbing,throbbing,throbbing,,,437,1540,0
+3-1-6-7,4,aching,aching,aching,,,438,1541,0
+3-1-6-8,4,numb,numb,numb,,,439,1542,0
+3-1-6-1,4,stabbing,stabbing,stabbing,,,,1543,1
+3-1-6-3,4,tingling,tingling,tingling,,,,1544,1
+3-1-6-6,4,pressure,pressure,pressure,,,,1545,1
+3-1-8,3,medicine,medicine,medicine,,,89,1546,0
+3-1-8-4,4,allergy,allergy,allergy,,,446,1547,0
+3-1-8-2,4,inhaler,inhaler,inhaler,,,445,1548,0
+3-1-8-5,4,seizure,seizure,seizure,,,447,1549,0
+3-1-8-6,4,shot,shot,shot,,,448,1550,0
+3-1-8-7,4,appointment,appointment,appointment,,,449,1551,0
+3-1-8-1,4,pills,pills,pills,,,,1552,1
+3-1-8-3,4,dose,dose,dose,,,,1553,1
+3-1-8-8,4,prescription,prescription,prescription,,,,1554,1
+3-1-7,3,nurse,nurse,nurse,,,88,1555,0
+3-1-7-4,4,hospital,hospital,hospital,,,441,1556,0
+3-1-7-5,4,clinic,clinic,clinic,,,442,1557,0
+3-1-7-2,4,emergency room,emergency room,emergency room,,,440,1558,0
+3-1-7-6,4,x-ray,x-ray,x-ray,,,443,1559,0
+3-1-7-8,4,waiting room,waiting room,waiting room,,,444,1560,0
+3-1-7-1,4,ambulance,ambulance,ambulance,,,,1561,1
+3-1-7-3,4,surgery,surgery,surgery,,,,1562,1
+3-1-7-7,4,checkup,checkup,checkup,,,,1563,1
+3-5,2,my supports,I need support,I need support,,,17,1564,0
+3-5-1,3,extra time,extra time,extra time,,,102,1565,0
+3-5-1-4,4,quiet space,quiet space,quiet space,,,511,1566,0
+3-5-1-2,4,copy of notes,copy of notes,copy of notes,,,510,1567,0
+3-5-1-6,4,read aloud,read aloud,read aloud,,,512,1568,0
+3-5-1-8,4,larger print,larger print,larger print,,,514,1569,0
+3-5-1-7,4,movement break,movement break,movement break,,,513,1570,0
+3-5-1-1,4,breaks,breaks,breaks,,,,1571,1
+3-5-1-5,4,visual schedule,visual schedule,visual schedule,,,,1572,1
+3-5-1-3,4,fidget tool,fidget tool,fidget tool,,,,1573,1
+3-5-4,3,accommodation,accommodation,accommodation,,,104,1574,0
+3-5-4-1,4,IEP,IEP,IEP,,,520,1575,0
+3-5-4-2,4,504 plan,504 plan,504 plan,,,521,1576,0
+3-5-4-6,4,my aide,my aide,my aide,,,522,1577,0
+3-5-4-7,4,my device,my device,my device,,,523,1578,0
+3-5-4-8,4,my schedule,my schedule,my schedule,,,524,1579,0
+3-5-4-4,4,modified work,modified work,modified work,,,,1580,1
+3-5-4-5,4,assistive technology,assistive technology,assistive technology,,,,1581,1
+3-5-4-3,4,my plan,my plan,my plan,,,,1582,1
+3-5-2,3,explain again,explain again,explain again,,,103,1583,0
+3-5-2-4,4,show me,show me,show me,,,516,1584,0
+3-5-2-1,4,slow down,slow down,slow down,,,515,1585,0
+3-5-2-6,4,one more time,one more time,one more time,,,517,1586,0
+3-5-2-8,4,give an example,give an example,give an example,,,519,1587,0
+3-5-2-7,4,check my work,check my work,check my work,,,518,1588,0
+3-5-2-2,4,say it again,say it again,say it again,,,,1589,1
+3-5-2-5,4,write it down,write it down,write it down,,,,1590,1
+3-5-2-3,4,in other words,in other words,in other words,,,,1591,1
+3-5-6,3,my turn,my turn,my turn,,,105,1592,0
+3-5-6-1,4,your turn,your turn,your turn,,,525,1593,0
+3-5-6-4,4,partner work,partner work,partner work,,,527,1594,0
+3-5-6-2,4,group work,group work,group work,,,526,1595,0
+3-5-6-7,4,by myself,by myself,by myself,,,528,1596,0
+3-5-6-8,4,take turns,take turns,take turns,,,529,1597,0
+3-5-6-5,4,your choice,your choice,your choice,,,,1598,1
+3-5-6-3,4,my choice,my choice,my choice,,,,1599,1
+3-5-6-6,4,whose turn,whose turn,whose turn,,,,1600,1
+3-5-7,3,raise hand,raise hand,raise hand,,,106,1601,0
+3-5-7-4,4,call on me,call on me,call on me,,,532,1602,0
+3-5-7-1,4,I know,I know,I know,,,530,1603,0
+3-5-7-2,4,I'm done,I'm done,I'm done,,,531,1604,0
+3-5-7-6,4,I need help,I need help,I need help,,,533,1605,0
+3-5-7-8,4,I'm stuck,I'm stuck,I'm stuck,,,534,1606,0
+3-5-7-5,4,I have a question,I have a question,I have a question,,,,1607,1
+3-5-7-3,4,may I go,may I go,may I go,,,,1608,1
+3-5-7-7,4,I agree,I agree,I agree,,,,1609,1
+3-5-8,3,talker,talker,talker,,,107,1610,0
+3-5-8-1,4,battery,battery,battery,,,535,1611,0
+3-5-8-4,4,charge it,charge it,charge it,,,537,1612,0
+3-5-8-2,4,my voice,my voice,my voice,,,536,1613,0
+3-5-8-6,4,volume,volume,volume,,,538,1614,0
+3-5-8-7,4,update,update,update,,,539,1615,0
+3-5-8-5,4,turn up,turn up,turn up,,,,1616,1
+3-5-8-3,4,low battery,low battery,low battery,,,,1617,1
+3-5-8-8,4,it's broken,it's broken,it's broken,,,,1618,1
+3-2,2,safety,safety,safety,,,15,1619,0
+3-2-4,3,safe,safe,safe,,,91,1620,0
+3-2-4-1,4,unsafe,unsafe,unsafe,,,455,1621,0
+3-2-4-5,4,danger,danger,danger,,,456,1622,0
+3-2-4-6,4,emergency,emergency,emergency,,,457,1623,0
+3-2-4-7,4,careful,careful,careful,,,458,1624,0
+3-2-4-8,4,warning,warning,warning,,,459,1625,0
+3-2-4-4,4,in danger,in danger,in danger,,,,1626,1
+3-2-4-2,4,help now,help now,help now,,,,1627,1
+3-2-4-3,4,call for help,call for help,call for help,,,,1628,1
+3-2-1,3,bully,bully,bully,,,90,1629,0
+3-2-1-4,4,tease,tease,tease,,,450,1630,0
+3-2-1-5,4,hit,hit,hit,,,451,1631,0
+3-2-1-6,4,shove,shove,shove,,,452,1632,0
+3-2-1-8,4,mean to me,mean to me,mean to me,,,454,1633,0
+3-2-1-7,4,threat,threat,threat,,,453,1634,0
+3-2-1-1,4,pushed me,pushed me,pushed me,,,,1635,1
+3-2-1-2,4,kicked me,kicked me,kicked me,,,,1636,1
+3-2-1-3,4,cyberbully,cyberbully,cyberbully,,,,1637,1
+3-2-5,3,private,private,private,,,92,1638,0
+3-2-5-1,4,my body,my body,my body,,,460,1639,0
+3-2-5-4,4,unwanted touch,unwanted touch,unwanted touch,,,461,1640,0
+3-2-5-6,4,not okay,not okay,not okay,,,462,1641,0
+3-2-5-7,4,secret,secret,secret,,,463,1642,0
+3-2-5-8,4,trust,trust,trust,,,464,1643,0
+3-2-5-2,4,don't touch,don't touch,don't touch,,,,1644,1
+3-2-5-5,4,tell an adult,tell an adult,tell an adult,,,,1645,1
+3-2-5-3,4,feels wrong,feels wrong,feels wrong,,,,1646,1
+3-2-6,3,leave me alone,leave me alone,leave me alone,,,93,1647,0
+3-2-6-1,4,give me space,give me space,give me space,,,465,1648,0
+3-2-6-4,4,not now,not now,not now,,,466,1649,0
+3-2-6-5,4,stop it,stop it,stop it,,,467,1650,0
+3-2-6-7,4,go away,go away,go away,,,468,1651,0
+3-2-6-8,4,back off,back off,back off,,,469,1652,0
+3-2-6-2,4,don't do that,don't do that,don't do that,,,,1653,1
+3-2-6-3,4,let go,let go,let go,,,,1654,1
+3-2-6-6,4,I said no,I said no,I said no,,,,1655,1
+3-2-8,3,privacy,privacy,privacy,,,95,1656,0
+3-2-8-1,4,boundaries,boundaries,boundaries,,,475,1657,0
+3-2-8-4,4,consent,consent,consent,,,476,1658,0
+3-2-8-5,4,personal space,personal space,personal space,,,477,1659,0
+3-2-8-6,4,permission,permission,permission,,,478,1660,0
+3-2-8-7,4,my password,my password,my password,,,479,1661,0
+3-2-8-2,4,my rights,my rights,my rights,,,,1662,1
+3-2-8-3,4,my information,my information,my information,,,,1663,1
+3-2-8-8,4,keep out,keep out,keep out,,,,1664,1
+3-6,2,body,body,body,,,18,1665,0
+3-6-1,3,head,head,head,,,108,1666,0
+3-6-1-4,4,face,face,face,,,541,1667,0
+3-6-1-5,4,eyes,eyes,eyes,,,542,1668,0
+3-6-1-2,4,ears,ears,ears,,,540,1669,0
+3-6-1-8,4,nose,nose,nose,,,544,1670,0
+3-6-1-7,4,mouth,mouth,mouth,,,543,1671,0
+3-6-1-1,4,cheek,cheek,cheek,,,,1672,1
+3-6-1-3,4,forehead,forehead,forehead,,,,1673,1
+3-6-1-6,4,eyebrows,eyebrows,eyebrows,,,,1674,1
+3-6-4,3,hand,hand,hand,,,110,1675,0
+3-6-4-1,4,arm,arm,arm,,,550,1676,0
+3-6-4-2,4,finger,finger,finger,,,551,1677,0
+3-6-4-5,4,thumb,thumb,thumb,,,552,1678,0
+3-6-4-7,4,wrist,wrist,wrist,,,553,1679,0
+3-6-4-8,4,elbow,elbow,elbow,,,554,1680,0
+3-6-4-4,4,fingers,fingers,fingers,,,,1681,1
+3-6-4-3,4,nails,nails,nails,,,,1682,1
+3-6-4-6,4,palm,palm,palm,,,,1683,1
+3-6-2,3,leg,leg,leg,,,109,1684,0
+3-6-2-4,4,foot,foot,foot,,,546,1685,0
+3-6-2-1,4,knee,knee,knee,,,545,1686,0
+3-6-2-5,4,toes,toes,toes,,,547,1687,0
+3-6-2-8,4,ankle,ankle,ankle,,,549,1688,0
+3-6-2-7,4,hip,hip,hip,,,548,1689,0
+3-6-2-2,4,feet,feet,feet,,,,1690,1
+3-6-2-3,4,thigh,thigh,thigh,,,,1691,1
+3-6-2-6,4,heel,heel,heel,,,,1692,1
+3-6-5,3,back,back,back,,,111,1693,0
+3-6-5-1,4,neck,neck,neck,,,555,1694,0
+3-6-5-4,4,shoulder,shoulder,shoulder,,,557,1695,0
+3-6-5-2,4,chest,chest,chest,,,556,1696,0
+3-6-5-7,4,stomach,stomach,stomach,,,558,1697,0
+3-6-5-8,4,skin,skin,skin,,,559,1698,0
+3-6-5-5,4,belly,belly,belly,,,,1699,1
+3-6-5-3,4,waist,waist,waist,,,,1700,1
+3-6-5-6,4,bottom,bottom,bottom,,,,1701,1
+3-6-7,3,teeth,teeth,teeth,,,112,1702,0
+3-6-7-4,4,tongue,tongue,tongue,,,562,1703,0
+3-6-7-1,4,lips,lips,lips,,,560,1704,0
+3-6-7-5,4,throat,throat,throat,,,563,1705,0
+3-6-7-2,4,hair,hair,hair,,,561,1706,0
+3-6-7-8,4,chin,chin,chin,,,564,1707,0
+3-6-7-3,4,gums,gums,gums,,,,1708,1
+3-6-7-6,4,jaw,jaw,jaw,,,,1709,1
+3-6-7-7,4,beard,beard,beard,,,,1710,1
+3-6-8,3,heart,heart,heart,,,113,1711,0
+3-6-8-1,4,lungs,lungs,lungs,,,565,1712,0
+3-6-8-4,4,brain,brain,brain,,,567,1713,0
+3-6-8-2,4,bones,bones,bones,,,566,1714,0
+3-6-8-5,4,muscles,muscles,muscles,,,568,1715,0
+3-6-8-7,4,blood,blood,blood,,,569,1716,0
+3-6-8-3,4,kidneys,kidneys,kidneys,,,,1717,1
+3-6-8-6,4,liver,liver,liver,,,,1718,1
+3-6-8-8,4,nerves,nerves,nerves,,,,1719,1
+3-8,2,calm down,calm down,calm down,,,20,1720,0
+3-8-1,3,stress,stress,stress,,,120,1721,0
+3-8-1-4,4,anxiety,anxiety,anxiety,,,601,1722,0
+3-8-1-5,4,depression,depression,depression,,,602,1723,0
+3-8-1-2,4,coping,coping,coping,,,600,1724,0
+3-8-1-6,4,self-care,self-care,self-care,,,603,1725,0
+3-8-1-7,4,mental health,mental health,mental health,,,604,1726,0
+3-8-1-1,4,grief,grief,grief,,,,1727,1
+3-8-1-3,4,trauma,trauma,trauma,,,,1728,1
+3-8-1-8,4,wellness,wellness,wellness,,,,1729,1
+3-8-4,3,overwhelmed,overwhelmed,overwhelmed,,,122,1730,0
+3-8-4-1,4,sensory overload,sensory overload,sensory overload,,,610,1731,0
+3-8-4-2,4,meltdown,meltdown,meltdown,,,611,1732,0
+3-8-4-5,4,shutdown,shutdown,shutdown,,,612,1733,0
+3-8-4-6,4,panic attack,panic attack,panic attack,,,613,1734,0
+3-8-4-7,4,breathe,breathe,breathe,,,614,1735,0
+3-8-4-4,4,need quiet,need quiet,need quiet,,,,1736,1
+3-8-4-3,4,need space,need space,need space,,,,1737,1
+3-8-4-8,4,count to ten,count to ten,count to ten,,,,1738,1
+3-8-2,3,too loud,too loud,too loud,,,121,1739,0
+3-8-2-4,4,too bright,too bright,too bright,,,606,1740,0
+3-8-2-1,4,too crowded,too crowded,too crowded,,,605,1741,0
+3-8-2-5,4,too fast,too fast,too fast,,,607,1742,0
+3-8-2-6,4,too close,too close,too close,,,608,1743,0
+3-8-2-7,4,too many people,too many people,too many people,,,609,1744,0
+3-8-2-2,4,too dark,too dark,too dark,,,,1745,1
+3-8-2-3,4,too noisy,too noisy,too noisy,,,,1746,1
+3-8-5,3,earplugs,earplugs,earplugs,,,123,1747,0
+3-8-5-1,4,sunglasses,sunglasses,sunglasses,,,615,1748,0
+3-8-5-4,4,weighted blanket,weighted blanket,weighted blanket,,,617,1749,0
+3-8-5-2,4,stress ball,stress ball,stress ball,,,616,1750,0
+3-8-5-6,4,chew toy,chew toy,chew toy,,,618,1751,0
+3-8-5-7,4,dim the lights,dim the lights,dim the lights,,,619,1752,0
+3-8-5-5,4,noise-canceling headphones,noise-canceling headphones,noise-canceling headphones,,,,1753,1
+3-8-5-3,4,fidget toy,fidget toy,fidget toy,,,,1754,1
+3-8-5-8,4,quiet corner,quiet corner,quiet corner,,,,1755,1
+3-8-6,3,therapy,therapy,therapy,,,124,1756,0
+3-8-6-1,4,counseling,counseling,counseling,,,620,1757,0
+3-8-6-4,4,support group,support group,support group,,,622,1758,0
+3-8-6-2,4,check-in,check-in,check-in,,,621,1759,0
+3-8-6-5,4,safe person,safe person,safe person,,,623,1760,0
+3-8-6-7,4,talk to someone,talk to someone,talk to someone,,,624,1761,0
+3-8-6-3,4,mindfulness,mindfulness,mindfulness,,,,1762,1
+3-8-6-6,4,journal,journal,journal,,,,1763,1
+3-8-6-8,4,meditation,meditation,meditation,,,,1764,1
+3-7,2,help me,help me,help me,,,19,1765,0
+3-7-4,3,help me with,help me with,help me with,,,116,1766,0
+3-7-4-1,4,open this,open this,open this,,,580,1767,0
+3-7-4-2,4,reach it,reach it,reach it,,,581,1768,0
+3-7-4-5,4,pick it up,pick it up,pick it up,,,582,1769,0
+3-7-4-6,4,put it back,put it back,put it back,,,583,1770,0
+3-7-4-8,4,hold this,hold this,hold this,,,584,1771,0
+3-7-1,3,come here,come here,come here,,,114,1772,0
+3-7-1-4,4,come with me,come with me,come with me,,,571,1773,0
+3-7-1-5,4,wait for me,wait for me,wait for me,,,572,1774,0
+3-7-1-2,4,follow me,follow me,follow me,,,570,1775,0
+3-7-1-6,4,find my mom,find my mom,find my mom,,,573,1776,0
+3-7-5,3,phone home,phone home,phone home,,,117,1777,0
+3-7-5-1,4,call my mom,call my mom,call my mom,,,585,1778,0
+3-7-5-4,4,call my dad,call my dad,call my dad,,,587,1779,0
+3-7-5-2,4,call 911,call 911,call 911,,,586,1780,0
+3-7-5-6,4,call my caregiver,call my caregiver,call my caregiver,,,588,1781,0
+3-7-2,3,I'm lost,I'm lost,I'm lost,,,115,1782,0
+3-7-2-4,4,where am I,where am I,where am I,,,576,1783,0
+3-7-2-1,4,take me home,take me home,take me home,,,575,1784,0
+3-7-2-5,4,I can't find it,I can't find it,I can't find it,,,577,1785,0
+3-7-2-6,4,lost and found,lost and found,lost and found,,,578,1786,0
+6,1,"Things, places and time",things,things,,,5,1787,0
+6-1,2,food,food,food,,,35,1788,0
+6-1-4,3,breakfast,breakfast,breakfast,,,212,1789,0
+6-1-4-2,4,cereal,cereal,cereal,,,1060,1790,0
+6-1-4-5,4,eggs,eggs,eggs,,,1062,1791,0
+6-1-4-3,4,toast,toast,toast,,,1061,1792,0
+6-1-4-7,4,pancakes,pancakes,pancakes,,,1063,1793,0
+6-1-4-8,4,waffles,waffles,waffles,,,1064,1794,0
+6-1-4-1,4,oatmeal,oatmeal,oatmeal,,,,1795,1
+6-1-4-4,4,bagel,bagel,bagel,,,,1796,1
+6-1-4-6,4,yogurt,yogurt,yogurt,,,,1797,1
+6-1-5,3,sandwich,sandwich,sandwich,,,213,1798,0
+6-1-5-4,4,pizza,pizza,pizza,,,1067,1799,0
+6-1-5-2,4,burger,burger,burger,,,1065,1800,0
+6-1-5-3,4,hot dog,hot dog,hot dog,,,1066,1801,0
+6-1-5-7,4,tacos,tacos,tacos,,,1068,1802,0
+6-1-5-8,4,pasta,pasta,pasta,,,1069,1803,0
+6-1-5-1,4,noodles,noodles,noodles,,,,1804,1
+6-1-5-5,4,rice,rice,rice,,,,1805,1
+6-1-5-6,4,soup,soup,soup,,,,1806,1
+6-1-2,3,fruit,fruit,fruit,,,210,1807,0
+6-1-2-4,4,apple,apple,apple,,,1051,1808,0
+6-1-2-5,4,banana,banana,banana,,,1052,1809,0
+6-1-2-3,4,grapes,grapes,grapes,,,1050,1810,0
+6-1-2-8,4,strawberry,strawberry,strawberry,,,1054,1811,0
+6-1-2-7,4,watermelon,watermelon,watermelon,,,1053,1812,0
+6-1-2-1,4,pear,pear,pear,,,,1813,1
+6-1-2-2,4,peach,peach,peach,,,,1814,1
+6-1-2-6,4,blueberries,blueberries,blueberries,,,,1815,1
+6-1-3,3,vegetable,vegetable,vegetable,,,211,1816,0
+6-1-3-4,4,carrot,carrot,carrot,,,1056,1817,0
+6-1-3-5,4,salad,salad,salad,,,1057,1818,0
+6-1-3-2,4,broccoli,broccoli,broccoli,,,1055,1819,0
+6-1-3-8,4,corn,corn,corn,,,1059,1820,0
+6-1-3-7,4,potato,potato,potato,,,1058,1821,0
+6-1-3-1,4,peas,peas,peas,,,,1822,1
+6-1-3-3,4,beans,beans,beans,,,,1823,1
+6-1-3-6,4,tomato,tomato,tomato,,,,1824,1
+6-1-8,3,snack,snack,snack,,,215,1825,0
+6-1-8-4,4,chips,chips,chips,,,1077,1826,0
+6-1-8-2,4,cookie,cookie,cookie,,,1075,1827,0
+6-1-8-5,4,candy,candy,candy,,,1078,1828,0
+6-1-8-3,4,popcorn,popcorn,popcorn,,,1076,1829,0
+6-1-8-7,4,ice cream,ice cream,ice cream,,,1079,1830,0
+6-1-8-1,4,crackers,crackers,crackers,,,,1831,1
+6-1-8-6,4,pretzels,pretzels,pretzels,,,,1832,1
+6-1-8-8,4,chocolate,chocolate,chocolate,,,,1833,1
+6-1-7,3,water,water,water,,,214,1834,0
+6-1-7-4,4,juice,juice,juice,,,1072,1835,0
+6-1-7-5,4,milk,milk,milk,,,1073,1836,0
+6-1-7-2,4,soda,soda,soda,,,1070,1837,0
+6-1-7-3,4,coffee,coffee,coffee,,,1071,1838,0
+6-1-7-8,4,tea,tea,tea,,,1074,1839,0
+6-1-7-1,4,hot chocolate,hot chocolate,hot chocolate,,,,1840,1
+6-1-7-6,4,smoothie,smoothie,smoothie,,,,1841,1
+6-1-7-7,4,lemonade,lemonade,lemonade,,,,1842,1
+6-1-1,3,dinner,dinner,dinner,,,,1843,1
+6-1-1-4,4,supper,supper,supper,,,,1844,1
+6-1-1-5,4,dessert,dessert,dessert,,,,1845,1
+6-1-1-2,4,leftovers,leftovers,leftovers,,,,1846,1
+6-1-1-3,4,takeout,takeout,takeout,,,,1847,1
+6-1-1-8,4,meal,meal,meal,,,,1848,1
+6-1-1-7,4,lunchbox,lunchbox,lunchbox,,,,1849,1
+6-1-6,3,meat,meat,meat,,,,1850,1
+6-1-6-4,4,chicken,chicken,chicken,,,,1851,1
+6-1-6-2,4,beef,beef,beef,,,,1852,1
+6-1-6-5,4,pork,pork,pork,,,,1853,1
+6-1-6-3,4,turkey,turkey,turkey,,,,1854,1
+6-1-6-7,4,bacon,bacon,bacon,,,,1855,1
+6-1-6-8,4,steak,steak,steak,,,,1856,1
+6-1-6-1,4,ham,ham,ham,,,,1857,1
+6-4,2,clothes,clothes,clothes,,,38,1858,0
+6-4-1,3,shirt,shirt,shirt,,,228,1859,0
+6-4-1-5,4,pants,pants,pants,,,1142,1860,0
+6-4-1-2,4,shorts,shorts,shorts,,,1140,1861,0
+6-4-1-3,4,dress,dress,dress,,,1141,1862,0
+6-4-1-8,4,skirt,skirt,skirt,,,1144,1863,0
+6-4-1-7,4,hoodie,hoodie,hoodie,,,1143,1864,0
+6-4-1-1,4,jeans,jeans,jeans,,,,1865,1
+6-4-1-4,4,sweater,sweater,sweater,,,,1866,1
+6-4-1-6,4,t-shirt,t-shirt,t-shirt,,,,1867,1
+6-4-2,3,shoes,shoes,shoes,,,229,1868,0
+6-4-2-1,4,socks,socks,socks,,,1145,1869,0
+6-4-2-5,4,boots,boots,boots,,,1147,1870,0
+6-4-2-3,4,sneakers,sneakers,sneakers,,,1146,1871,0
+6-4-2-8,4,sandals,sandals,sandals,,,1149,1872,0
+6-4-2-7,4,slippers,slippers,slippers,,,1148,1873,0
+6-4-2-4,4,flip-flops,flip-flops,flip-flops,,,,1874,1
+6-4-2-2,4,heels,heels,heels,,,,1875,1
+6-4-2-6,4,shoelaces,shoelaces,shoelaces,,,,1876,1
+6-4-5,3,jacket,jacket,jacket,,,231,1877,0
+6-4-5-1,4,coat,coat,coat,,,1155,1878,0
+6-4-5-2,4,hat,hat,hat,,,1156,1879,0
+6-4-5-3,4,gloves,gloves,gloves,,,1157,1880,0
+6-4-5-7,4,scarf,scarf,scarf,,,1158,1881,0
+6-4-5-8,4,raincoat,raincoat,raincoat,,,1159,1882,0
+6-4-5-4,4,mittens,mittens,mittens,,,,1883,1
+6-4-5-5,4,beanie,beanie,beanie,,,,1884,1
+6-4-5-6,4,cap,cap,cap,,,,1885,1
+6-4-3,3,pajamas,pajamas,pajamas,,,230,1886,0
+6-4-3-1,4,underwear,underwear,underwear,,,1150,1887,0
+6-4-3-5,4,swimsuit,swimsuit,swimsuit,,,1152,1888,0
+6-4-3-2,4,uniform,uniform,uniform,,,1151,1889,0
+6-4-3-8,4,jersey,jersey,jersey,,,1154,1890,0
+6-4-3-7,4,costume,costume,costume,,,1153,1891,0
+6-4-3-4,4,robe,robe,robe,,,,1892,1
+6-4-3-3,4,bra,bra,bra,,,,1893,1
+6-4-3-6,4,leggings,leggings,leggings,,,,1894,1
+6-4-7,3,jewelry,jewelry,jewelry,,,232,1895,0
+6-4-7-1,4,wristwatch,wristwatch,wristwatch,,,1160,1896,0
+6-4-7-5,4,earrings,earrings,earrings,,,1163,1897,0
+6-4-7-2,4,necklace,necklace,necklace,,,1161,1898,0
+6-4-7-3,4,bracelet,bracelet,bracelet,,,1162,1899,0
+6-4-7-8,4,ring,ring,ring,,,1164,1900,0
+6-4-7-4,4,hair tie,hair tie,hair tie,,,,1901,1
+6-4-7-6,4,makeup,makeup,makeup,,,,1902,1
+6-4-7-7,4,belt,belt,belt,,,,1903,1
+6-4-8,3,bag,bag,bag,,,233,1904,0
+6-4-8-1,4,wallet,wallet,wallet,,,1165,1905,0
+6-4-8-2,4,purse,purse,purse,,,1166,1906,0
+6-4-8-5,4,keys,keys,keys,,,1168,1907,0
+6-4-8-3,4,umbrella,umbrella,umbrella,,,1167,1908,0
+6-4-8-7,4,face mask,face mask,face mask,,,1169,1909,0
+6-4-8-4,4,suitcase,suitcase,suitcase,,,,1910,1
+6-4-8-6,4,lunch bag,lunch bag,lunch bag,,,,1911,1
+6-4-8-8,4,ID card,ID card,ID card,,,,1912,1
+6-4-4,3,outfit,outfit,outfit,,,,1913,1
+6-4-4-1,4,style,style,style,,,,1914,1
+6-4-4-2,4,size,size,size,,,,1915,1
+6-4-4-5,4,fits,fits,fits,,,,1916,1
+6-4-4-3,4,too big,too big,too big,,,,1917,1
+6-4-4-7,4,too small,too small,too small,,,,1918,1
+6-2,2,technology,technology,technology,,,36,1919,0
+6-2-4,3,phone,phone,phone,,,218,1920,0
+6-2-4-1,4,computer,computer,computer,,,1090,1921,0
+6-2-4-5,4,TV,TV,TV,,,1092,1922,0
+6-2-4-3,4,game console,game console,game console,,,1091,1923,0
+6-2-4-7,4,smartwatch,smartwatch,smartwatch,,,1093,1924,0
+6-2-4-8,4,speaker,speaker,speaker,,,1094,1925,0
+6-2-4-4,4,earbuds,earbuds,earbuds,,,,1926,1
+6-2-4-2,4,landline,landline,landline,,,,1927,1
+6-2-4-6,4,smart speaker,smart speaker,smart speaker,,,,1928,1
+6-2-1,3,internet,internet,internet,,,216,1929,0
+6-2-1-4,4,wifi,wifi,wifi,,,1081,1930,0
+6-2-1-5,4,password,password,password,,,1082,1931,0
+6-2-1-3,4,account,account,account,,,1080,1932,0
+6-2-1-8,4,email,email,email,,,1084,1933,0
+6-2-1-7,4,website,website,website,,,1083,1934,0
+6-2-1-1,4,login,login,login,,,,1935,1
+6-2-1-2,4,search engine,search engine,search engine,,,,1936,1
+6-2-1-6,4,link,link,link,,,,1937,1
+6-2-5,3,app,app,app,,,219,1938,0
+6-2-5-1,4,video,video,video,,,1095,1939,0
+6-2-5-4,4,photo,photo,photo,,,1097,1940,0
+6-2-5-3,4,playlist,playlist,playlist,,,1096,1941,0
+6-2-5-7,4,podcast,podcast,podcast,,,1098,1942,0
+6-2-5-8,4,message,message,message,,,1099,1943,0
+6-2-5-2,4,game app,game app,game app,,,,1944,1
+6-2-5-5,4,selfie,selfie,selfie,,,,1945,1
+6-2-5-6,4,GIF,GIF,GIF,,,,1946,1
+6-2-3,3,social media,social media,social media,,,217,1947,0
+6-2-3-4,4,follower,follower,follower,,,1086,1948,0
+6-2-3-1,4,comment,comment,comment,,,1085,1949,0
+6-2-3-5,4,profile,profile,profile,,,1087,1950,0
+6-2-3-8,4,reel,reel,reel,,,1089,1951,0
+6-2-3-7,4,notification,notification,notification,,,1088,1952,0
+6-2-3-2,4,DM,DM,DM,,,,1953,1
+6-2-3-3,4,status,status,status,,,,1954,1
+6-2-3-6,4,viral,viral,viral,,,,1955,1
+6-2-8,3,screen,screen,screen,,,221,1956,0
+6-2-8-1,4,keyboard,keyboard,keyboard,,,1105,1957,0
+6-2-8-4,4,mouse,mouse,mouse,,,1107,1958,0
+6-2-8-5,4,camera,camera,camera,,,1108,1959,0
+6-2-8-3,4,microphone,microphone,microphone,,,1106,1960,0
+6-2-8-7,4,printer,printer,printer,,,1109,1961,0
+6-2-8-2,4,touchscreen,touchscreen,touchscreen,,,,1962,1
+6-2-8-6,4,cable,cable,cable,,,,1963,1
+6-2-8-8,4,USB,USB,USB,,,,1964,1
+6-2-7,3,robot,robot,robot,,,220,1965,0
+6-2-7-4,4,3D printer,3D printer,3D printer,,,1102,1966,0
+6-2-7-1,4,drone,drone,drone,,,1100,1967,0
+6-2-7-5,4,Arduino,Arduino,Arduino,,,1103,1968,0
+6-2-7-3,4,circuit,circuit,circuit,,,1101,1969,0
+6-2-7-8,4,code,code,code,,,1104,1970,0
+6-2-7-2,4,AI,AI,AI,,,,1971,1
+6-2-7-6,4,sensor,sensor,sensor,,,,1972,1
+6-2-7-7,4,motor,motor,motor,,,,1973,1
+6-5,2,at home,at home,at home,,,39,1974,0
+6-5-1,3,home,home,home,,,234,1975,0
+6-5-1-4,4,house,house,house,,,1172,1976,0
+6-5-1-2,4,apartment,apartment,apartment,,,1170,1977,0
+6-5-1-3,4,bedroom,bedroom,bedroom,,,1171,1978,0
+6-5-1-8,4,living room,living room,living room,,,1174,1979,0
+6-5-1-7,4,kitchen,kitchen,kitchen,,,1173,1980,0
+6-5-1-1,4,garage,garage,garage,,,,1981,1
+6-5-1-5,4,basement,basement,basement,,,,1982,1
+6-5-1-6,4,dining room,dining room,dining room,,,,1983,1
+6-5-4,3,bed,bed,bed,,,237,1984,0
+6-5-4-1,4,pillow,pillow,pillow,,,1185,1985,0
+6-5-4-2,4,blanket,blanket,blanket,,,1186,1986,0
+6-5-4-3,4,couch,couch,couch,,,1187,1987,0
+6-5-4-7,4,desk,desk,desk,,,1188,1988,0
+6-5-4-8,4,lamp,lamp,lamp,,,1189,1989,0
+6-5-4-4,4,chair,chair,chair,,,,1990,1
+6-5-4-5,4,shelf,shelf,shelf,,,,1991,1
+6-5-4-6,4,closet,closet,closet,,,,1992,1
+6-5-2,3,door,door,door,,,235,1993,0
+6-5-2-4,4,window,window,window,,,1177,1994,0
+6-5-2-1,4,wall,wall,wall,,,1175,1995,0
+6-5-2-3,4,floor,floor,floor,,,1176,1996,0
+6-5-2-8,4,ceiling,ceiling,ceiling,,,1179,1997,0
+6-5-2-7,4,yard,yard,yard,,,1178,1998,0
+6-5-2-2,4,roof,roof,roof,,,,1999,1
+6-5-2-5,4,porch,porch,porch,,,,2000,1
+6-5-2-6,4,mailbox,mailbox,mailbox,,,,2001,1
+6-5-3,3,sink,sink,sink,,,236,2002,0
+6-5-3-4,4,bathtub,bathtub,bathtub,,,1182,2003,0
+6-5-3-1,4,towel,towel,towel,,,1180,2004,0
+6-5-3-2,4,soap,soap,soap,,,1181,2005,0
+6-5-3-8,4,toothbrush,toothbrush,toothbrush,,,1184,2006,0
+6-5-3-7,4,shampoo,shampoo,shampoo,,,1183,2007,0
+6-5-3-5,4,toilet paper,toilet paper,toilet paper,,,,2008,1
+6-5-3-3,4,mirror,mirror,mirror,,,,2009,1
+6-5-3-6,4,hairbrush,hairbrush,hairbrush,,,,2010,1
+6-5-7,3,fridge,fridge,fridge,,,238,2011,0
+6-5-7-4,4,stove,stove,stove,,,1193,2012,0
+6-5-7-1,4,microwave,microwave,microwave,,,1190,2013,0
+6-5-7-2,4,oven,oven,oven,,,1191,2014,0
+6-5-7-3,4,dishwasher,dishwasher,dishwasher,,,1192,2015,0
+6-5-7-8,4,freezer,freezer,freezer,,,1194,2016,0
+6-5-7-5,4,toaster,toaster,toaster,,,,2017,1
+6-5-7-6,4,blender,blender,blender,,,,2018,1
+6-5-7-7,4,trash can,trash can,trash can,,,,2019,1
+6-5-8,3,plate,plate,plate,,,239,2020,0
+6-5-8-1,4,cup,cup,cup,,,1195,2021,0
+6-5-8-4,4,bowl,bowl,bowl,,,1198,2022,0
+6-5-8-2,4,fork,fork,fork,,,1196,2023,0
+6-5-8-3,4,spoon,spoon,spoon,,,1197,2024,0
+6-5-8-7,4,knife,knife,knife,,,1199,2025,0
+6-5-8-5,4,glass,glass,glass,,,,2026,1
+6-5-8-6,4,napkin,napkin,napkin,,,,2027,1
+6-5-8-8,4,straw,straw,straw,,,,2028,1
+6-3,2,places,places,places,,,37,2029,0
+6-3-4,3,store,store,store,,,224,2030,0
+6-3-4-1,4,mall,mall,mall,,,1120,2031,0
+6-3-4-2,4,grocery store,grocery store,grocery store,,,1121,2032,0
+6-3-4-5,4,pharmacy,pharmacy,pharmacy,,,1122,2033,0
+6-3-4-7,4,bank,bank,bank,,,1123,2034,0
+6-3-4-8,4,gas station,gas station,gas station,,,1124,2035,0
+6-3-4-4,4,post office,post office,post office,,,,2036,1
+6-3-4-3,4,hair salon,hair salon,hair salon,,,,2037,1
+6-3-4-6,4,laundromat,laundromat,laundromat,,,,2038,1
+6-3-1,3,restaurant,restaurant,restaurant,,,222,2039,0
+6-3-1-4,4,cafe,cafe,cafe,,,1111,2040,0
+6-3-1-5,4,fast food,fast food,fast food,,,1112,2041,0
+6-3-1-2,4,food court,food court,food court,,,1110,2042,0
+6-3-1-8,4,pizza place,pizza place,pizza place,,,1114,2043,0
+6-3-1-7,4,bakery,bakery,bakery,,,1113,2044,0
+6-3-1-1,4,coffee shop,coffee shop,coffee shop,,,,2045,1
+6-3-1-3,4,diner,diner,diner,,,,2046,1
+6-3-1-6,4,ice cream shop,ice cream shop,ice cream shop,,,,2047,1
+6-3-5,3,park,park,park,,,225,2048,0
+6-3-5-1,4,beach,beach,beach,,,1125,2049,0
+6-3-5-4,4,pool,pool,pool,,,1127,2050,0
+6-3-5-2,4,zoo,zoo,zoo,,,1126,2051,0
+6-3-5-7,4,museum,museum,museum,,,1128,2052,0
+6-3-5-8,4,movie theater,movie theater,movie theater,,,1129,2053,0
+6-3-5-5,4,playground,playground,playground,,,,2054,1
+6-3-5-3,4,aquarium,aquarium,aquarium,,,,2055,1
+6-3-5-6,4,bowling alley,bowling alley,bowling alley,,,,2056,1
+6-3-2,3,transportation,transportation,transportation,,,223,2057,0
+6-3-2-4,4,car,car,car,,,1116,2058,0
+6-3-2-4-1,5,truck,truck,truck,,,4464,2059,0
+6-3-2-4-5,5,van,van,van,,,4465,2060,0
+6-3-2-4-7,5,taxi,taxi,taxi,,,4466,2061,0
+6-3-2-4-8,5,motorcycle,motorcycle,motorcycle,,,4467,2062,0
+6-3-2-4-4,5,SUV,SUV,SUV,,,,2063,1
+6-3-2-4-2,5,minivan,minivan,minivan,,,,2064,1
+6-3-2-4-3,5,rideshare,rideshare,rideshare,,,,2065,1
+6-3-2-1,4,bike,bike,bike,,,1115,2066,0
+6-3-2-1-4,5,scooter,scooter,scooter,,,4460,2067,0
+6-3-2-1-5,5,skateboard,skateboard,skateboard,,,4461,2068,0
+6-3-2-1-8,5,e-bike,e-bike,e-bike,,,4463,2069,0
+6-3-2-1-7,5,tricycle,tricycle,tricycle,,,4462,2070,0
+6-3-2-5,4,train,train,train,,,1117,2071,0
+6-3-2-5-1,5,subway,subway,subway,,,4468,2072,0
+6-3-2-5-4,5,plane,plane,plane,,,4469,2073,0
+6-3-2-5-7,5,helicopter,helicopter,helicopter,,,4470,2074,0
+6-3-2-5-8,5,tram,tram,tram,,,4471,2075,0
+6-3-2-8,4,boat,boat,boat,,,1119,2076,0
+6-3-2-8-1,5,ship,ship,ship,,,4476,2077,0
+6-3-2-8-4,5,ferry,ferry,ferry,,,4477,2078,0
+6-3-2-8-5,5,canoe,canoe,canoe,,,4478,2079,0
+6-3-2-8-7,5,kayak,kayak,kayak,,,4479,2080,0
+6-3-8,3,town,town,town,,,227,2081,0
+6-3-8-1,4,city,city,city,,,1135,2082,0
+6-3-8-1-4,5,neighborhood,neighborhood,neighborhood,,,4541,2083,0
+6-3-8-1-5,5,street,street,street,,,4542,2084,0
+6-3-8-1-2,5,downtown,downtown,downtown,,,4540,2085,0
+6-3-8-1-7,5,country,country,country,,,4543,2086,0
+6-3-8-1-1,5,village,village,village,,,,2087,1
+6-3-8-1-3,5,suburb,suburb,suburb,,,,2088,1
+6-3-8-4,4,airport,airport,airport,,,1137,2089,0
+6-3-8-4-1,5,train station,train station,train station,,,4548,2090,0
+6-3-8-4-2,5,bus station,bus station,bus station,,,4549,2091,0
+6-3-8-4-5,5,port,port,port,,,4550,2092,0
+6-3-8-2,4,hotel,hotel,hotel,,,1136,2093,0
+6-3-8-2-4,5,camp,camp,camp,,,4545,2094,0
+6-3-8-2-1,5,stadium,stadium,stadium,,,4544,2095,0
+6-3-8-2-5,5,church,church,church,,,4546,2096,0
+6-3-8-2-7,5,mosque,mosque,mosque,,,4547,2097,0
+6-3-8-2-2,5,temple,temple,temple,,,,2098,1
+6-3-8-2-3,5,synagogue,synagogue,synagogue,,,,2099,1
+6-3-7,3,road,road,road,,,226,2100,0
+6-3-7-4,4,sidewalk,sidewalk,sidewalk,,,1132,2101,0
+6-3-7-4-1,5,crosswalk,crosswalk,crosswalk,,,4528,2102,0
+6-3-7-4-2,5,ramp,ramp,ramp,,,4529,2103,0
+6-3-7-4-5,5,traffic light,traffic light,traffic light,,,4530,2104,0
+6-3-7-4-8,5,highway,highway,highway,,,4531,2105,0
+6-3-7-4-4,5,parking space,parking space,parking space,,,,2106,1
+6-3-7-4-3,5,stop sign,stop sign,stop sign,,,,2107,1
+6-3-7-4-6,5,bike lane,bike lane,bike lane,,,,2108,1
+6-3-7-1,4,ticket,ticket,ticket,,,1130,2109,0
+6-3-7-1-4,5,bus pass,bus pass,bus pass,,,4521,2110,0
+6-3-7-1-5,5,pickup,pickup,pickup,,,4522,2111,0
+6-3-7-1-2,5,seat belt,seat belt,seat belt,,,4520,2112,0
+6-3-7-1-8,5,gas,gas,gas,,,4523,2113,0
+6-3-7-1-1,5,fare,fare,fare,,,,2114,1
+6-3-7-1-3,5,map,map,map,,,,2115,1
+6-3-7-1-6,5,directions,directions,directions,,,,2116,1
+6-3-7-5,4,left,left,left,,,1133,2117,0
+6-3-7-5-1,5,straight ahead,straight ahead,straight ahead,,,4532,2118,0
+6-3-7-5-4,5,turn left,turn left,turn left,,,4534,2119,0
+6-3-7-5-2,5,turn right,turn right,turn right,,,4533,2120,0
+6-3-7-5-8,5,go back,go back,go back,,,4535,2121,0
+6-3-7-2,4,north,north,north,,,1131,2122,0
+6-3-7-2-4,5,south,south,south,,,4525,2123,0
+6-3-7-2-1,5,east,east,east,,,4524,2124,0
+6-3-7-2-5,5,west,west,west,,,4526,2125,0
+6-3-7-8,4,accessible,accessible,accessible,,,1134,2126,0
+6-7,2,time,time,time,,,40,2127,0
+6-7-4,3,today,today,today,,,243,2128,0
+6-7-4-1,4,now,now,now,,,1215,2129,0
+6-7-4-1-5,5,soon,soon,soon,,,4862,2130,0
+6-7-4-1-2,5,later today,later today,later today,,,4860,2131,0
+6-7-4-1-3,5,this morning,this morning,this morning,,,4861,2132,0
+6-7-4-2,4,tomorrow,tomorrow,tomorrow,,,1216,2133,0
+6-7-4-2-1,5,yesterday,yesterday,yesterday,,,4864,2134,0
+6-7-4-2-5,5,tonight,tonight,tonight,,,4866,2135,0
+6-7-4-2-3,5,the day after tomorrow,the day after tomorrow,the day after tomorrow,,,4865,2136,0
+6-7-4-2-8,5,last night,last night,last night,,,4867,2137,0
+6-7-4-5,4,morning,morning,morning,,,1218,2138,0
+6-7-4-5-1,5,afternoon,afternoon,afternoon,,,4872,2139,0
+6-7-4-5-2,5,evening,evening,evening,,,4873,2140,0
+6-7-4-5-3,5,night,night,night,,,4874,2141,0
+6-7-4-3,4,noon,noon,noon,,,1217,2142,0
+6-7-4-3-1,5,midnight,midnight,midnight,,,4868,2143,0
+6-7-1,3,week,week,week,,,240,2144,0
+6-7-1-4,4,day,day,day,,,1202,2145,0
+6-7-1-4-2,5,hour,hour,hour,,,4808,2146,0
+6-7-1-4-5,5,minute,minute,minute,,,4810,2147,0
+6-7-1-4-3,5,second,second,second,,,4809,2148,0
+6-7-1-4-8,5,moment,moment,moment,,,4811,2149,0
+6-7-1-4-1,5,a while,a while,a while,,,,2150,1
+6-7-1-4-4,5,all day,all day,all day,,,,2151,1
+6-7-1-5,4,weekend,weekend,weekend,,,1203,2152,0
+6-7-1-2,4,month,month,month,,,1200,2153,0
+6-7-1-2-4,5,year,year,year,,,4801,2154,0
+6-7-1-2-5,5,decade,decade,decade,,,4802,2155,0
+6-7-1-2-3,5,century,century,century,,,4800,2156,0
+6-7-1-3,4,o'clock,o'clock,o'clock,,,1201,2157,0
+6-7-1-3-4,5,half past,half past,half past,,,4805,2158,0
+6-7-1-3-5,5,quarter past,quarter past,quarter past,,,4806,2159,0
+6-7-1-3-2,5,quarter to,quarter to,quarter to,,,4804,2160,0
+6-7-5,3,calendar,calendar,calendar,,,244,2161,0
+6-7-5-1,4,the date,the date,the date,,,1220,2162,0
+6-7-5-1-4,5,birthday,birthday,birthday,,,4882,2163,0
+6-7-5-1-2,5,anniversary,anniversary,anniversary,,,4880,2164,0
+6-7-5-1-3,5,deadline,deadline,deadline,,,4881,2165,0
+6-7-5-1-8,5,due date,due date,due date,,,4883,2166,0
+6-7-5-4,4,Monday,Monday,Monday,,,1223,2167,0
+6-7-5-4-1,5,Tuesday,Tuesday,Tuesday,,,4892,2168,0
+6-7-5-4-2,5,Wednesday,Wednesday,Wednesday,,,4893,2169,0
+6-7-5-4-3,5,Thursday,Thursday,Thursday,,,4894,2170,0
+6-7-5-4-8,5,Friday,Friday,Friday,,,4895,2171,0
+6-7-5-2,4,Saturday,Saturday,Saturday,,,1221,2172,0
+6-7-5-2-4,5,Sunday,Sunday,Sunday,,,4886,2173,0
+6-7-5-2-1,5,weekday,weekday,weekday,,,4884,2174,0
+6-7-5-2-3,5,no school,no school,no school,,,4885,2175,0
+6-7-5-2-8,5,day off,day off,day off,,,4887,2176,0
+6-7-5-3,4,this week,this week,this week,,,1222,2177,0
+6-7-5-3-4,5,every day,every day,every day,,,4890,2178,0
+6-7-5-3-1,5,someday,someday,someday,,,4888,2179,0
+6-7-5-3-2,5,next week,next week,next week,,,4889,2180,0
+6-7-5-3-8,5,last week,last week,last week,,,4891,2181,0
+6-7-5-3-5,5,this weekend,this weekend,this weekend,,,,2182,1
+6-7-5-8,4,past,past,past,,,1224,2183,0
+6-7-5-8-1,5,the future,the future,the future,,,4896,2184,0
+6-7-5-8-4,5,ago,ago,ago,,,4899,2185,0
+6-7-5-8-2,5,recently,recently,recently,,,4897,2186,0
+6-7-5-8-3,5,lately,lately,lately,,,4898,2187,0
+6-7-5-8-5,5,back then,back then,back then,,,,2188,1
+6-7-5-8-6,5,nowadays,nowadays,nowadays,,,,2189,1
+6-7-2,3,weather,weather,weather,,,241,2190,0
+6-7-2-4,4,sunny,sunny,sunny,,,1207,2191,0
+6-7-2-4-1,5,cloudy,cloudy,cloudy,,,4828,2192,0
+6-7-2-4-5,5,rainy,rainy,rainy,,,4830,2193,0
+6-7-2-4-3,5,windy,windy,windy,,,4829,2194,0
+6-7-2-4-8,5,snowy,snowy,snowy,,,4831,2195,0
+6-7-2-4-4,5,foggy,foggy,foggy,,,,2196,1
+6-7-2-4-2,5,stormy,stormy,stormy,,,,2197,1
+6-7-2-4-6,5,humid,humid,humid,,,,2198,1
+6-7-2-1,4,temperature,temperature,temperature,,,1205,2199,0
+6-7-2-1-4,5,degrees,degrees,degrees,,,4821,2200,0
+6-7-2-1-5,5,forecast,forecast,forecast,,,4822,2201,0
+6-7-2-1-3,5,heat wave,heat wave,heat wave,,,4820,2202,0
+6-7-2-1-8,5,hot outside,hot outside,hot outside,,,4823,2203,0
+6-7-2-1-1,5,cold outside,cold outside,cold outside,,,,2204,1
+6-7-2-5,4,storm,storm,storm,,,1208,2205,0
+6-7-2-5-1,5,thunder,thunder,thunder,,,4832,2206,0
+6-7-2-5-4,5,lightning,lightning,lightning,,,4834,2207,0
+6-7-2-5-3,5,hail,hail,hail,,,4833,2208,0
+6-7-2-5-8,5,tornado,tornado,tornado,,,4835,2209,0
+6-7-2-5-2,5,hurricane,hurricane,hurricane,,,,2210,1
+6-7-2-5-5,5,flood,flood,flood,,,,2211,1
+6-7-2-3,4,rain,rain,rain,,,1206,2212,0
+6-7-2-3-4,5,snow,snow,snow,,,4825,2213,0
+6-7-2-3-1,5,fog,fog,fog,,,4824,2214,0
+6-7-2-3-5,5,ice,ice,ice,,,4826,2215,0
+6-7-2-3-8,5,drizzle,drizzle,drizzle,,,4827,2216,0
+6-7-2-3-2,5,puddle,puddle,puddle,,,,2217,1
+6-7-2-3-3,5,sleet,sleet,sleet,,,,2218,1
+6-7-3,3,season,season,season,,,242,2219,0
+6-7-3-4,4,January,January,January,,,1212,2220,0
+6-7-3-4-1,5,February,February,February,,,4848,2221,0
+6-7-3-4-2,5,March,March,March,,,4849,2222,0
+6-7-3-4-5,5,April,April,April,,,4850,2223,0
+6-7-3-1,4,May,May,May,,,1210,2224,0
+6-7-3-1-4,5,June,June,June,,,4841,2225,0
+6-7-3-1-5,5,July,July,July,,,4842,2226,0
+6-7-3-1-2,5,August,August,August,,,4840,2227,0
+6-7-3-5,4,September,September,September,,,1213,2228,0
+6-7-3-5-1,5,October,October,October,,,4852,2229,0
+6-7-3-5-4,5,November,November,November,,,4854,2230,0
+6-7-3-5-2,5,December,December,December,,,4853,2231,0
+6-7-3-2,4,spring,spring,spring,,,1211,2232,0
+6-7-3-2-4,5,summer,summer,summer,,,4845,2233,0
+6-7-3-2-1,5,fall,fall,fall,,,4844,2234,0
+6-7-3-2-5,5,winter,winter,winter,,,4846,2235,0
+6-7-3-2-8,5,school holidays,school holidays,school holidays,,,4847,2236,0
+6-7-8,3,holiday,holiday,holiday,,,245,2237,0
+6-7-8-1,4,New Year,New Year,New Year,,,1225,2238,0
+6-7-8-1-4,5,Valentine's Day,Valentine's Day,Valentine's Day,,,4902,2239,0
+6-7-8-1-5,5,Independence Day,Independence Day,Independence Day,,,4903,2240,0
+6-7-8-1-2,5,Halloween,Halloween,Halloween,,,4900,2241,0
+6-7-8-1-3,5,Thanksgiving,Thanksgiving,Thanksgiving,,,4901,2242,0
+6-7-8-4,4,winter holidays,winter holidays,winter holidays,,,1228,2243,0
+6-7-8-4-1,5,Christmas,Christmas,Christmas,,,4912,2244,0
+6-7-8-4-2,5,Hanukkah,Hanukkah,Hanukkah,,,4913,2245,0
+6-7-8-4-5,5,Kwanzaa,Kwanzaa,Kwanzaa,,,4915,2246,0
+6-7-8-4-3,5,Lunar New Year,Lunar New Year,Lunar New Year,,,4914,2247,0
+6-7-8-2,4,celebration,celebration,celebration,,,1226,2248,0
+6-7-8-2-4,5,wedding,wedding,wedding,,,4906,2249,0
+6-7-8-2-1,5,reunion,reunion,reunion,,,4904,2250,0
+6-7-8-2-5,5,festival,festival,festival,,,4907,2251,0
+6-7-8-2-3,5,birthday party,birthday party,birthday party,,,4905,2252,0
+6-7-8-5,4,Eid,Eid,Eid,,,1229,2253,0
+6-7-8-5-1,5,Diwali,Diwali,Diwali,,,4916,2254,0
+6-7-8-5-4,5,Passover,Passover,Passover,,,4919,2255,0
+6-7-8-5-2,5,Easter,Easter,Easter,,,4917,2256,0
+6-7-8-5-3,5,Ramadan,Ramadan,Ramadan,,,4918,2257,0
+6-8,2,stuff,stuff,stuff,,,41,2258,0
+6-8-1,3,money,money,money,,,246,2259,0
+6-8-1-4,4,dollar,dollar,dollar,,,1232,2260,0
+6-8-1-5,4,cent,cent,cent,,,1233,2261,0
+6-8-1-2,4,cash,cash,cash,,,1230,2262,0
+6-8-1-3,4,card,card,card,,,1231,2263,0
+6-8-1-7,4,coins,coins,coins,,,1234,2264,0
+6-8-1-1,4,bill,bill,bill,,,,2265,1
+6-8-1-6,4,budget,budget,budget,,,,2266,1
+6-8-1-8,4,allowance,allowance,allowance,,,,2267,1
+6-8-4,3,price,price,price,,,249,2268,0
+6-8-4-1,4,cost,cost,cost,,,1245,2269,0
+6-8-4-2,4,sale,sale,sale,,,1246,2270,0
+6-8-4-5,4,cheap,cheap,cheap,,,1248,2271,0
+6-8-4-3,4,expensive,expensive,expensive,,,1247,2272,0
+6-8-4-7,4,tax,tax,tax,,,1249,2273,0
+6-8-4-4,4,discount,discount,discount,,,,2274,1
+6-8-4-6,4,receipt,receipt,receipt,,,,2275,1
+6-8-4-8,4,refund,refund,refund,,,,2276,1
+6-8-2,3,box,box,box,,,247,2277,0
+6-8-2-4,4,bottle,bottle,bottle,,,1237,2278,0
+6-8-2-1,4,tin can,tin can,tin can,,,1235,2279,0
+6-8-2-5,4,jar,jar,jar,,,1238,2280,0
+6-8-2-3,4,package,package,package,,,1236,2281,0
+6-8-2-7,4,container,container,container,,,1239,2282,0
+6-8-2-2,4,basket,basket,basket,,,,2283,1
+6-8-2-6,4,envelope,envelope,envelope,,,,2284,1
+6-8-2-8,4,bucket,bucket,bucket,,,,2285,1
+6-8-5,3,tool,tool,tool,,,250,2286,0
+6-8-5-1,4,hammer,hammer,hammer,,,1250,2287,0
+6-8-5-4,4,screwdriver,screwdriver,screwdriver,,,1253,2288,0
+6-8-5-2,4,tape,tape,tape,,,1251,2289,0
+6-8-5-3,4,glue,glue,glue,,,1252,2290,0
+6-8-5-7,4,scissors,scissors,scissors,,,1254,2291,0
+6-8-5-5,4,wrench,wrench,wrench,,,,2292,1
+6-8-5-6,4,drill,drill,drill,,,,2293,1
+6-8-5-8,4,stapler,stapler,stapler,,,,2294,1
+6-8-3,3,toy,toy,toy,,,248,2295,0
+6-8-3-4,4,ball,ball,ball,,,1242,2296,0
+6-8-3-1,4,puzzle,puzzle,puzzle,,,1240,2297,0
+6-8-3-5,4,fidget,fidget,fidget,,,1243,2298,0
+6-8-3-2,4,playing cards,playing cards,playing cards,,,1241,2299,0
+6-8-3-7,4,building blocks,building blocks,building blocks,,,1244,2300,0
+6-8-3-3,4,doll,doll,doll,,,,2301,1
+6-8-3-6,4,stuffed animal,stuffed animal,stuffed animal,,,,2302,1
+6-8-3-8,4,LEGO,LEGO,LEGO,,,,2303,1
+6-8-7,3,gift,gift,gift,,,251,2304,0
+6-8-7-4,4,birthday present,birthday present,birthday present,,,1258,2305,0
+6-8-7-1,4,balloon,balloon,balloon,,,1255,2306,0
+6-8-7-5,4,cake,cake,cake,,,1259,2307,0
+6-8-7-2,4,candle,candle,candle,,,1256,2308,0
+6-8-7-3,4,wrapping paper,wrapping paper,wrapping paper,,,1257,2309,0
+6-8-7-6,4,gift card,gift card,gift card,,,,2310,1
+6-8-7-7,4,party favor,party favor,party favor,,,,2311,1
+6-8-7-8,4,thank-you card,thank-you card,thank-you card,,,,2312,1
+7,1,My topics,my topics,my topics,,,6,2313,0
+7-4,2,classes,classes,classes,,,45,2314,0
+7-4-1,3,English,English,English,,,270,2315,0
+7-4-1-5,4,reading,reading,reading,,,1352,2316,0
+7-4-1-2,4,writing,writing,writing,,,1350,2317,0
+7-4-1-6,4,literature,literature,literature,,,1353,2318,0
+7-4-1-3,4,grammar,grammar,grammar,,,1351,2319,0
+7-4-1-8,4,poetry,poetry,poetry,,,1354,2320,0
+7-4-1-1,4,vocabulary,vocabulary,vocabulary,,,,2321,1
+7-4-1-4,4,book report,book report,book report,,,,2322,1
+7-4-1-7,4,speech,speech,speech,,,,2323,1
+7-4-2,3,math,math,math,,,271,2324,0
+7-4-2-1,4,algebra,algebra,algebra,,,1355,2325,0
+7-4-2-5,4,geometry,geometry,geometry,,,1357,2326,0
+7-4-2-6,4,statistics,statistics,statistics,,,1358,2327,0
+7-4-2-3,4,calculus,calculus,calculus,,,1356,2328,0
+7-4-2-8,4,trigonometry,trigonometry,trigonometry,,,1359,2329,0
+7-4-2-4,4,fractions,fractions,fractions,,,,2330,1
+7-4-2-2,4,equations,equations,equations,,,,2331,1
+7-4-2-7,4,graphs,graphs,graphs,,,,2332,1
+7-4-5,3,science,science,science,,,273,2333,0
+7-4-5-1,4,biology,biology,biology,,,1365,2334,0
+7-4-5-2,4,chemistry,chemistry,chemistry,,,1366,2335,0
+7-4-5-3,4,physics,physics,physics,,,1367,2336,0
+7-4-5-6,4,earth science,earth science,earth science,,,1368,2337,0
+7-4-5-8,4,lab report,lab report,lab report,,,1369,2338,0
+7-4-5-4,4,experiment,experiment,experiment,,,,2339,1
+7-4-5-5,4,hypothesis,hypothesis,hypothesis,,,,2340,1
+7-4-5-7,4,microscope,microscope,microscope,,,,2341,1
+7-4-3,3,history,history,history,,,272,2342,0
+7-4-3-1,4,social studies,social studies,social studies,,,1360,2343,0
+7-4-3-5,4,government,government,government,,,1362,2344,0
+7-4-3-2,4,geography,geography,geography,,,1361,2345,0
+7-4-3-6,4,economics,economics,economics,,,1363,2346,0
+7-4-3-8,4,civics,civics,civics,,,1364,2347,0
+7-4-3-4,4,war,war,war,,,,2348,1
+7-4-3-3,4,ancient history,ancient history,ancient history,,,,2349,1
+7-4-3-7,4,timeline,timeline,timeline,,,,2350,1
+7-4-6,3,electives,electives,electives,,,274,2351,0
+7-4-6-1,4,art,art,art,,,1370,2352,0
+7-4-6-1-5,5,photography,photography,photography,,,5482,2353,0
+7-4-6-1-2,5,drama,drama,drama,,,5480,2354,0
+7-4-6-1-3,5,ceramics,ceramics,ceramics,,,5481,2355,0
+7-4-6-1-8,5,painting,painting,painting,,,5483,2356,0
+7-4-6-2,4,music class,music class,music class,,,1371,2357,0
+7-4-6-2-1,5,band,band,band,,,5484,2358,0
+7-4-6-2-5,5,choir,choir,choir,,,5486,2359,0
+7-4-6-5,4,PE,PE,PE,,,1373,2360,0
+7-4-6-5-1,5,health class,health class,health class,,,5492,2361,0
+7-4-6-3,4,computer class,computer class,computer class,,,1372,2362,0
+7-4-6-3-1,5,coding,coding,coding,,,5488,2363,0
+7-4-6-3-5,5,career tech,career tech,career tech,,,5490,2364,0
+7-4-6-8,4,world language,world language,world language,,,1374,2365,0
+7-4-8,3,exam,exam,exam,,,275,2366,0
+7-4-8-1,4,midterm,midterm,midterm,,,1375,2367,0
+7-4-8-1-5,5,final,final,final,,,5502,2368,0
+7-4-8-1-2,5,unit test,unit test,unit test,,,5500,2369,0
+7-4-8-1-6,5,pop quiz,pop quiz,pop quiz,,,5503,2370,0
+7-4-8-2,4,standardized test,standardized test,standardized test,,,1376,2371,0
+7-4-8-2-1,5,SAT,SAT,SAT,,,5504,2372,0
+7-4-8-2-5,5,ACT,ACT,ACT,,,5506,2373,0
+7-4-8-5,4,report card,report card,report card,,,1378,2374,0
+7-4-8-5-1,5,GPA,GPA,GPA,,,5512,2375,0
+7-4-8-5-2,5,credit,credit,credit,,,5513,2376,0
+7-4-8-5-3,5,transcript,transcript,transcript,,,5514,2377,0
+7-4-8-5-6,5,diploma,diploma,diploma,,,5515,2378,0
+7-4-8-3,4,honor roll,honor roll,honor roll,,,1377,2379,0
+7-1,2,school,school,school,,,42,2380,0
+7-1-4,3,homework,homework,homework,,,254,2381,0
+7-1-4-2,4,assignment,assignment,assignment,,,1270,2382,0
+7-1-4-2-5,5,project,project,project,,,5081,2383,0
+7-1-4-2-6,5,essay,essay,essay,,,5082,2384,0
+7-1-4-2-3,5,worksheet,worksheet,worksheet,,,5080,2385,0
+7-1-4-2-8,5,packet,packet,packet,,,5083,2386,0
+7-1-4-5,4,book,book,book,,,1272,2387,0
+7-1-4-5-2,5,notebook,notebook,notebook,,,5088,2388,0
+7-1-4-5-3,5,folder,folder,folder,,,5089,2389,0
+7-1-4-5-6,5,binder,binder,binder,,,5090,2390,0
+7-1-4-5-8,5,textbook,textbook,textbook,,,5091,2391,0
+7-1-4-3,4,dictionary,dictionary,dictionary,,,1271,2392,0
+7-1-5,3,schedule,schedule,schedule,,,255,2393,0
+7-1-5-4,4,first period,first period,first period,,,1277,2394,0
+7-1-5-4-2,5,second period,second period,second period,,,5108,2395,0
+7-1-5-4-3,5,third period,third period,third period,,,5109,2396,0
+7-1-5-4-6,5,fourth period,fourth period,fourth period,,,5110,2397,0
+7-1-5-4-8,5,fifth period,fifth period,fifth period,,,5111,2398,0
+7-1-5-2,4,sixth period,sixth period,sixth period,,,1275,2399,0
+7-1-5-3,4,class period,class period,class period,,,1276,2400,0
+7-1-5-3-4,5,block,block,block,,,5105,2401,0
+7-1-5-3-2,5,bell,bell,bell,,,5104,2402,0
+7-1-5-3-6,5,passing period,passing period,passing period,,,5106,2403,0
+7-1-5-3-8,5,homeroom,homeroom,homeroom,,,5107,2404,0
+7-1-5-6,4,free period,free period,free period,,,1278,2405,0
+7-1-5-6-4,5,study hall,study hall,study hall,,,5114,2406,0
+7-1-5-6-2,5,advisory,advisory,advisory,,,5112,2407,0
+7-1-5-6-3,5,assembly,assembly,assembly,,,5113,2408,0
+7-1-5-6-8,5,lunch break,lunch break,lunch break,,,5115,2409,0
+7-1-5-8,4,early release,early release,early release,,,1279,2410,0
+7-1-2,3,classroom,classroom,classroom,,,252,2411,0
+7-1-2-4,4,hallway,hallway,hallway,,,1261,2412,0
+7-1-2-4-5,5,locker,locker,locker,,,5045,2413,0
+7-1-2-4-3,5,stairs,stairs,stairs,,,5044,2414,0
+7-1-2-4-6,5,elevator,elevator,elevator,,,5046,2415,0
+7-1-2-5,4,library,library,library,,,1262,2416,0
+7-1-2-5-4,5,auditorium,auditorium,auditorium,,,5049,2417,0
+7-1-2-5-3,5,computer lab,computer lab,computer lab,,,5048,2418,0
+7-1-2-5-6,5,art room,art room,art room,,,5050,2419,0
+7-1-2-5-8,5,music room,music room,music room,,,5051,2420,0
+7-1-2-6,4,office,office,office,,,1263,2421,0
+7-1-2-6-4,5,nurse's office,nurse's office,nurse's office,,,5053,2422,0
+7-1-2-6-5,5,counselor's office,counselor's office,counselor's office,,,5054,2423,0
+7-1-2-6-3,5,main office,main office,main office,,,5052,2424,0
+7-1-2-3,4,cafeteria,cafeteria,cafeteria,,,1260,2425,0
+7-1-2-3-4,5,lunch,lunch,lunch,,,5040,2426,0
+7-1-2-3-5,5,lunch line,lunch line,lunch line,,,5041,2427,0
+7-1-2-3-6,5,tray,tray,tray,,,5042,2428,0
+7-1-2-3-8,5,lunch card,lunch card,lunch card,,,5043,2429,0
+7-1-2-8,4,resource room,resource room,resource room,,,1264,2430,0
+7-1-2-8-4,5,sensory room,sensory room,sensory room,,,5057,2431,0
+7-1-6,3,pencil,pencil,pencil,,,256,2432,0
+7-1-6-4,4,pen,pen,pen,,,1282,2433,0
+7-1-6-4-2,5,eraser,eraser,eraser,,,5128,2434,0
+7-1-6-4-5,5,highlighter,highlighter,highlighter,,,5130,2435,0
+7-1-6-4-3,5,ruler,ruler,ruler,,,5129,2436,0
+7-1-6-2,4,paper,paper,paper,,,1280,2437,0
+7-1-6-5,4,calculator,calculator,calculator,,,1283,2438,0
+7-1-6-5-4,5,laptop,laptop,laptop,,,5134,2439,0
+7-1-6-5-2,5,tablet,tablet,tablet,,,5132,2440,0
+7-1-6-5-3,5,charger,charger,charger,,,5133,2441,0
+7-1-6-3,4,headphones,headphones,headphones,,,1281,2442,0
+7-1-6-8,4,backpack,backpack,backpack,,,1284,2443,0
+7-1-3,3,semester,semester,semester,,,253,2444,0
+7-1-3-4,4,quarter,quarter,quarter,,,1266,2445,0
+7-1-3-4-2,5,trimester,trimester,trimester,,,5064,2446,0
+7-1-3-4-5,5,summer school,summer school,summer school,,,5065,2447,0
+7-1-3-4-6,5,school year,school year,school year,,,5066,2448,0
+7-1-3-4-8,5,vacation,vacation,vacation,,,5067,2449,0
+7-1-3-5,4,absent,absent,absent,,,1267,2450,0
+7-1-3-5-4,5,tardy,tardy,tardy,,,5069,2451,0
+7-1-3-5-2,5,excused,excused,excused,,,5068,2452,0
+7-1-3-5-6,5,unexcused,unexcused,unexcused,,,5070,2453,0
+7-1-3-2,4,detention,detention,detention,,,1265,2454,0
+7-1-3-2-4,5,suspension,suspension,suspension,,,5060,2455,0
+7-1-3-6,4,field trip,field trip,field trip,,,1268,2456,0
+7-1-3-6-4,5,pep rally,pep rally,pep rally,,,5073,2457,0
+7-1-3-6-2,5,prom,prom,prom,,,5072,2458,0
+7-1-3-6-5,5,homecoming,homecoming,homecoming,,,5074,2459,0
+7-1-3-6-8,5,graduation,graduation,graduation,,,5075,2460,0
+7-1-3-8,4,game day,game day,game day,,,1269,2461,0
+7-1-8,3,campus,campus,campus,,,257,2462,0
+7-1-8-4,4,building,building,building,,,1287,2463,0
+7-1-8-4-2,5,entrance,entrance,entrance,,,5148,2464,0
+7-1-8-4-5,5,exit,exit,exit,,,5150,2465,0
+7-1-8-4-3,5,portable,portable,portable,,,5149,2466,0
+7-1-8-2,4,bus,bus,bus,,,1285,2467,0
+7-1-8-2-4,5,bus stop,bus stop,bus stop,,,5141,2468,0
+7-1-8-2-5,5,parking lot,parking lot,parking lot,,,5142,2469,0
+7-1-8-5,4,field,field,field,,,1288,2470,0
+7-1-8-5-4,5,track,track,track,,,5154,2471,0
+7-1-8-5-2,5,courtyard,courtyard,courtyard,,,5152,2472,0
+7-1-8-3,4,gym,gym,gym,,,1286,2473,0
+7-1-8-6,4,table,table,table,,,1289,2474,0
+7-1-8-6-4,5,seat,seat,seat,,,5158,2475,0
+7-5,2,learning,learning,learning,,,46,2476,0
+7-5-1,3,example,example,example,,,276,2477,0
+7-5-1-4,4,idea,idea,idea,,,1382,2478,0
+7-5-1-2,4,topic,topic,topic,,,1380,2479,0
+7-5-1-6,4,fact,fact,fact,,,1383,2480,0
+7-5-1-3,4,opinion,opinion,opinion,,,1381,2481,0
+7-5-1-8,4,evidence,evidence,evidence,,,1384,2482,0
+7-5-1-1,4,theory,theory,theory,,,,2483,1
+7-5-1-5,4,concept,concept,concept,,,,2484,1
+7-5-1-7,4,question,question,question,,,,2485,1
+7-5-4,3,problem,problem,problem,,,279,2486,0
+7-5-4-1,4,solution,solution,solution,,,1395,2487,0
+7-5-4-2,4,result,result,result,,,1396,2488,0
+7-5-4-3,4,method,method,method,,,1397,2489,0
+7-5-4-6,4,process,process,process,,,1398,2490,0
+7-5-4-8,4,step,step,step,,,1399,2491,0
+7-5-4-4,4,error,error,error,,,,2492,1
+7-5-4-5,4,strategy,strategy,strategy,,,,2493,1
+7-5-4-7,4,formula,formula,formula,,,,2494,1
+7-5-2,3,main idea,main idea,main idea,,,277,2495,0
+7-5-2-4,4,detail,detail,detail,,,1387,2496,0
+7-5-2-1,4,summary,summary,summary,,,1385,2497,0
+7-5-2-6,4,conclusion,conclusion,conclusion,,,1388,2498,0
+7-5-2-3,4,introduction,introduction,introduction,,,1386,2499,0
+7-5-2-8,4,thesis,thesis,thesis,,,1389,2500,0
+7-5-2-2,4,paragraph,paragraph,paragraph,,,,2501,1
+7-5-2-5,4,sentence,sentence,sentence,,,,2502,1
+7-5-2-7,4,theme,theme,theme,,,,2503,1
+7-5-3,3,source,source,source,,,278,2504,0
+7-5-3-4,4,article,article,article,,,1392,2505,0
+7-5-3-1,4,web page,web page,web page,,,1390,2506,0
+7-5-3-2,4,citation,citation,citation,,,1391,2507,0
+7-5-3-6,4,quotation,quotation,quotation,,,1393,2508,0
+7-5-3-8,4,chapter,chapter,chapter,,,1394,2509,0
+7-5-3-5,4,encyclopedia,encyclopedia,encyclopedia,,,,2510,1
+7-5-3-3,4,documentary,documentary,documentary,,,,2511,1
+7-5-3-7,4,author,author,author,,,,2512,1
+7-5-6,3,define,define,define,,,280,2513,0
+7-5-6-1,4,definition,definition,definition,,,1400,2514,0
+7-5-6-4,4,analyze,analyze,analyze,,,1403,2515,0
+7-5-6-2,4,evaluate,evaluate,evaluate,,,1401,2516,0
+7-5-6-3,4,predict,predict,predict,,,1402,2517,0
+7-5-6-8,4,infer,infer,infer,,,1404,2518,0
+7-5-6-5,4,illustrate,illustrate,illustrate,,,,2519,1
+7-5-6-6,4,classify,classify,classify,,,,2520,1
+7-5-6-7,4,interpret,interpret,interpret,,,,2521,1
+7-5-8,3,cause,cause,cause,,,281,2522,0
+7-5-8-1,4,effect,effect,effect,,,1405,2523,0
+7-5-8-4,4,reason,reason,reason,,,1408,2524,0
+7-5-8-2,4,purpose,purpose,purpose,,,1406,2525,0
+7-5-8-3,4,contrast,contrast,contrast,,,1407,2526,0
+7-5-8-6,4,compare and contrast,compare and contrast,compare and contrast,,,1409,2527,0
+7-5-8-5,4,consequence,consequence,consequence,,,,2528,1
+7-5-8-7,4,impact,impact,impact,,,,2529,1
+7-5-8-8,4,connection,connection,connection,,,,2530,1
+7-2,2,sports and games,sports and games,sports and games,,,43,2531,0
+7-2-4,3,sports,sports,sports,,,260,2532,0
+7-2-4-1,4,basketball,basketball,basketball,,,1300,2533,0
+7-2-4-5,4,football,football,football,,,1302,2534,0
+7-2-4-3,4,soccer,soccer,soccer,,,1301,2535,0
+7-2-4-6,4,baseball,baseball,baseball,,,1303,2536,0
+7-2-4-8,4,softball,softball,softball,,,1304,2537,0
+7-2-4-4,4,lacrosse,lacrosse,lacrosse,,,,2538,1
+7-2-4-2,4,cheerleading,cheerleading,cheerleading,,,,2539,1
+7-2-4-7,4,rugby,rugby,rugby,,,,2540,1
+7-2-1,3,tennis,tennis,tennis,,,258,2541,0
+7-2-1-4,4,volleyball,volleyball,volleyball,,,1291,2542,0
+7-2-1-5,4,golf,golf,golf,,,1292,2543,0
+7-2-1-6,4,hockey,hockey,hockey,,,1293,2544,0
+7-2-1-3,4,wrestling,wrestling,wrestling,,,1290,2545,0
+7-2-1-8,4,track and field,track and field,track and field,,,1294,2546,0
+7-2-1-1,4,badminton,badminton,badminton,,,,2547,1
+7-2-1-2,4,bowling,bowling,bowling,,,,2548,1
+7-2-1-7,4,pickleball,pickleball,pickleball,,,,2549,1
+7-2-5,3,swimming,swimming,swimming,,,261,2550,0
+7-2-5-1,4,running,running,running,,,1305,2551,0
+7-2-5-4,4,cycling,cycling,cycling,,,1307,2552,0
+7-2-5-3,4,gymnastics,gymnastics,gymnastics,,,1306,2553,0
+7-2-5-6,4,martial arts,martial arts,martial arts,,,1308,2554,0
+7-2-5-8,4,skating,skating,skating,,,1309,2555,0
+7-2-5-2,4,skiing,skiing,skiing,,,,2556,1
+7-2-5-5,4,snowboarding,snowboarding,snowboarding,,,,2557,1
+7-2-5-7,4,yoga,yoga,yoga,,,,2558,1
+7-2-6,3,player,player,player,,,262,2559,0
+7-2-6-1,4,fan,fan,fan,,,1310,2560,0
+7-2-6-4,4,referee,referee,referee,,,1312,2561,0
+7-2-6-5,4,trophy,trophy,trophy,,,1313,2562,0
+7-2-6-3,4,championship,championship,championship,,,1311,2563,0
+7-2-6-8,4,highlight,highlight,highlight,,,1314,2564,0
+7-2-6-2,4,goalie,goalie,goalie,,,,2565,1
+7-2-6-6,4,captain,captain,captain,,,,2566,1
+7-2-6-7,4,mascot,mascot,mascot,,,,2567,1
+7-2-3,3,adaptive sports,adaptive sports,adaptive sports,,,259,2568,0
+7-2-3-4,4,wheelchair basketball,wheelchair basketball,wheelchair basketball,,,1296,2569,0
+7-2-3-1,4,sled hockey,sled hockey,sled hockey,,,1295,2570,0
+7-2-3-5,4,boccia,boccia,boccia,,,1297,2571,0
+7-2-3-6,4,power soccer,power soccer,power soccer,,,1298,2572,0
+7-2-3-8,4,Special Olympics,Special Olympics,Special Olympics,,,1299,2573,0
+7-2-3-2,4,goalball,goalball,goalball,,,,2574,1
+7-2-3-3,4,wheelchair racing,wheelchair racing,wheelchair racing,,,,2575,1
+7-2-3-7,4,adaptive skiing,adaptive skiing,adaptive skiing,,,,2576,1
+7-2-8,3,games,games,games,,,263,2577,0
+7-2-8-1,4,video game,video game,video game,,,1315,2578,0
+7-2-8-1-4,5,level,level,level,,,5261,2579,0
+7-2-8-1-5,5,boss fight,boss fight,boss fight,,,5262,2580,0
+7-2-8-1-6,5,controller,controller,controller,,,5263,2581,0
+7-2-8-1-3,5,character,character,character,,,5260,2582,0
+7-2-8-4,4,multiplayer,multiplayer,multiplayer,,,1317,2583,0
+7-2-8-5,4,board game,board game,board game,,,1318,2584,0
+7-2-8-5-1,5,chess,chess,chess,,,5272,2585,0
+7-2-8-5-4,5,checkers,checkers,checkers,,,5274,2586,0
+7-2-8-5-3,5,dice,dice,dice,,,5273,2587,0
+7-2-8-5-6,5,card game,card game,card game,,,5275,2588,0
+7-2-8-3,4,trivia,trivia,trivia,,,1316,2589,0
+7-6,2,music and shows,music and shows,music and shows,,,47,2590,0
+7-6-1,3,music,music,music,,,282,2591,0
+7-6-1-4,4,song,song,song,,,1412,2592,0
+7-6-1-5,4,album,album,album,,,1413,2593,0
+7-6-1-2,4,concert,concert,concert,,,1410,2594,0
+7-6-1-3,4,lyrics,lyrics,lyrics,,,1411,2595,0
+7-6-1-8,4,beat,beat,beat,,,1414,2596,0
+7-6-1-1,4,melody,melody,melody,,,,2597,1
+7-6-1-6,4,rhythm,rhythm,rhythm,,,,2598,1
+7-6-1-7,4,radio,radio,radio,,,,2599,1
+7-6-4,3,pop,pop,pop,,,285,2600,0
+7-6-4-1,4,rock,rock,rock,,,1425,2601,0
+7-6-4-2,4,hip hop,hip hop,hip hop,,,1426,2602,0
+7-6-4-5,4,country music,country music,country music,,,1428,2603,0
+7-6-4-3,4,jazz,jazz,jazz,,,1427,2604,0
+7-6-4-8,4,classical,classical,classical,,,1429,2605,0
+7-6-4-4,4,R&B,R&B,R&B,,,,2606,1
+7-6-4-6,4,metal,metal,metal,,,,2607,1
+7-6-4-7,4,k-pop,k-pop,k-pop,,,,2608,1
+7-6-2,3,guitar,guitar,guitar,,,283,2609,0
+7-6-2-4,4,piano,piano,piano,,,1417,2610,0
+7-6-2-1,4,drums,drums,drums,,,1415,2611,0
+7-6-2-5,4,violin,violin,violin,,,1418,2612,0
+7-6-2-3,4,trumpet,trumpet,trumpet,,,1416,2613,0
+7-6-2-8,4,ukulele,ukulele,ukulele,,,1419,2614,0
+7-6-2-2,4,flute,flute,flute,,,,2615,1
+7-6-2-6,4,saxophone,saxophone,saxophone,,,,2616,1
+7-6-2-7,4,bass,bass,bass,,,,2617,1
+7-6-5,3,karaoke,karaoke,karaoke,,,286,2618,0
+7-6-5-1,4,duet,duet,duet,,,1430,2619,0
+7-6-5-4,4,solo,solo,solo,,,1433,2620,0
+7-6-5-2,4,high note,high note,high note,,,1431,2621,0
+7-6-5-3,4,harmony,harmony,harmony,,,1432,2622,0
+7-6-5-8,4,cover song,cover song,cover song,,,1434,2623,0
+7-6-3,3,movie,movie,movie,,,284,2624,0
+7-6-3-4,4,TV show,TV show,TV show,,,1422,2625,0
+7-6-3-4-1,5,series,series,series,,,5688,2626,0
+7-6-3-4-2,5,episode,episode,episode,,,5689,2627,0
+7-6-3-4-5,5,cartoon,cartoon,cartoon,,,5690,2628,0
+7-6-3-4-8,5,anime,anime,anime,,,5691,2629,0
+7-6-3-1,4,streamer,streamer,streamer,,,1420,2630,0
+7-6-3-1-4,5,channel,channel,channel,,,5681,2631,0
+7-6-3-1-5,5,subscribe,subscribe,subscribe,,,5682,2632,0
+7-6-3-1-2,5,livestream,livestream,livestream,,,5680,2633,0
+7-6-3-1-8,5,creator,creator,creator,,,5683,2634,0
+7-6-3-5,4,vlog,vlog,vlog,,,1423,2635,0
+7-6-3-2,4,comedy,comedy,comedy,,,1421,2636,0
+7-6-3-2-4,5,horror,horror,horror,,,5685,2637,0
+7-6-3-2-1,5,action movie,action movie,action movie,,,5684,2638,0
+7-6-3-2-5,5,mystery,mystery,mystery,,,5686,2639,0
+7-6-3-2-8,5,fantasy,fantasy,fantasy,,,5687,2640,0
+7-6-3-8,4,sci-fi,sci-fi,sci-fi,,,1424,2641,0
+7-6-8,3,story,story,story,,,287,2642,0
+7-6-8-1,4,novel,novel,novel,,,1435,2643,0
+7-6-8-4,4,comic,comic,comic,,,1438,2644,0
+7-6-8-2,4,graphic novel,graphic novel,graphic novel,,,1436,2645,0
+7-6-8-5,4,manga,manga,manga,,,1439,2646,0
+7-6-8-3,4,audiobook,audiobook,audiobook,,,1437,2647,0
+7-6-8-6,4,fairy tale,fairy tale,fairy tale,,,,2648,1
+7-6-8-7,4,poem,poem,poem,,,,2649,1
+7-6-8-8,4,biography,biography,biography,,,,2650,1
+7-3,2,after school,after school,after school,,,44,2651,0
+7-3-4,3,club,club,club,,,266,2652,0
+7-3-4-1,4,robotics,robotics,robotics,,,1330,2653,0
+7-3-4-2,4,debate,debate,debate,,,1331,2654,0
+7-3-4-5,4,yearbook,yearbook,yearbook,,,1332,2655,0
+7-3-4-6,4,student council,student council,student council,,,1333,2656,0
+7-3-4-8,4,theater,theater,theater,,,1334,2657,0
+7-3-4-4,4,chess club,chess club,chess club,,,,2658,1
+7-3-4-3,4,band practice,band practice,band practice,,,,2659,1
+7-3-4-7,4,drama club,drama club,drama club,,,,2660,1
+7-3-1,3,tryouts,tryouts,tryouts,,,264,2661,0
+7-3-1-4,4,game,game,game,,,1321,2662,0
+7-3-1-5,4,match,match,match,,,1322,2663,0
+7-3-1-2,4,tournament,tournament,tournament,,,1320,2664,0
+7-3-1-6,4,sports season,sports season,sports season,,,1323,2665,0
+7-3-1-8,4,team practice,team practice,team practice,,,1324,2666,0
+7-3-1-1,4,warm-up,warm-up,warm-up,,,,2667,1
+7-3-1-3,4,halftime,halftime,halftime,,,,2668,1
+7-3-1-7,4,overtime,overtime,overtime,,,,2669,1
+7-3-5,3,driver's license,driver's license,driver's license,,,267,2670,0
+7-3-5-1,4,learner's permit,learner's permit,learner's permit,,,1335,2671,0
+7-3-5-4,4,driving test,driving test,driving test,,,1337,2672,0
+7-3-5-2,4,car insurance,car insurance,car insurance,,,1336,2673,0
+7-3-5-6,4,parking pass,parking pass,parking pass,,,1338,2674,0
+7-3-5-8,4,car keys,car keys,car keys,,,1339,2675,0
+7-3-2,3,college,college,college,,,265,2676,0
+7-3-2-4,4,university,university,university,,,1326,2677,0
+7-3-2-1,4,community college,community college,community college,,,1325,2678,0
+7-3-2-5,4,trade school,trade school,trade school,,,1327,2679,0
+7-3-2-6,4,apprenticeship,apprenticeship,apprenticeship,,,1328,2680,0
+7-3-2-8,4,scholarship,scholarship,scholarship,,,1329,2681,0
+7-3-2-2,4,major,major,major,,,,2682,1
+7-3-2-3,4,dorm,dorm,dorm,,,,2683,1
+7-3-2-7,4,campus tour,campus tour,campus tour,,,,2684,1
+7-3-6,3,career,career,career,,,268,2685,0
+7-3-6-1,4,resume,resume,resume,,,1340,2686,0
+7-3-6-4,4,interview,interview,interview,,,1342,2687,0
+7-3-6-2,4,job application,job application,job application,,,1341,2688,0
+7-3-6-5,4,paycheck,paycheck,paycheck,,,1343,2689,0
+7-3-6-8,4,internship,internship,internship,,,1344,2690,0
+7-3-6-3,4,job,job,job,,,,2691,1
+7-3-6-6,4,salary,salary,salary,,,,2692,1
+7-3-6-7,4,promotion,promotion,promotion,,,,2693,1
+7-3-8,3,future,future,future,,,269,2694,0
+7-3-8-1,4,goal,goal,goal,,,1345,2695,0
+7-3-8-4,4,dream,dream,dream,,,1347,2696,0
+7-3-8-2,4,independence,independence,independence,,,1346,2697,0
+7-3-8-5,4,adulthood,adulthood,adulthood,,,1348,2698,0
+7-3-8-6,4,moving out,moving out,moving out,,,1349,2699,0
+7-3-8-3,4,plans,plans,plans,,,,2700,1
+7-3-8-7,4,retirement,retirement,retirement,,,,2701,1
+7-3-8-8,4,success,success,success,,,,2702,1
+7-8,2,world,world,world,,,48,2703,0
+7-8-1,3,animal,animal,animal,,,288,2704,0
+7-8-1-4,4,horse,horse,horse,,,1442,2705,0
+7-8-1-5,4,cow,cow,cow,,,1443,2706,0
+7-8-1-2,4,lion,lion,lion,,,1440,2707,0
+7-8-1-6,4,bear,bear,bear,,,1444,2708,0
+7-8-1-3,4,snake,snake,snake,,,1441,2709,0
+7-8-1-1,4,elephant,elephant,elephant,,,,2710,1
+7-8-1-7,4,monkey,monkey,monkey,,,,2711,1
+7-8-1-8,4,tiger,tiger,tiger,,,,2712,1
+7-8-4,3,nature,nature,nature,,,291,2713,0
+7-8-4-1,4,tree,tree,tree,,,1455,2714,0
+7-8-4-1-5,5,flower,flower,flower,,,5822,2715,0
+7-8-4-1-2,5,grass,grass,grass,,,5820,2716,0
+7-8-4-1-6,5,leaf,leaf,leaf,,,5823,2717,0
+7-8-4-1-3,5,plant,plant,plant,,,5821,2718,0
+7-8-4-1-1,5,bush,bush,bush,,,,2719,1
+7-8-4-1-4,5,seed,seed,seed,,,,2720,1
+7-8-4-2,4,garden,garden,garden,,,1456,2721,0
+7-8-4-5,4,ocean,ocean,ocean,,,1458,2722,0
+7-8-4-5-1,5,river,river,river,,,5832,2723,0
+7-8-4-5-2,5,lake,lake,lake,,,5833,2724,0
+7-8-4-5-3,5,pond,pond,pond,,,5834,2725,0
+7-8-4-5-6,5,waterfall,waterfall,waterfall,,,5835,2726,0
+7-8-4-3,4,mountain,mountain,mountain,,,1457,2727,0
+7-8-4-3-1,5,forest,forest,forest,,,5828,2728,0
+7-8-4-3-5,5,desert,desert,desert,,,5830,2729,0
+7-8-4-3-2,5,hill,hill,hill,,,5829,2730,0
+7-8-4-3-6,5,valley,valley,valley,,,5831,2731,0
+7-8-2,3,sky,sky,sky,,,289,2732,0
+7-8-2-4,4,sun,sun,sun,,,1447,2733,0
+7-8-2-4-1,5,moon,moon,moon,,,5788,2734,0
+7-8-2-4-5,5,stars,stars,stars,,,5790,2735,0
+7-8-2-4-3,5,planet,planet,planet,,,5789,2736,0
+7-8-2-4-6,5,comet,comet,comet,,,5791,2737,0
+7-8-2-1,4,cloud,cloud,cloud,,,1445,2738,0
+7-8-2-5,4,earth,earth,earth,,,1448,2739,0
+7-8-2-5-1,5,environment,environment,environment,,,5792,2740,0
+7-8-2-5-4,5,climate,climate,climate,,,5794,2741,0
+7-8-2-5-3,5,energy,energy,energy,,,5793,2742,0
+7-8-2-5-6,5,solar power,solar power,solar power,,,5795,2743,0
+7-8-2-6,4,recycle,recycle,recycle,,,1449,2744,0
+7-8-2-6-1,5,pollution,pollution,pollution,,,5796,2745,0
+7-8-5,3,news,news,news,,,292,2746,0
+7-8-5-1,4,election,election,election,,,1460,2747,0
+7-8-5-1-4,5,vote,vote,vote,,,5842,2748,0
+7-8-5-1-2,5,law,law,law,,,5840,2749,0
+7-8-5-1-6,5,rights,rights,rights,,,5843,2750,0
+7-8-5-1-3,5,president,president,president,,,5841,2751,0
+7-8-5-1-1,5,mayor,mayor,mayor,,,,2752,1
+7-8-5-1-5,5,governor,governor,governor,,,,2753,1
+7-8-5-1-7,5,congress,congress,congress,,,,2754,1
+7-8-5-4,4,culture,culture,culture,,,1463,2755,0
+7-8-5-4-1,5,language,language,language,,,5852,2756,0
+7-8-5-4-2,5,tradition,tradition,tradition,,,5853,2757,0
+7-8-5-4-3,5,religion,religion,religion,,,5854,2758,0
+7-8-5-4-6,5,heritage,heritage,heritage,,,5855,2759,0
+7-8-5-2,4,flag,flag,flag,,,1461,2760,0
+7-8-3,3,disability,disability,disability,,,290,2761,0
+7-8-3-4,4,accessibility,accessibility,accessibility,,,1452,2762,0
+7-8-3-4-1,5,ADA,ADA,ADA,,,5808,2763,0
+7-8-3-4-2,5,autism,autism,autism,,,5809,2764,0
+7-8-3-4-5,5,blind,blind,blind,,,5810,2765,0
+7-8-3-4-6,5,deaf,deaf,deaf,,,5811,2766,0
+7-8-3-4-4,5,wheelchair user,wheelchair user,wheelchair user,,,,2767,1
+7-8-3-4-3,5,sign language,sign language,sign language,,,,2768,1
+7-8-3-4-7,5,low vision,low vision,low vision,,,,2769,1
+7-8-3-1,4,justice,justice,justice,,,1450,2770,0
+7-8-3-1-4,5,equality,equality,equality,,,5801,2771,0
+7-8-3-1-5,5,fairness,fairness,fairness,,,5802,2772,0
+7-8-3-1-2,5,protest,protest,protest,,,5800,2773,0
+7-8-3-1-6,5,charity,charity,charity,,,5803,2774,0
+7-8-3-5,4,kindness,kindness,kindness,,,1453,2775,0
+7-8-6,3,identity,identity,identity,,,293,2776,0
+7-8-6-1,4,hobby,hobby,hobby,,,1465,2777,0
+7-8-6-1-4,5,collecting,collecting,collecting,,,5862,2778,0
+7-8-6-1-5,5,gardening,gardening,gardening,,,5863,2779,0
+7-8-6-1-2,5,fishing,fishing,fishing,,,5860,2780,0
+7-8-6-1-3,5,hiking,hiking,hiking,,,5861,2781,0
+7-8-6-4,4,camping,camping,camping,,,1468,2782,0
+7-8-6-2,4,gender,gender,gender,,,1466,2783,0
+7-8-6-2-4,5,values,values,values,,,5866,2784,0
+7-8-6-2-1,5,beliefs,beliefs,beliefs,,,5864,2785,0
+7-8-6-2-5,5,personality,personality,personality,,,5867,2786,0
+7-8-6-2-3,5,self-advocacy,self-advocacy,self-advocacy,,,5865,2787,0
+8,1,Spell it,spell it,spell it,spell,,7,2788,0

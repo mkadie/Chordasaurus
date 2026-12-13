@@ -1,0 +1,464 @@
+[
+ {
+  "path": "Main PCB assembly / Main PCB assembly / main PCB 105.0 x 112.7 x 1.6 (holes 3.3, 3.4, 3.0, 2.2, 2.0)",
+  "name": "main PCB 105.0 x 112.7 x 1.6 (holes 3.3, 3.4, 3.0, 2.2, 2.0)",
+  "bbox": [
+   89.22,
+   105.39,
+   0.0,
+   194.27,
+   218.08,
+   1.6
+  ],
+  "vol": 18819.0,
+  "faces": 15
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / encoder body 12.5 x 12.5",
+  "name": "encoder body 12.5 x 12.5",
+  "bbox": [
+   93.66,
+   155.65,
+   1.6,
+   106.2,
+   168.16,
+   6.1
+  ],
+  "vol": 705.9,
+  "faces": 6
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / encoder bushing (est. dia 7)",
+  "name": "encoder bushing (est. dia 7)",
+  "bbox": [
+   96.56,
+   157.92,
+   6.1,
+   103.56,
+   164.92,
+   11.6
+  ],
+  "vol": 211.7,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / encoder shaft cap dia 8.6, top 18.0 above PCB",
+  "name": "encoder shaft cap dia 8.6, top 18.0 above PCB",
+  "bbox": [
+   95.77,
+   157.13,
+   11.6,
+   104.35,
+   165.71,
+   19.58
+  ],
+  "vol": 461.3,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / speaker dia 23.7 x 7.7",
+  "name": "speaker dia 23.7 x 7.7",
+  "bbox": [
+   168.89,
+   150.24,
+   1.6,
+   192.59,
+   173.94,
+   9.34
+  ],
+  "vol": 3412.5,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / motor 7.0 x 3.9 x 4.0",
+  "name": "motor 7.0 x 3.9 x 4.0",
+  "bbox": [
+   161.71,
+   165.61,
+   1.6,
+   165.58,
+   172.57,
+   5.65
+  ],
+  "vol": 109.1,
+  "faces": 6
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / LCD ribbon connector 9.7 x 3.6 x 2.5",
+  "name": "LCD ribbon connector 9.7 x 3.6 x 2.5",
+  "bbox": [
+   139.07,
+   157.11,
+   1.6,
+   142.63,
+   166.85,
+   4.13
+  ],
+  "vol": 87.8,
+  "faces": 6
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 1 surround dia 5.3 x 1.2 (calipers)",
+  "name": "button 1 surround dia 5.3 x 1.2 (calipers)",
+  "bbox": [
+   101.14,
+   119.12,
+   1.6,
+   106.41,
+   124.39,
+   2.8
+  ],
+  "vol": 26.2,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 1 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "name": "button 1 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "bbox": [
+   102.78,
+   120.76,
+   2.8,
+   104.78,
+   122.76,
+   3.1
+  ],
+  "vol": 0.9,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 2 surround dia 5.3 x 1.2 (calipers)",
+  "name": "button 2 surround dia 5.3 x 1.2 (calipers)",
+  "bbox": [
+   158.13,
+   123.34,
+   1.6,
+   163.4,
+   128.61,
+   2.8
+  ],
+  "vol": 26.2,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 2 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "name": "button 2 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "bbox": [
+   159.77,
+   124.97,
+   2.8,
+   161.77,
+   126.97,
+   3.1
+  ],
+  "vol": 0.9,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 3 surround dia 5.3 x 1.2 (calipers)",
+  "name": "button 3 surround dia 5.3 x 1.2 (calipers)",
+  "bbox": [
+   120.03,
+   124.39,
+   1.6,
+   125.3,
+   129.66,
+   2.8
+  ],
+  "vol": 26.2,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 3 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "name": "button 3 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "bbox": [
+   121.67,
+   126.02,
+   2.8,
+   123.67,
+   128.02,
+   3.1
+  ],
+  "vol": 0.9,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 4 surround dia 5.3 x 1.2 (calipers)",
+  "name": "button 4 surround dia 5.3 x 1.2 (calipers)",
+  "bbox": [
+   139.08,
+   126.33,
+   1.6,
+   144.35,
+   131.6,
+   2.8
+  ],
+  "vol": 26.2,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 4 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "name": "button 4 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "bbox": [
+   140.71,
+   127.96,
+   2.8,
+   142.71,
+   129.96,
+   3.1
+  ],
+  "vol": 0.9,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 5 surround dia 5.3 x 1.2 (calipers)",
+  "name": "button 5 surround dia 5.3 x 1.2 (calipers)",
+  "bbox": [
+   179.11,
+   134.35,
+   1.6,
+   184.38,
+   139.62,
+   2.8
+  ],
+  "vol": 26.2,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 5 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "name": "button 5 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "bbox": [
+   180.74,
+   135.98,
+   2.8,
+   182.74,
+   137.98,
+   3.1
+  ],
+  "vol": 0.9,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 6 surround dia 5.3 x 1.2 (calipers)",
+  "name": "button 6 surround dia 5.3 x 1.2 (calipers)",
+  "bbox": [
+   179.27,
+   184.1,
+   1.6,
+   184.54,
+   189.37,
+   2.8
+  ],
+  "vol": 26.2,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 6 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "name": "button 6 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "bbox": [
+   180.91,
+   185.73,
+   2.8,
+   182.91,
+   187.73,
+   3.1
+  ],
+  "vol": 0.9,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 7 surround dia 5.3 x 1.2 (calipers)",
+  "name": "button 7 surround dia 5.3 x 1.2 (calipers)",
+  "bbox": [
+   139.2,
+   192.44,
+   1.6,
+   144.47,
+   197.71,
+   2.8
+  ],
+  "vol": 26.2,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 7 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "name": "button 7 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "bbox": [
+   140.84,
+   194.08,
+   2.8,
+   142.84,
+   196.08,
+   3.1
+  ],
+  "vol": 0.9,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 8 surround dia 5.3 x 1.2 (calipers)",
+  "name": "button 8 surround dia 5.3 x 1.2 (calipers)",
+  "bbox": [
+   120.24,
+   194.32,
+   1.6,
+   125.51,
+   199.59,
+   2.8
+  ],
+  "vol": 26.2,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 8 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "name": "button 8 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "bbox": [
+   121.87,
+   195.95,
+   2.8,
+   123.87,
+   197.95,
+   3.1
+  ],
+  "vol": 0.9,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 9 surround dia 5.3 x 1.2 (calipers)",
+  "name": "button 9 surround dia 5.3 x 1.2 (calipers)",
+  "bbox": [
+   158.21,
+   195.1,
+   1.6,
+   163.48,
+   200.37,
+   2.8
+  ],
+  "vol": 26.2,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 9 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "name": "button 9 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "bbox": [
+   159.85,
+   196.74,
+   2.8,
+   161.85,
+   198.74,
+   3.1
+  ],
+  "vol": 0.9,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 10 surround dia 5.3 x 1.2 (calipers)",
+  "name": "button 10 surround dia 5.3 x 1.2 (calipers)",
+  "bbox": [
+   101.17,
+   199.15,
+   1.6,
+   106.44,
+   204.42,
+   2.8
+  ],
+  "vol": 26.2,
+  "faces": 3
+ },
+ {
+  "path": "Main PCB assembly / Main PCB assembly / button 10 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "name": "button 10 centre dia 2.0, top 1.5 above PCB (calipers)",
+  "bbox": [
+   102.8,
+   200.79,
+   2.8,
+   104.8,
+   202.79,
+   3.1
+  ],
+  "vol": 0.9,
+  "faces": 3
+ },
+ {
+  "path": "Screen / Screen / TFT panel 33.9 x 51.6 x 2.5",
+  "name": "TFT panel 33.9 x 51.6 x 2.5",
+  "bbox": [
+   49.72,
+   145.43,
+   0.0,
+   83.57,
+   197.03,
+   2.5
+  ],
+  "vol": 4366.6,
+  "faces": 6
+ },
+ {
+  "path": "Screen / Screen / dark glass area 33.7 x 49.0",
+  "name": "dark glass area 33.7 x 49.0",
+  "bbox": [
+   49.72,
+   147.38,
+   2.45,
+   83.42,
+   196.38,
+   2.55
+  ],
+  "vol": 165.1,
+  "faces": 6
+ },
+ {
+  "path": "Screen / Screen / ribbon (FPC) 21.9 wide, 19.1 out as lying (folded)",
+  "name": "ribbon (FPC) 21.9 wide, 19.1 out as lying (folded)",
+  "bbox": [
+   56.78,
+   197.03,
+   0.0,
+   78.68,
+   216.13,
+   0.3
+  ],
+  "vol": 125.5,
+  "faces": 6
+ },
+ {
+  "path": "Dual ribbon connector PCB / Dual ribbon connector PCB / dual ribbon PCB 16.6 x 20.3 x 1.6",
+  "name": "dual ribbon PCB 16.6 x 20.3 x 1.6",
+  "bbox": [
+   201.68,
+   145.57,
+   0.0,
+   218.23,
+   165.87,
+   1.6
+  ],
+  "vol": 537.5,
+  "faces": 6
+ },
+ {
+  "path": "Dual ribbon connector PCB / Dual ribbon connector PCB / ribbon connector 1 10.9 x 4.5 x 2.0",
+  "name": "ribbon connector 1 10.9 x 4.5 x 2.0",
+  "bbox": [
+   204.61,
+   154.37,
+   1.6,
+   215.59,
+   159.01,
+   3.57
+  ],
+  "vol": 96.3,
+  "faces": 6
+ },
+ {
+  "path": "Dual ribbon connector PCB / Dual ribbon connector PCB / ribbon connector 2 11.0 x 4.4 x 1.9",
+  "name": "ribbon connector 2 11.0 x 4.4 x 1.9",
+  "bbox": [
+   204.6,
+   148.63,
+   1.6,
+   215.58,
+   153.09,
+   3.54
+  ],
+  "vol": 93.8,
+  "faces": 6
+ }
+]

@@ -1,0 +1,36 @@
+02:12:51 [Device one (green)] === Device one (green) (uno-q.local) ===
+02:12:57 [Device one (green)] dot 1 pressed
+02:13:03 [Device one (green)] dot 2 pressed
+02:13:09 [Device one (green)] dot 3 pressed
+02:13:14 [Device one (green)] dot 4 pressed
+02:13:20 [Device one (green)] dot 5 pressed
+02:13:26 [Device one (green)] dot 6 pressed
+02:13:32 [Device one (green)] dot 7 pressed
+02:13:38 [Device one (green)] dot 8 pressed
+02:13:43 [Device one (green)] right thumb: say buffer
+02:13:54 [Device one (green)] both thumbs: clear
+PCM free
+02:13:59 [Device one (green)] tone tone20
+02:14:01 [Device one (green)] tone tone40
+02:14:04 [Device one (green)] tone tone_pre20
+02:14:07 [Device one (green)] tone tone_pre40
+02:14:14 [Device one (green)] service back: bridge: linked, status pushed, amp on (mixer ok, volume 93)
+02:14:16 [Device one (green)] commits logged during the demo:
+02:14:19 [Device two (orange)] === Device two (orange) (192.168.4.102) ===
+02:14:25 [Device two (orange)] dot 1 pressed
+02:14:31 [Device two (orange)] dot 2 pressed
+02:14:37 [Device two (orange)] dot 3 pressed
+02:14:42 [Device two (orange)] dot 4 pressed
+02:14:48 [Device two (orange)] dot 5 pressed
+02:14:54 [Device two (orange)] dot 6 pressed
+02:15:00 [Device two (orange)] dot 7 pressed
+02:15:05 [Device two (orange)] dot 8 pressed
+02:15:11 [Device two (orange)] right thumb: say buffer
+02:15:22 [Device two (orange)] both thumbs: clear
+PCM free
+02:15:27 [Device two (orange)] tone tone20
+02:15:30 [Device two (orange)] tone tone40
+02:15:33 [Device two (orange)] tone tone_pre20
+02:15:37 [Device two (orange)] tone tone_pre40
+02:15:44 [Device two (orange)] service back: bridge: linked, status pushed, amp on (mixer ok, volume 90, display ST7789)
+02:15:46 [Device two (orange)] commits logged during the demo:

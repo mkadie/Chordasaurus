@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.hil.env
+.hil-*.env
+mech/*/out/*.stl
+mech/*/out/*.step
+hw/fusion/out/
+
+# raw acoustic takes live outside the repo (~/chord_braille_data); only summaries are versioned
+tools/speakerfr/results/**/*.wav
+tools/speakerfr/results/**/rec_s*.npz
+tools/speakerfr/results/**/floor_*
+tools/speakerfr/*.wav
+.build/
+# 4B 'simulated person' answers, void (position bias, RESULTS 2026-12-04): ~40 MB, kept on the PC that made them
+# tests/test_hid_gadget.py run on Windows writes its fake calls log to a mangled temp path in the repo root
+/C*Users*calls.log

@@ -1,0 +1,20 @@
+# The device brain on the UNO Q host: aac/app/main.py headless (SDL dummy video), listening to the
+# App Lab relay on UDP 5058, speaking through Piper (chord-braille-piper.service) and the line-out.
+# Installed by setup/unoq/install.sh with the @...@ fields filled in. Stop it before running the
+# desktop pygame app or bin/boardcheck: all three bind UDP 5058.
+[Unit]
+Description=chord_braille AAC device app (headless)
+After=chord-braille-piper.service
+Wants=chord-braille-piper.service
+
+[Service]
+Environment=SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=alsa CHORD_BRAILLE_PIPER=http://127.0.0.1:@PORT@
+ExecStartPre=@REPO@/setup/unoq/audio-wait.sh
+ExecStartPre=@REPO@/setup/unoq/audio-route.sh
+ExecStart=@VENV@/bin/python @REPO@/aac/app/main.py --window
+WorkingDirectory=@REPO@
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

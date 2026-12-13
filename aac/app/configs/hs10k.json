@@ -1,0 +1,31 @@
+{
+  "name": "hs10k",
+  "about": "The '10,000 phrases you need for high school' configuration. Base layer is the high-school word tree (aac/library/hs-words): 7 categories + Spell it (1 People, 4 Actions, 2 Describing, 5 Little words, 3 Needs, 6 Things places and time, 7 My topics, 8 Spell it; LIBRARY.md, 2026-12-04). 1,843 nodes, depth <= 5; it grows in place (appends never move learned paths).",
+  "base": {"tree": "hs-words", "title": "High school words", "commit": "compose"},
+  "word_trees": [
+    {"tree": "hs-research", "title": "High school research tree"},
+    {"tree": "tradeshow-research", "title": "Trade show research tree"}
+  ],
+  "word_trees_about": "Settings > Word tree. Alternates to the base tree, from the audience research (AAC-Findability-Vocabulary-Research, 2026-12-04): built from sentences a local model imagined for each audience, sorted into the same 7 categories + Spell it, each word moved to the category where simulated people looked for it. Same top-level keys as hs-words. Simulated, not tried by real users.",
+  "lists": {
+    "1": {"title": "Phrases", "user_list": "Phrases"},
+    "2": {"tree": "general-adult", "title": "Core phrases", "commit": "speak"},
+    "3": {"title": "Spell it", "spell": true},
+    "6": {"tree": "math", "title": "Math", "commit": "compose"},
+    "8": {"tree": "event-au2027", "title": "AU 2027 booth", "commit": "speak"}
+  },
+  "device": {
+    "1": "repeat",
+    "4": "stop",
+    "2": "louder",
+    "5": "quieter",
+    "3": "save",
+    "7": "help",
+    "8": "braille"
+  },
+  "spell": {"select": "SR", "hold_ms": 350, "overlap_ms": 120, "skip_vowels": false, "adapt": false, "tree_words": "keep"},
+  "release_ms": 300,
+  "echo": true,
+  "voice": "en_US-lessac-medium",
+  "braille_grade": 2
+}

@@ -1,0 +1,69 @@
+# Shelves 1-7: the general core, shared by every adult profile.
+# Children are listed most-used first; keys are assigned automatically.
+# Each shelf label is itself sayable: press and release the shelf key alone.
+# Shelf keys are pinned: Yes/No on the two index fingers (1/4), Wants/Help on
+# the middles (2/5), Hello/Question on the rings (3/6), Feelings on the left
+# pinky (7); shelf 8 (right pinky) is the swappable topic shelf.
+
+Yes | say=Yes. | icon=thumbs_up | key=1
+  Okay | say=Okay. | icon=ok_hand
+  Yes, please | say=Yes, please. | icon=thumbs_up
+  I don't know | say=I don't know. | icon=shrug
+  Maybe | say=Maybe. | icon=scale
+  I understand | say=I understand. | icon=light_bulb
+  I agree | say=I agree. | icon=handshake
+  That's right | say=That's right. | icon=check_mark
+
+Wants | say=I want something. | icon=pointing_hand | key=2
+  Bathroom | say=I need the bathroom. | icon=toilet
+  Drink | say=I want a drink. | icon=cup_with_straw
+  Food | say=I'm hungry. | icon=fork_and_knife
+  Break | say=I need a break. | icon=pause
+  More | say=More, please. | icon=plus
+  Go | say=I want to go. | icon=door
+  Something else | say=I want something different. | icon=shuffle
+
+Hello | say=Hello! | icon=waving_hand | key=3
+  Thank you | say=Thank you. | icon=folded_hands
+  Goodbye | say=Goodbye. | icon=waving_hand
+  How are you? | say=How are you? | icon=smiling_face
+  Nice to meet you | say=Nice to meet you. | icon=handshake
+  Please | say=Please. | icon=folded_hands
+  Sorry | say=I'm sorry. | icon=pensive_face
+  Excuse me | say=Excuse me. | icon=raised_hand
+
+No | say=No. | icon=thumbs_down | key=4
+  Wait | say=Please wait, I'm still talking. | icon=hourglass
+  Stop | say=Stop. | icon=stop_sign
+  No, thank you | say=No, thank you. | icon=thumbs_down
+  Not now | say=Not now. | icon=clock
+  I don't understand | say=I don't understand. | icon=question_mark
+  That's not right | say=That's not right. | icon=cross_mark
+  Don't do that | say=Please don't do that. | icon=prohibited
+
+Help | say=Help! | icon=sos | key=5
+  Help me | say=Can you help me? | icon=raised_hand
+  Emergency | say=This is an emergency. Get help now. | icon=ambulance
+  Pain | say=I'm in pain. | icon=bandage
+  I feel sick | say=I don't feel well. | icon=nauseated_face
+  Move me | say=Please help me change position. | icon=wheelchair
+  Medicine | say=I need my medicine. | icon=pill
+  Call someone | say=Please call someone for me. | icon=telephone
+
+Question | say=I have a question. | icon=question_mark | key=6
+  What? | say=What is it? | icon=question_mark
+  Where? | say=Where is it? | icon=map_pin
+  Who? | say=Who is it? | icon=bust
+  How? | say=How does it work? | icon=gear
+  When? | say=When is it? | icon=calendar
+  Why? | say=Why? | icon=thinking_face
+  Say again | say=Can you say that again? | icon=repeat
+
+Feelings | say=Let me tell you how I feel. | icon=heart | key=7
+  Happy | say=I'm happy. | icon=smiling_face
+  Tired | say=I'm tired. | icon=sleepy_face
+  Frustrated | say=I'm frustrated. | icon=persevering_face
+  Sad | say=I'm sad. | icon=crying_face
+  Excited | say=I'm excited! | icon=star_struck
+  Worried | say=I'm worried. | icon=worried_face
+  Angry | say=I'm angry. | icon=angry_face

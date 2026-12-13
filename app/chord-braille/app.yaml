@@ -1,0 +1,3 @@
+name: chord braille
+icon: "⌨️"
+description: Chord keyboard firmware (keys, encoder, haptics, TFT status) and the Bridge relay to the desktop app.

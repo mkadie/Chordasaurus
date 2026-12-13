@@ -1,0 +1,34 @@
+braille-q rev3 - JLCPCB quote pack (built 2026-10-28 from the 28 Oct Fusion CAM output)
+
+PER BOARD (folder braille-q-primary-rev3 / braille-q-bottom-rev3)
+  *_gerber_JLC.zip   -> "Add gerber file"           (flat zip, drill split into -PTH / -NPTH)
+  *_BOM_JLC.xlsx     -> assembly "BOM" upload      (.csv is the same data; "Not assembled" sheet is for you)
+  *_CPL_JLC.csv      -> assembly "CPL" upload      (Designator, Mid X, Mid Y, Layer, Rotation; mm, top view)
+
+GERBER CHECK
+  Gerbers are byte-identical to the 25 Oct set that was fully checked; only timestamps and the partlist
+  changed (FID1-6 now listed). Re-run today: drill hits 98/98 and 52/52, all pads have mask openings,
+  paste only on SMD pads, fiducials clean, outline closed.
+  Minor: some silk strokes are 0.150 mm; JLC's stated minimum is 0.153 mm - expect them to print, possibly
+  faint. Silk crossing pad openings (151 spots primary-top) gets clipped.
+
+PCB OPTIONS (both boards)
+  2 layers, 110 x 102 mm, FR-4 1.6 mm, 1 oz, min track/space 6/6 mil, min hole 0.3 mm (vias 0.35).
+  Surface finish: ENIG on the primary (0.5 mm FPC, MSOP, 1.27 mm J1). Bottom: HASL lead-free is fine.
+  Mark on PCB / order number: choose "Remove Mark" (paid) - there is no JLCJLCJLCJLC text on the boards.
+
+ASSEMBLY
+  Primary: TOP SIDE ONLY (J1A/J1B are DNP since 28 Oct). 67 SMT + 2 THT (ENC1, SPK4).
+           Economic PCBA for the SMT + hand-solder ENC1/SPK4, or Standard PCBA to have JLC do the THT too.
+  Bottom:  top-side SMT only (24 parts). The four J4 headers are THT on the BOTTOM (UNO Q) side:
+           either Standard PCBA with THT, or Economic PCBA for the SMT and solder the headers yourself.
+  J1A/J1B: DNP. Bought from Mouser (Samtec FTSH-130-01-L-DV, 200-FTSH13001LDV, 2 per board) and hand-soldered
+           on the bottom side: J1A pin 1 at (45.59, 60.58), J1B pin 1 at (45.59, 13.72).
+  LCD1 HS20HS072RX (C5329582): not an assembly part - order from LCSC, 1 per board.
+  ROTATIONS: values are Fusion's. In JLC's placement preview, check pin 1 / orientation on:
+           U2, U4, Q1, DISP3, U$14 and the switches - fix any in the preview.
+  Not assembled (by design): J1A, J1B, R15, R16, R35, DISPLAY, DISPLAY1, ALI_TOUCHSCREEN, JSPI, test pads, fiducials.
+
+REBUILD
+  python3 scripts/make_jlc.py <primary_Manufacturing_Output.zip> <bottom_Manufacturing_Output.zip> <outdir>
+  (needs the rev3 .brd files for the J4 strip centroids; paths at the top of make_jlc.py)

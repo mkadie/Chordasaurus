@@ -1,0 +1,132 @@
+#!/usr/bin/env python3
+"""CPU vs GPU for the speaker DSP — run ON the UNO Q, governor `performance`.
+
+Hypothesis (T-Rex, 2026-10-09): the GPU should beat the CPU on DSP math if the
+library is good, unless the CPU has built-in DSP support. Two facts frame it:
+
+  * The A53 has NEON (Advanced SIMD) — that IS built-in DSP math support, and
+    numpy/scipy use it.
+  * The sibling project measured the GPU at 0.54x the CPU through the installed
+    OpenCL stack — on a vision model, not on DSP. This bench measures DSP.
+
+So the bench reports both workloads (see aac/dsp/kernels.py):
+  A  run-time: one stream, 256-sample blocks, 6 biquads — latency per block
+  B  tuning:   K candidates x 6 biquads over one sweep, + FFT — throughput
+and for the GPU, the transfer cost separately from the kernel, because for
+small blocks the copy is usually the whole story.
+
+Every GPU result is checked against the CPU reference (max abs error printed);
+a fast wrong answer is a FAIL. Percentiles, not means (CONVENTIONS.md).
+
+Usage:  bin/dspbench [--candidates 64] [--reps 50] [--cpu-only]
+GPU path needs: pip install --break-system-packages pyopencl  (and a working
+OpenCL ICD — `clinfo` should list the Adreno).
+"""
+import argparse, json, pathlib, sys, time
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "aac" / "dsp"))
+
+GPU_KERNEL = r"""
+// One work-item per candidate: the cascade is sequential in time, parallel in k.
+__kernel void cascade(__global const float *x, __global const float *sos,
+                      __global float *y, const int n, const int s) {
+    int k = get_global_id(0);
+    for (int t = 0; t < n; t++) y[k*n + t] = x[k*n + t];
+    for (int j = 0; j < s; j++) {
+        __global const float *c = sos + (k*s + j)*5;
+        float z1 = 0.f, z2 = 0.f;
+        for (int t = 0; t < n; t++) {
+            float xi = y[k*n + t];
+            float yi = c[0]*xi + z1;
+            z1 = c[1]*xi - c[3]*yi + z2;
+            z2 = c[2]*xi - c[4]*yi;
+            y[k*n + t] = yi;
+        }
+    }
+}
+"""
+
+def pct(v):
+    v = sorted(v); n = len(v)
+    return {p: v[min(n - 1, int(p / 100 * n))] for p in (50, 95, 99)}
+
+def timed(fn, reps):
+    out = []
+    for _ in range(reps):
+        t = time.perf_counter(); fn(); out.append((time.perf_counter() - t) * 1e3)
+    return pct(out)
+
+def make_inputs(k, n):
+    import numpy as np
+    import kernels as K
+    rng = np.random.default_rng(1)
+    x = rng.standard_normal((k, n)).astype(np.float32) * 0.1
+    sos = np.stack([np.stack([K.highpass(250)] + [
+        K.peaking(f, g, q) for f, g, q in zip(
+            rng.uniform(800, 6000, 5), rng.uniform(-6, 9, 5), rng.uniform(0.5, 3, 5))])
+        for _ in range(k)]).astype(np.float32)
+    return x, sos
+
+def cpu(k, n, reps):
+    import kernels as K
+    from scipy.signal import sosfilt
+    x, sos = make_inputs(k, n)
+    sos_scipy = [ [[c[0], c[1], c[2], 1.0, c[3], c[4]] for c in cand] for cand in sos ]
+    r = {"numpy_vectorised_ms": timed(lambda: K.biquad_cascade(x, sos), max(3, reps // 10)),
+         "scipy_sosfilt_ms": timed(lambda: [sosfilt(sos_scipy[i], x[i]) for i in range(k)], reps)}
+    return r, x, sos
+
+def gpu(k, n, reps, x, sos):
+    import numpy as np
+    import pyopencl as cl
+    import kernels as K
+    ctx = cl.create_some_context(interactive=False); q = cl.CommandQueue(ctx)
+    dev = ctx.devices[0]
+    prg = cl.Program(ctx, GPU_KERNEL).build()
+    mf = cl.mem_flags; y = np.empty_like(x)
+    def full():
+        bx = cl.Buffer(ctx, mf.READ_ONLY | mf.COPY_HOST_PTR, hostbuf=x)
+        bs = cl.Buffer(ctx, mf.READ_ONLY | mf.COPY_HOST_PTR, hostbuf=sos)
+        by = cl.Buffer(ctx, mf.WRITE_ONLY, y.nbytes)
+        prg.cascade(q, (k,), None, bx, bs, by, np.int32(n), np.int32(sos.shape[1]))
+        cl.enqueue_copy(q, y, by); q.finish()
+    bx = cl.Buffer(ctx, mf.READ_ONLY | mf.COPY_HOST_PTR, hostbuf=x)
+    bs = cl.Buffer(ctx, mf.READ_ONLY | mf.COPY_HOST_PTR, hostbuf=sos)
+    by = cl.Buffer(ctx, mf.WRITE_ONLY, y.nbytes)
+    def kernel_only():
+        prg.cascade(q, (k,), None, bx, bs, by, np.int32(n), np.int32(sos.shape[1])); q.finish()
+    full()
+    ref, _ = K.biquad_cascade(x, sos)
+    err = float(np.max(np.abs(y - ref)))
+    return {"device": dev.name, "with_transfers_ms": timed(full, reps),
+            "kernel_only_ms": timed(kernel_only, reps), "max_abs_err_vs_cpu": err,
+            "correct": err < 1e-3}
+
+def governor():
+    try:
+        return pathlib.Path("/sys/devices/system/cpu/cpu0/cpufreq/scaling_governor").read_text().strip()
+    except OSError:
+        return "unknown"
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--candidates", type=int, default=64)
+    ap.add_argument("--reps", type=int, default=50)
+    ap.add_argument("--cpu-only", action="store_true")
+    a = ap.parse_args()
+    report = {"governor": governor(), "workloads": {}}
+    if report["governor"] != "performance":
+        print("WARN governor is", report["governor"], "- run ./hil perf; timings are void", file=sys.stderr)
+    for name, k, n in (("A_runtime_block", 1, 256), ("B_tuning_population", a.candidates, 32768)):
+        r, x, sos = cpu(k, n, a.reps)
+        if not a.cpu_only:
+            try:
+                r["gpu"] = gpu(k, n, a.reps, x, sos)
+            except Exception as e:          # no pyopencl, no ICD, build failure
+                r["gpu"] = {"error": f"{type(e).__name__}: {e}"}
+        report["workloads"][name] = {"k": k, "n": n, **r}
+    print(json.dumps(report, indent=1))
+
+if __name__ == "__main__":
+    main()

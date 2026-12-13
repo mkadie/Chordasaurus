@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# Build the STM32 firmware ON THE UNO Q ITSELF -- no dev machine needed (Software_Bringup.md, 2026-12-03).
+# The board image ships arduino-cli, the arduino:zephyr core and the Router Bridge libraries (App Lab keeps
+# them in ~/.arduino15/internal); this compiles firmware/chord-braille for "Immediate" startup mode, the same
+# build tools/fw/build.sh makes on a dev machine. Measured on clear_case: 1 min 42 s, 132 656 bytes.
+#
+#   bin/build-firmware                 # ST7789 ribbon (FPC) panel -> /tmp/fw
+#   TFT=st7735 bin/build-firmware      # 1.8" ST7735 128x160 module (-DTFT_DEFAULT_ST7735)
+#   OUT=/tmp/fw-test bin/build-firmware
+#   then: bin/flash-immediate /tmp/fw
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+SKETCH="$ROOT/firmware/chord-braille"
+OUT="${OUT:-/tmp/fw}"
+TFT="${TFT:-st7789}"
+case "$TFT" in st7789) FLAGS="";; st7735) FLAGS="-DTFT_DEFAULT_ST7735";; *) echo "TFT must be st7789 or st7735"; exit 1;; esac
+compat=$(tr '\0' ' ' < /sys/firmware/devicetree/base/compatible 2>/dev/null || true)
+case "$compat" in *arduino,imola*) ;; *) echo "not an UNO Q ($compat) -- on a dev machine use tools/fw/build.sh"; exit 2;; esac
+command -v arduino-cli >/dev/null || { echo "arduino-cli missing (it ships with the UNO Q image)"; exit 1; }
+cmd=(arduino-cli compile --fqbn "arduino:zephyr:unoq:wait_linux_boot=no" --build-path "$OUT")
+[ -n "$FLAGS" ] && cmd+=(--build-property "build.extra_flags=$FLAGS")
+for l in Arduino_RouterBridge Arduino_RPClite MsgPack ArxContainer ArxTypeTraits DebugLog; do
+  d=$(ls -d "$HOME/.arduino15/internal/${l}_"* 2>/dev/null | sort -V | tail -1 || true)
+  [ -n "$d" ] || { echo "library $l not in ~/.arduino15/internal -- start any App Lab app once (it installs them), then retry"; exit 1; }
+  cmd+=(--library "$d")
+done
+mkdir -p "$OUT"
+echo "== building $(grep -o 'FW_VERSION "[^"]*"' "$SKETCH/chord-braille.ino") for panel $TFT -> $OUT (about 2 minutes)"
+"${cmd[@]}" "$SKETCH" 2>&1 | grep -E "Sketch uses|Global variables|rror" || true
+[ -f "$OUT/chord-braille.ino.elf-zsk.bin" ] || { echo "build failed: no $OUT/chord-braille.ino.elf-zsk.bin"; exit 1; }
+ls -la "$OUT/chord-braille.ino.elf-zsk.bin"
+echo "== next: $ROOT/bin/flash-immediate $OUT"

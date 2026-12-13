@@ -1,0 +1,7 @@
+profiles:
+  default:
+    fqbn: arduino:zephyr:unoq   # NOTE 2026-11-18: arduino-app-cli 0.14.1 overrides this with wait_linux_boot=app (the sketch starts only when the app starts); see docs/BRINGUP-BOARDS.md §7
+    platforms:
+      - platform: arduino:zephyr
+    libraries:
+default_profile: default

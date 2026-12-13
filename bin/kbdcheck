@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""Is this board a USB keyboard right now? Runs ON the UNO Q (read-only unless --type).
+
+    bin/kbdcheck                 controller role, gadget g1 functions and binding, FunctionFS mount, daemon state
+    bin/kbdcheck --type "hi\\n"   also ask the daemon to type (only lands somewhere when a computer is enabled)
+
+Finishes what bin/hidcheck (2026-10-06) could not: hidcheck proved the FunctionFS chain up to the bind and
+stopped there because the ssh link rode the controller under test. The product path needs no network: the
+board is plugged into the computer by USB-C, the image's adbd builds gadget g1, setup/unoq/hid-gadget.sh adds
+ffs.hid0 and binds, aac/app/hidkbd.py serves it (RESULTS 2026-12-02).
+"""
+import json, os, pathlib, subprocess, sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "aac" / "app"))
+from hidkbd import KeyboardClient, MOUNT  # noqa: E402
+
+G = pathlib.Path("/sys/kernel/config/usb_gadget/g1")
+
+
+def rd(p):
+    try:
+        return pathlib.Path(p).read_text().strip()
+    except OSError:
+        return None
+
+
+def main():
+    text = None
+    if len(sys.argv) > 2 and sys.argv[1] == "--type":
+        text = sys.argv[2].encode("utf-8").decode("unicode_escape")
+    udcs = os.listdir("/sys/class/udc") if os.path.isdir("/sys/class/udc") else []
+    role = rd("/sys/class/usb_role/4e00000.usb-role-switch/role")
+    print(f"controller role   {role}   udc {udcs or 'none (host mode: nothing on USB-C is a computer)'}")
+    if G.is_dir():
+        fns = sorted(p.name for p in (G / "functions").iterdir()) if (G / "functions").is_dir() else []
+        cfg = sorted(p.name for p in (G / "configs" / "c.1").iterdir() if p.is_symlink()) if (G / "configs" / "c.1").is_dir() else []
+        print(f"gadget g1         id {rd(G / 'idVendor')}:{rd(G / 'idProduct')}  functions {fns}  in c.1 {cfg}")
+        print(f"bound to UDC      {rd(G / 'UDC') or 'NOT BOUND'}")
+    else:
+        print("gadget g1         absent (adbd found no UDC at boot: boot the board on the computer's cable)")
+    mounts = [ln for ln in open("/proc/mounts") if " functionfs " in ln]
+    print("functionfs        " + ("; ".join(ln.split()[1] for ln in mounts) if mounts else "none mounted"))
+    ep = sorted(p.name for p in pathlib.Path(MOUNT).iterdir()) if os.path.isdir(MOUNT) else []
+    print(f"{MOUNT:<17} {ep or 'no files'}   (ep1 present = descriptors written = ready to bind)")
+    for unit, user in (("chord-braille-hid-gadget.service", False), ("chord-braille-hid.service", True)):
+        cmd = ["systemctl"] + (["--user"] if user else []) + ["is-active", unit]
+        env = dict(os.environ, XDG_RUNTIME_DIR=f"/run/user/{os.getuid()}") if user else None
+        st = subprocess.run(cmd, capture_output=True, text=True, env=env).stdout.strip()
+        print(f"{unit:<36} {st or 'unknown'}")
+    c = KeyboardClient()
+    st = c.status()
+    print("daemon            " + (json.dumps(st) if st else "no answer on UDP 5059 (chord-braille-hid.service down?)"))
+    if text is not None and st:
+        c.type(text)
+        import time; time.sleep(0.5)
+        print("after --type      " + json.dumps(c.status()))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,13 @@
+# Piper TTS as its own process (GPL-3.0 piper-tts stays out of our code), loopback only.
+# Installed by setup/unoq/install.sh with the @...@ fields filled in.
+[Unit]
+Description=chord_braille Piper TTS service
+After=network.target
+
+[Service]
+ExecStart=@VENV@/bin/python -m piper.http_server -m @VOICE@ --data-dir @VOICES@ --host 127.0.0.1 --port @PORT@
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target

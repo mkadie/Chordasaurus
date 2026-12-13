@@ -1,0 +1,194 @@
+@title Math — building-block list using the library method
+@profile student through high school; opened with left thumb + 6
+@kind math
+# label = what the screen shows; say = how it is spoken; text = what is written.
+# Keys pinned: 1 numbers, 4 operations, 2 algebra, 5 grouping and powers,
+# 3 compare, 6 geometry and trig, 7 statistics and calculus, 8 my formulas.
+
+Numbers | say=number | text="" | key=1
+  0 to 4 | say=zero to four | text=""
+    0 | say=zero | text=0
+    1 | say=one | text=1
+    2 | say=two | text=2
+    3 | say=three | text=3
+    4 | say=four | text=4
+  5 to 9 | say=five to nine | text=""
+    5 | say=five | text=5
+    6 | say=six | text=6
+    7 | say=seven | text=7
+    8 | say=eight | text=8
+    9 | say=nine | text=9
+  10, 20, 30… | say=tens | text=""
+    10 | say=ten | text=10
+    20 | say=twenty | text=20
+    30 | say=thirty | text=30
+    50 | say=fifty | text=50
+    100 | say=one hundred | text=100
+  Big numbers | say=big numbers | text=""
+    hundred | say=hundred | text=00
+    thousand | say=thousand | text=,000
+    million | say=million | text=" million"
+    billion | say=billion | text=" billion"
+  . − % ° | say=point and signs | text=""
+    . | say=point | text=.
+    − (negative) | say=negative | text=−
+    % | say=percent | text=%
+    ° | say=degrees | text=°
+    , | say=comma | text=,
+  Fractions | say=fractions | text=""
+    ½ | say=one half | text=½
+    ⅓ | say=one third | text=⅓
+    ¼ | say=one quarter | text=¼
+    ¾ | say=three quarters | text=¾
+    a/b | say=over | text=/
+  Constants | say=constants | text=""
+    π | say=pi | text=π
+    e | say=e | text=e
+    ∞ | say=infinity | text=∞
+    i | say=i | text=i
+
+Operations | say=operation | text="" | key=4
+  + | say=plus | text=" + "
+  − | say=minus | text=" − "
+  × | say=times | text=" × "
+  ÷ | say=divided by | text=" ÷ "
+  = | say=equals | text=" = "
+  ± | say=plus or minus | text=" ± "
+  ! | say=factorial | text=!
+
+Algebra | say=algebra | text="" | key=2
+  x y z | say=variables | text=""
+    x | say=x | text=x
+    y | say=y | text=y
+    z | say=z | text=z
+    n | say=n | text=n
+    a | say=a | text=a
+    b | say=b | text=b
+  More letters | say=more letters | text=""
+    c | say=c | text=c
+    k | say=k | text=k
+    m | say=m | text=m
+    t | say=t | text=t
+    r | say=r | text=r
+  Functions | say=functions | text=""
+    f(x) | say=f of x | text=f(x)
+    g(x) | say=g of x | text=g(x)
+    f⁻¹(x) | say=f inverse of x | text=f⁻¹(x)
+    domain | say=domain | text=domain
+    range | say=range | text=range
+  Expressions | say=expressions | text=""
+    x² | say=x squared | text=x²
+    2x | say=two x | text=2x
+    x + 1 | say=x plus one | text=x + 1
+    (x + 1)(x − 1) | say=x plus one times x minus one | text=(x + 1)(x − 1)
+    ax² + bx + c | say=a x squared plus b x plus c | text=ax² + bx + c
+  Lines | say=lines | text=""
+    y = mx + b | say=y equals m x plus b | text=y = mx + b
+    slope | say=slope | text=m
+    (x, y) | say=the point x comma y | text=(x, y)
+    y − y₁ = m(x − x₁) | say=point slope form | text=y − y₁ = m(x − x₁)
+    intercept | say=intercept | text=b
+  Actions | say=what to do | text=""
+    solve | say=solve for | text="solve "
+    simplify | say=simplify | text="simplify "
+    factor | say=factor | text="factor "
+    expand | say=expand | text="expand "
+    evaluate | say=evaluate | text="evaluate "
+  Logs | say=logarithms | text=""
+    log | say=log | text="log "
+    ln | say=natural log | text="ln "
+    eˣ | say=e to the x | text=eˣ
+    log base | say=log base | text=log_
+
+Grouping and powers | say=grouping | text="" | key=5
+  ( ) | say=parentheses | text=""
+    ( | say=open parenthesis | text=(
+    ) | say=close parenthesis | text=)
+    [ | say=open bracket | text=[
+    ] | say=close bracket | text=]
+    { | say=open brace | text={
+    } | say=close brace | text=}
+  Powers | say=powers | text=""
+    ² | say=squared | text=²
+    ³ | say=cubed | text=³
+    ^ | say=to the power of | text=^
+    ⁻¹ | say=inverse | text=⁻¹
+  Roots | say=roots | text=""
+    √ | say=square root of | text=√
+    ∛ | say=cube root of | text=∛
+    ⁿ√ | say=n-th root of | text=ⁿ√
+  \|x\| | say=absolute value | text=\|
+
+Compare | say=compare | text="" | key=3
+  < | say=is less than | text=" < "
+  > | say=is greater than | text=" > "
+  ≤ | say=is less than or equal to | text=" ≤ "
+  ≥ | say=is greater than or equal to | text=" ≥ "
+  ≠ | say=is not equal to | text=" ≠ "
+  ≈ | say=is approximately | text=" ≈ "
+  ∝ | say=is proportional to | text=" ∝ "
+
+Geometry and trig | say=geometry and trig | text="" | key=6
+  sin cos tan | say=trig functions | text=""
+    sin | say=sine | text="sin "
+    cos | say=cosine | text="cos "
+    tan | say=tangent | text="tan "
+  csc sec cot | say=reciprocal trig | text=""
+    csc | say=cosecant | text="csc "
+    sec | say=secant | text="sec "
+    cot | say=cotangent | text="cot "
+  Inverse trig | say=inverse trig | text=""
+    sin⁻¹ | say=inverse sine | text="sin⁻¹ "
+    cos⁻¹ | say=inverse cosine | text="cos⁻¹ "
+    tan⁻¹ | say=inverse tangent | text="tan⁻¹ "
+  Angles | say=angles | text=""
+    θ | say=theta | text=θ
+    α | say=alpha | text=α
+    β | say=beta | text=β
+    ∠ | say=angle | text=∠
+    rad | say=radians | text=" rad"
+  Shapes | say=shape relations | text=""
+    △ | say=triangle | text=△
+    ⊥ | say=is perpendicular to | text=" ⊥ "
+    ∥ | say=is parallel to | text=" ∥ "
+    ≅ | say=is congruent to | text=" ≅ "
+    ∼ | say=is similar to | text=" ∼ "
+  Measures | say=measures | text=""
+    area | say=area | text=A
+    perimeter | say=perimeter | text=P
+    volume | say=volume | text=V
+    circumference | say=circumference | text=C
+    hypotenuse | say=hypotenuse | text=c
+  Formulas | say=formulas | text=""
+    a² + b² = c² | say=a squared plus b squared equals c squared | text=a² + b² = c²
+    sin²θ + cos²θ = 1 | say=sine squared theta plus cosine squared theta equals one | text=sin²θ + cos²θ = 1
+    A = πr² | say=area equals pi r squared | text=A = πr²
+    C = 2πr | say=circumference equals two pi r | text=C = 2πr
+
+Statistics and calculus | say=statistics and calculus | text="" | key=7
+  Statistics | say=statistics | text=""
+    mean | say=mean | text=mean
+    median | say=median | text=median
+    mode | say=mode | text=mode
+    σ | say=standard deviation | text=σ
+    Σ | say=the sum of | text=Σ
+  Probability | say=probability | text=""
+    P(A) | say=probability of A | text=P(A)
+    nCr | say=n choose r | text=C(n, r)
+    nPr | say=n permute r | text=P(n, r)
+    and | say=and | text=" ∩ "
+    or | say=or | text=" ∪ "
+  Calculus | say=calculus | text=""
+    lim | say=the limit as | text="lim "
+    → | say=approaches | text=" → "
+    d/dx | say=the derivative of | text="d/dx "
+    ∫ | say=the integral of | text=∫
+    Δ | say=change in | text=Δ
+  Sets | say=sets | text=""
+    ∈ | say=is an element of | text=" ∈ "
+    ⊂ | say=is a subset of | text=" ⊂ "
+    ∅ | say=the empty set | text=∅
+    ℝ | say=the real numbers | text=ℝ
+
+My formulas | say=my formulas | text="" | key=8
+  (user-saved, alphabetical with jump blocks) | say=no formulas saved yet | text=""

@@ -1,0 +1,181 @@
+path,depth,label,say,text,kind,icon,lehmer,line
+1,1,Numbers,number,,math,,0,8
+1-4,2,0 to 4,zero to four,,math,,2,9
+1-4-2,3,0,zero,0,math,,12,10
+1-4-5,3,1,one,1,math,,14,11
+1-4-3,3,2,two,2,math,,13,12
+1-4-6,3,3,three,3,math,,15,13
+1-4-7,3,4,four,4,math,,16,14
+1-5,2,5 to 9,five to nine,,math,,3,15
+1-5-4,3,5,five,5,math,,20,16
+1-5-2,3,6,six,6,math,,18,17
+1-5-3,3,7,seven,7,math,,19,18
+1-5-6,3,8,eight,8,math,,21,19
+1-5-7,3,9,nine,9,math,,22,20
+1-2,2,"10, 20, 30…",tens,,math,,0,21
+1-2-4,3,10,ten,10,math,,1,22
+1-2-5,3,20,twenty,20,math,,2,23
+1-2-6,3,30,thirty,30,math,,3,24
+1-2-3,3,50,fifty,50,math,,0,25
+1-2-8,3,100,one hundred,100,math,,5,26
+1-6,2,Big numbers,big numbers,,math,,4,27
+1-6-4,3,hundred,hundred,00,math,,26,28
+1-6-2,3,thousand,thousand,",000",math,,24,29
+1-6-5,3,million,million, million,math,,27,30
+1-6-3,3,billion,billion, billion,math,,25,31
+1-3,2,. − % °,point and signs,,math,,1,32
+1-3-4,3,.,point,.,math,,7,33
+1-3-5,3,− (negative),negative,−,math,,8,34
+1-3-2,3,%,percent,%,math,,6,35
+1-3-6,3,°,degrees,°,math,,9,36
+1-3-8,3,",",comma,",",math,,11,37
+1-8,2,Fractions,fractions,,math,,6,38
+1-8-4,3,½,one half,½,math,,38,39
+1-8-2,3,⅓,one third,⅓,math,,36,40
+1-8-5,3,¼,one quarter,¼,math,,39,41
+1-8-3,3,¾,three quarters,¾,math,,37,42
+1-8-6,3,a/b,over,/,math,,40,43
+1-7,2,Constants,constants,,math,,5,44
+1-7-4,3,π,pi,π,math,,32,45
+1-7-5,3,e,e,e,math,,33,46
+1-7-2,3,∞,infinity,∞,math,,30,47
+1-7-6,3,i,i,i,math,,34,48
+4,1,Operations,operation,,math,,3,50
+4-1,2,+,plus, + ,math,,21,51
+4-2,2,−,minus, − ,math,,22,52
+4-5,2,×,times, × ,math,,24,53
+4-3,2,÷,divided by, ÷ ,math,,23,54
+4-6,2,=,equals, = ,math,,25,55
+4-7,2,±,plus or minus, ± ,math,,26,56
+4-8,2,!,factorial,!,math,,27,57
+2,1,Algebra,algebra,,math,,1,59
+2-4,2,x y z,variables,,math,,9,60
+2-4-1,3,x,x,x,math,,54,61
+2-4-5,3,y,y,y,math,,56,62
+2-4-3,3,z,z,z,math,,55,63
+2-4-6,3,n,n,n,math,,57,64
+2-4-7,3,a,a,a,math,,58,65
+2-4-8,3,b,b,b,math,,59,66
+2-1,2,More letters,more letters,,math,,7,67
+2-1-4,3,c,c,c,math,,43,68
+2-1-5,3,k,k,k,math,,44,69
+2-1-6,3,m,m,m,math,,45,70
+2-1-3,3,t,t,t,math,,42,71
+2-1-8,3,r,r,r,math,,47,72
+2-5,2,Functions,functions,,math,,10,73
+2-5-1,3,f(x),f of x,f(x),math,,60,74
+2-5-4,3,g(x),g of x,g(x),math,,62,75
+2-5-3,3,f⁻¹(x),f inverse of x,f⁻¹(x),math,,61,76
+2-5-6,3,domain,domain,domain,math,,63,77
+2-5-7,3,range,range,range,math,,64,78
+2-6,2,Expressions,expressions,,math,,11,79
+2-6-1,3,x²,x squared,x²,math,,66,80
+2-6-4,3,2x,two x,2x,math,,68,81
+2-6-5,3,x + 1,x plus one,x + 1,math,,69,82
+2-6-3,3,(x + 1)(x − 1),x plus one times x minus one,(x + 1)(x − 1),math,,67,83
+2-6-7,3,ax² + bx + c,a x squared plus b x plus c,ax² + bx + c,math,,70,84
+2-3,2,Lines,lines,,math,,8,85
+2-3-4,3,y = mx + b,y equals m x plus b,y = mx + b,math,,49,86
+2-3-1,3,slope,slope,m,math,,48,87
+2-3-5,3,"(x, y)",the point x comma y,"(x, y)",math,,50,88
+2-3-6,3,y − y₁ = m(x − x₁),point slope form,y − y₁ = m(x − x₁),math,,51,89
+2-3-8,3,intercept,intercept,b,math,,53,90
+2-8,2,Actions,what to do,,math,,13,91
+2-8-1,3,solve,solve for,solve ,math,,78,92
+2-8-4,3,simplify,simplify,simplify ,math,,80,93
+2-8-5,3,factor,factor,factor ,math,,81,94
+2-8-3,3,expand,expand,expand ,math,,79,95
+2-8-6,3,evaluate,evaluate,evaluate ,math,,82,96
+2-7,2,Logs,logarithms,,math,,12,97
+2-7-4,3,log,log,log ,math,,74,98
+2-7-1,3,ln,natural log,ln ,math,,72,99
+2-7-5,3,eˣ,e to the x,eˣ,math,,75,100
+2-7-6,3,log base,log base,log_,math,,76,101
+5,1,Grouping and powers,grouping,,math,,4,103
+5-1,2,( ),parentheses,,math,,28,104
+5-1-4,3,(,open parenthesis,(,math,,170,105
+5-1-2,3,),close parenthesis,),math,,168,106
+5-1-6,3,[,open bracket,[,math,,171,107
+5-1-3,3,],close bracket,],math,,169,108
+5-1-8,3,{,open brace,{,math,,173,109
+5-1-7,3,},close brace,},math,,172,110
+5-4,2,Powers,powers,,math,,31,111
+5-4-1,3,²,squared,²,math,,186,112
+5-4-2,3,³,cubed,³,math,,187,113
+5-4-3,3,^,to the power of,^,math,,188,114
+5-4-6,3,⁻¹,inverse,⁻¹,math,,189,115
+5-2,2,Roots,roots,,math,,29,116
+5-2-4,3,√,square root of,√,math,,176,117
+5-2-1,3,∛,cube root of,∛,math,,174,118
+5-2-6,3,ⁿ√,n-th root of,ⁿ√,math,,177,119
+5-3,2,|x|,absolute value,|,math,,30,120
+3,1,Compare,compare,,math,,2,122
+3-4,2,<,is less than, < ,math,,16,123
+3-1,2,>,is greater than, > ,math,,14,124
+3-5,2,≤,is less than or equal to, ≤ ,math,,17,125
+3-2,2,≥,is greater than or equal to, ≥ ,math,,15,126
+3-6,2,≠,is not equal to, ≠ ,math,,18,127
+3-8,2,≈,is approximately, ≈ ,math,,20,128
+3-7,2,∝,is proportional to, ∝ ,math,,19,129
+6,1,Geometry and trig,geometry and trig,,math,,5,131
+6-1,2,sin cos tan,trig functions,,math,,35,132
+6-1-4,3,sin,sine,sin ,math,,212,133
+6-1-5,3,cos,cosine,cos ,math,,213,134
+6-1-2,3,tan,tangent,tan ,math,,210,135
+6-4,2,csc sec cot,reciprocal trig,,math,,38,136
+6-4-1,3,csc,cosecant,csc ,math,,228,137
+6-4-2,3,sec,secant,sec ,math,,229,138
+6-4-5,3,cot,cotangent,cot ,math,,231,139
+6-2,2,Inverse trig,inverse trig,,math,,36,140
+6-2-4,3,sin⁻¹,inverse sine,sin⁻¹ ,math,,218,141
+6-2-1,3,cos⁻¹,inverse cosine,cos⁻¹ ,math,,216,142
+6-2-5,3,tan⁻¹,inverse tangent,tan⁻¹ ,math,,219,143
+6-5,2,Angles,angles,,math,,39,144
+6-5-1,3,θ,theta,θ,math,,234,145
+6-5-4,3,α,alpha,α,math,,237,146
+6-5-2,3,β,beta,β,math,,235,147
+6-5-3,3,∠,angle,∠,math,,236,148
+6-5-7,3,rad,radians, rad,math,,238,149
+6-3,2,Shapes,shape relations,,math,,37,150
+6-3-4,3,△,triangle,△,math,,224,151
+6-3-1,3,⊥,is perpendicular to, ⊥ ,math,,222,152
+6-3-5,3,∥,is parallel to, ∥ ,math,,225,153
+6-3-2,3,≅,is congruent to, ≅ ,math,,223,154
+6-3-8,3,∼,is similar to, ∼ ,math,,227,155
+6-7,2,Measures,measures,,math,,40,156
+6-7-4,3,area,area,A,math,,243,157
+6-7-1,3,perimeter,perimeter,P,math,,240,158
+6-7-5,3,volume,volume,V,math,,244,159
+6-7-2,3,circumference,circumference,C,math,,241,160
+6-7-3,3,hypotenuse,hypotenuse,c,math,,242,161
+6-8,2,Formulas,formulas,,math,,41,162
+6-8-1,3,a² + b² = c²,a squared plus b squared equals c squared,a² + b² = c²,math,,246,163
+6-8-4,3,sin²θ + cos²θ = 1,sine squared theta plus cosine squared theta equals one,sin²θ + cos²θ = 1,math,,249,164
+6-8-2,3,A = πr²,area equals pi r squared,A = πr²,math,,247,165
+6-8-5,3,C = 2πr,circumference equals two pi r,C = 2πr,math,,250,166
+7,1,Statistics and calculus,statistics and calculus,,math,,6,168
+7-4,2,Statistics,statistics,,math,,45,169
+7-4-1,3,mean,mean,mean,math,,270,170
+7-4-2,3,median,median,median,math,,271,171
+7-4-5,3,mode,mode,mode,math,,273,172
+7-4-3,3,σ,standard deviation,σ,math,,272,173
+7-4-6,3,Σ,the sum of,Σ,math,,274,174
+7-1,2,Probability,probability,,math,,42,175
+7-1-4,3,P(A),probability of A,P(A),math,,254,176
+7-1-5,3,nCr,n choose r,"C(n, r)",math,,255,177
+7-1-2,3,nPr,n permute r,"P(n, r)",math,,252,178
+7-1-6,3,and,and, ∩ ,math,,256,179
+7-1-3,3,or,or, ∪ ,math,,253,180
+7-5,2,Calculus,calculus,,math,,46,181
+7-5-1,3,lim,the limit as,lim ,math,,276,182
+7-5-4,3,→,approaches, → ,math,,279,183
+7-5-2,3,d/dx,the derivative of,d/dx ,math,,277,184
+7-5-3,3,∫,the integral of,∫,math,,278,185
+7-5-6,3,Δ,change in,Δ,math,,280,186
+7-2,2,Sets,sets,,math,,43,187
+7-2-4,3,∈,is an element of, ∈ ,math,,260,188
+7-2-1,3,⊂,is a subset of, ⊂ ,math,,258,189
+7-2-5,3,∅,the empty set,∅,math,,261,190
+7-2-6,3,ℝ,the real numbers,ℝ,math,,262,191
+8,1,My formulas,my formulas,,math,,7,193
+8-1,2,"(user-saved, alphabetical with jump blocks)",no formulas saved yet,,math,,49,194

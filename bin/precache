@@ -1,0 +1,84 @@
+#!/usr/bin/env python3
+"""Pre-synthesize every library node of a config into the speech cache.
+
+    bin/precache [--config aac/app/configs/hs10k.json] [--trees stress-10k] [-j 2] [--limit N]
+    bin/precache --words 10000      # also the prediction word list (apps perkins_words / perkins_phrases):
+                                    # the top N words of aac/predict/en_words.tsv, lowercase, as the prompts say them
+    bin/precache --ordered          # also every prompt of the Chords ordered app (both v0 trees, ~1 400 texts)
+    bin/precache --menus            # also what opening each list of the base tree says in Talk ("pronouns: I, you, ...")
+
+Talks to the Piper HTTP service (CHORD_BRAILLE_PIPER, default 127.0.0.1:5057), the
+same one the app uses, so the cache keys match. Prints the real-time factor
+(synthesis seconds per audio second; below 1 is faster than real time) — the first Piper number to record on the
+UNO Q. The cache can also be filled on a faster Linux PC running the same
+voice and copied over: ~/.cache/chord_braille/tts/<voice>/.
+"""
+import argparse, json, pathlib, sys, time, wave
+from concurrent.futures import ThreadPoolExecutor
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "aac" / "app"))
+from speech import Speech          # noqa: E402
+
+ap = argparse.ArgumentParser()
+ap.add_argument("--config", default=str(ROOT / "aac" / "app" / "configs" / "hs10k.json"))
+ap.add_argument("--trees", nargs="*", help="tree names instead of the config's")
+ap.add_argument("-j", type=int, default=1, help="parallel requests (the server is threaded)")
+ap.add_argument("--limit", type=int, default=0, help="stop after N new syntheses (benchmark)")
+ap.add_argument("--words", type=int, default=0, help="also cache the top N prediction words (0 = none)")
+ap.add_argument("--ordered", action="store_true", help="also every prompt of the Chords ordered app (both v0 trees)")
+ap.add_argument("--menus", action="store_true", help="also the Talk list prompts of the base tree (hybrid input)")
+a = ap.parse_args()
+cfg = json.loads(pathlib.Path(a.config).read_text())
+trees = a.trees or [cfg["base"]["tree"]] + [v["tree"] for v in cfg.get("lists", {}).values() if "tree" in v]
+
+sp = Speech(voice=cfg.get("voice", "en_US-lessac-medium"))
+if not sp.server_ok():
+    sys.exit(f"Piper service not reachable at {sp.server} (systemctl --user status chord-braille-piper)")
+
+texts = []
+for name in trees:
+    data = json.loads((ROOT / "aac" / "library" / "out" / f"{name}.json").read_text())
+    texts += [n.get("say") or n["label"] for n in data["nodes"]]
+if a.words:
+    rows = [ln.split("\t")[0] for ln in (ROOT / "aac" / "predict" / "en_words.tsv").read_text().splitlines()
+            if ln and not ln.startswith("#")]
+    texts += rows[: a.words]
+if a.ordered:
+    from ordered_tree import load, prompt_texts
+    from apps import ChordsOrderedApp
+    for _, fname, title in ChordsOrderedApp.TREES:
+        texts += prompt_texts(load(ROOT / "aac" / "library" / fname), title)
+    texts += ["Empty", "No more choices"] + [f"Only {n} choices" for n in range(1, 8)]
+if a.menus:
+    sys.path.insert(0, str(ROOT / "aac" / "library"))
+    from selector import Tree
+    name = cfg["base"]["tree"]
+    tree = Tree.from_json(json.loads((ROOT / "aac" / "library" / "out" / f"{name}.json").read_text()), name)
+    texts += [tree.menu_prompt(p) for p in tree.nodes if tree.children.get(p)] + ["top"]
+texts = list(dict.fromkeys(t.strip() for t in texts if t.strip()))
+todo = [t for t in texts if not sp.cached(t)]
+if a.limit:
+    todo = todo[: a.limit]
+print(f"{len(texts)} unique texts in {', '.join(trees)}; {len(todo)} to synthesize")
+
+done, audio_s, t0 = 0, 0.0, time.monotonic()
+
+
+def one(text):
+    p = sp.synth(text)
+    with wave.open(str(p)) as w:
+        return w.getnframes() / w.getframerate()
+
+
+with ThreadPoolExecutor(max_workers=a.j) as ex:
+    for dur in ex.map(one, todo):
+        done += 1; audio_s += dur
+        if done % 25 == 0 or done == len(todo):
+            wall = time.monotonic() - t0
+            eta = wall / done * (len(todo) - done)
+            print(f"  {done}/{len(todo)}  audio {audio_s:7.1f} s  wall {wall:7.1f} s  "
+                  f"RTF {wall / audio_s:.2f}  ETA {eta / 60:5.1f} min", flush=True)
+
+size = sum(p.stat().st_size for p in sp.cache.glob("*.wav"))
+print(f"cache {sp.cache}: {size / 1e6:.1f} MB")

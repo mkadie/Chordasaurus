@@ -1,0 +1,65 @@
+== 18:07:07.685 PRE
+423d5367-939e-4b6e-b212-8535227ec3c3
+1052.14 3991.71
+active
+active
+state: RUNNING
+trigger_time: 21.286914262
+hw_ptr      : 45463552
+closed
+-rw-rw-r-- 1 arduino arduino 882044 Nov 22 18:07 /tmp/t.wav
+== 18:07:09.081 TONE start (aplay plughw:ArduinoImolaHPH,1, 5 s, 1 kHz, -40 dBFS)
+18:07:09.505574824
+aplay rc=0
+18:07:14.661578161
+-- 1058.71 state: RUNNING hw_ptr      : 45750272 
+-- 1061.73 state: RUNNING hw_ptr      : 45750272 
+-- 1064.75 state: RUNNING hw_ptr      : 45750272 
+Connection to uno-q.local closed by remote host.
+== 18:07:22.074 TONE done; polling until the board drops (max 150 s)
+18:07:22.111 rc=255 ssh: connect to host uno-q.local port 22: Connection refused
+== 18:07:22.118 ssh failed — board down?
+== 18:07:22.129 waiting for the board to come back (max 240 s)
+18:07:55.729 UP: 71e98f37-218e-4bcf-802c-ad17bfbbf384
+19.87
+== 18:08:20.748 POST
+45.37 104.11
+reboot   system boot  6.16.0-geffa8626 Sun Nov 22 18:07 - still running
+reboot   system boot  6.16.0-geffa8626 Sun Nov 22 17:49 - 18:07  (00:18)
+shutdown system down  6.16.0-geffa8626 Sun Nov 22 18:07 - 18:07 (213503982+08:01)
+-- prev boot, watchdog:
+2026-11-22T18:02:30+00:00 uno-q systemd[1]: Stopped chord-braille-audio-watchdog.service - chord_braille audio watchdog (ADSP restart on missing card at boot; reboot on frozen stream).
+2026-11-22T18:02:30+00:00 uno-q systemd[1]: chord-braille-audio-watchdog.service: Consumed 18.074s CPU time, 7.4M memory peak.
+2026-11-22T18:02:30+00:00 uno-q systemd[1]: Started chord-braille-audio-watchdog.service - chord_braille audio watchdog (ADSP restart on missing card at boot; reboot on frozen stream).
+2026-11-22T18:02:30+00:00 uno-q audio-watchdog.sh[5100]: audio watchdog: card ArduinoImola present (no action)
+2026-11-22T18:02:30+00:00 uno-q audio-watchdog.sh[5100]: audio watchdog: watching ArduinoImola pcm0p every 3s (frozen hw_ptr / missing card / kernel 'q6adm.*DSP returned error')
+2026-11-22T18:07:18+00:00 uno-q audio-watchdog.sh[5100]: audio watchdog: pcm0p: frozen
+2026-11-22T18:07:21+00:00 uno-q audio-watchdog.sh[5100]: audio watchdog: pcm0p frozen on 2 consecutive polls (>= 6 s)
+2026-11-22T18:07:21+00:00 uno-q audio-watchdog.sh[5100]: audio watchdog: RECOVER (stream-frozen): controlled reboot now — the in-place ADSP restart reset the board with the card bound (RESULTS 2026-11-22); set CHORD_BRAILLE_AUDIO_RECOVERY=adsp to retry it
+-- prev boot, last 12 lines:
+2026-11-22T18:07:24+00:00 uno-q systemd[1]: systemd-reboot.service: Deactivated successfully.
+2026-11-22T18:07:24+00:00 uno-q systemd[1]: Finished systemd-reboot.service - System Reboot.
+2026-11-22T18:07:24+00:00 uno-q systemd[1]: Reached target reboot.target - System Reboot.
+2026-11-22T18:07:24+00:00 uno-q systemd[1]: Shutting down.
+2026-11-22T18:07:24+00:00 uno-q systemd[1]: Using hardware watchdog 'qcom_wdt', version 0, device /dev/watchdog0
+2026-11-22T18:07:24+00:00 uno-q systemd[1]: Failed to set watchdog hardware timeout to 10min: Invalid argument
+2026-11-22T18:07:24+00:00 uno-q systemd-shutdown[1]: Using hardware watchdog 'qcom_wdt', version 0, device /dev/watchdog0
+2026-11-22T18:07:24+00:00 uno-q systemd-shutdown[1]: Failed to set watchdog hardware timeout to 10min: Invalid argument
+2026-11-22T18:07:25+00:00 uno-q systemd-shutdown[1]: Syncing filesystems and block devices.
+2026-11-22T18:07:25+00:00 uno-q systemd-shutdown[1]: Sending SIGTERM to remaining processes...
+2026-11-22T18:07:25+00:00 uno-q systemd-journald[230]: Received SIGTERM from PID 1 (systemd-shutdow).
+2026-11-22T18:07:25+00:00 uno-q systemd-journald[230]: Journal stopped
+-- this boot:
+active
+active
+2026-11-22T18:07:39+00:00 uno-q systemd[551]: Started chord-braille-aac.service - chord_braille AAC device app (headless).
+2026-11-22T18:07:46+00:00 uno-q python[887]: bridge: linked, status pushed, amp on (mixer ok, volume 93)
+2026-11-22T18:07:47+00:00 uno-q python[887]: bridge: linked, status pushed, amp on (mixer ok, volume 93)
+2026-11-22T18:07:32+00:00 uno-q audio-watchdog.sh[384]: audio watchdog: card ArduinoImola present (no action)
+2026-11-22T18:07:32+00:00 uno-q audio-watchdog.sh[384]: audio watchdog: watching ArduinoImola pcm0p every 3s (frozen hw_ptr / missing card / kernel 'q6adm.*DSP returned error')
+2026-11-22T18:07:38+00:00 uno-q audio-watchdog.sh[384]: audio watchdog: pcm0p: closed
+state: RUNNING
+trigger_time: 21.771725407
+hw_ptr      : 1048576
+hw_ptr      : 1181696
+== 18:08:24.451 END

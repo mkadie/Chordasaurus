@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# Flash a firmware built by tools/fw/build.sh into the UNO Q's STM32 — run ON THE BOARD.
+#
+#   bin/flash-immediate [/tmp/fw]        # directory holding chord-braille.ino.elf-zsk.bin
+#
+# Uses the core's own remoteocd + flash_sketch.cfg, exactly as arduino-app-cli does, but with the
+# binary we built (Immediate startup mode). remoteocd picks its OpenOCD target from THIS machine's
+# /sys/firmware/devicetree/base/compatible — run from the Ventuno it targets an STM32H5 and fails
+# harmlessly (RESULTS 2026-11-19 14:07); so this refuses to run anywhere but an UNO Q.
+# The loader (zephyr-arduino_uno_q_stm32u585xx.elf) is verified and only rewritten if it differs.
+# ~19 s. Afterwards the MCU restarts; with firmware >= 0.2.0 it talks to the Bridge ~30 s later
+# (RESULTS 2026-11-19 14:12). The App Lab app must be sketch-less (no app/chord-braille/sketch/ on
+# the board) or the daemon will reflash its own "wait for app" build at the next app start.
+set -euo pipefail
+DIR="${1:-/tmp/fw}"
+BIN="$DIR/chord-braille.ino.elf-zsk.bin"
+compat=$(tr '\0' ' ' < /sys/firmware/devicetree/base/compatible)
+case "$compat" in *arduino,imola*) ;; *) echo "not an UNO Q ($compat) — run this on the board"; exit 2;; esac
+[ -f "$BIN" ] || { echo "missing $BIN (tools/fw/build.sh copies it here)"; exit 1; }
+CORE=$(ls -d "$HOME"/.arduino15/packages/arduino/hardware/zephyr/*/ | tail -1)
+ROCD=$(ls "$HOME"/.arduino15/packages/arduino/tools/remoteocd/*/remoteocd | tail -1)
+APP="$HOME/chord_braille/app/chord-braille"
+[ -d "$APP/sketch" ] && echo "WARNING: $APP/sketch exists — the daemon will reflash in 'wait for app' mode at the next app start"
+echo "== flashing $BIN with $(basename "$(dirname "$ROCD")")"
+"$ROCD" upload -f "$CORE/variants/arduino_uno_q_stm32u585xx/flash_sketch.cfg" \
+  "$CORE/firmwares/zephyr-arduino_uno_q_stm32u585xx.elf" "$BIN" 2>&1 | grep -E "idcode|flash write|Error|error|shutdown" || true
+echo "== done; firmware >= 0.2.0 reaches the Bridge ~30 s after its reset. Check: arduino-app-cli app logs $APP --tail 20 | grep STM32"

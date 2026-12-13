@@ -1,0 +1,52 @@
+# Shelf 8, event build: Autodesk University 2027.
+# Placeholders in {braces} are filled from the user's personal lists at build time.
+AU 2027 | say=Hi, I'm at Autodesk University! | icon=autodesk_au | key=8
+  This device | say=Let me tell you about this device. | icon=braille
+    What it is | say=It's a pocket chord keyboard that talks. | icon=speaker
+    How I type | say=I press chords with my fingers, and it speaks. | icon=raised_hand
+    Braille | say=It uses the Perkins braille layout, the standard since 1951. | icon=braille
+    No cloud | say=All the speech runs on the device. No internet needed. | icon=no_cloud
+    Open source | say=It's open source. The design files are public. | icon=open_book
+    Try it | say=Would you like to try it? | icon=pointing_hand
+  Networking | say=I'd like to meet people here. | icon=handshake
+    Your work | say=What do you work on? | icon=briefcase
+    Connect | say=Can we connect? | icon=link
+    My contact | say=Here's my contact information: {contact}. | icon=card_index
+    Your card | say=Do you have a card? | icon=card_index
+    Keynote | say=What did you think of the keynote? | icon=microphone
+    Stay in touch | say=Let's stay in touch. | icon=envelope
+  Directions | say=Can you help me find something? | icon=map
+    Restroom | say=Where is the restroom? | icon=toilet
+    Accessible route | say=Is there an accessible route or an elevator? | icon=wheelchair
+    Exhibit hall | say=Where is the exhibit hall? | icon=tent
+    Quiet room | say=Is there a quiet room? | icon=zipper_mouth_face
+    Food | say=Where can I get food? | icon=fork_and_knife
+    Registration | say=Where is registration? | icon=name_badge
+  Sessions | say=Which session are you going to? | icon=calendar
+    Next session | say=Where is my next session? | icon=map_pin
+    Start time | say=When does it start? | icon=clock
+    Seat | say=Can I sit here? | icon=chair
+    Ask | say=I have a question for the speaker. | icon=raised_hand
+    Great talk | say=That was a great talk. | icon=clapping_hands
+    Slides | say=Where can I get the slides? | icon=page
+  About me | say=Let me tell you about myself. | icon=bust
+    My name | say=My name is {name}. | icon=name_badge
+    Learning | say=I'm here to learn. | icon=books
+    Design | say=I work in product design. | icon=triangular_ruler
+    Building | say=I work in architecture and construction. | icon=building_construction
+    Making | say=I'm a maker. | icon=hammer_and_wrench
+    Student | say=I'm a student. | icon=graduation_cap
+  Event needs | say=I need a moment. | icon=pause
+    A few minutes | say=I need a few minutes. | icon=pause
+    Too loud | say=It's too loud here. | icon=loud_sound
+    Quieter place | say=Can we move somewhere quieter? | icon=muted_speaker
+    Sit down | say=I need to sit down. | icon=chair
+    Water | say=I need some water. | icon=droplet
+    Slower | say=Please speak a little slower. | icon=turtle
+  Fusion | say=I use Autodesk tools. | icon=fusion
+    Designed in Fusion | say=I designed this in Fusion. | icon=triangular_ruler
+    Your tools | say=Which tools do you use? | icon=toolbox
+    Electronics too | say=The circuit boards were designed in Fusion too. | icon=circuit
+    See the model | say=Want to see the 3D model? | icon=cube
+    Files are open | say=The design files are open for anyone. | icon=open_book
+    How it was made | say=Ask me how it was made. | icon=gear

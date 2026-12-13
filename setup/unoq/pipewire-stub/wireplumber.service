@@ -1,0 +1,8 @@
+[Unit]
+Description=WirePlumber stub (chord_braille: see pipewire-stub/README.md)
+[Service]
+Type=oneshot
+ExecStart=/bin/true
+RemainAfterExit=yes
+[Install]
+WantedBy=default.target

@@ -1,0 +1,72 @@
+[ 8673.455022] Unable to handle kernel paging request at virtual address ffff007400000020
+[ 8673.463015] Mem abort info:
+[ 8673.465826]   ESR = 0x0000000096000005
+[ 8673.469618]   EC = 0x25: DABT (current EL), IL = 32 bits
+[ 8673.474983]   SET = 0, FnV = 0
+[ 8673.478072]   EA = 0, S1PTW = 0
+[ 8673.481240]   FSC = 0x05: level 1 translation fault
+[ 8673.486156] Data abort info:
+[ 8673.489052]   ISV = 0, ISS = 0x00000005, ISS2 = 0x00000000
+[ 8673.494571]   CM = 0, WnR = 0, TnD = 0, TagAccess = 0
+[ 8673.499655]   GCS = 0, Overlay = 0, DirtyBit = 0, Xs = 0
+[ 8673.504999] swapper pgtable: 4k pages, 48-bit VAs, pgdp=000000007810a000
+[ 8673.511736] [ffff007400000020] pgd=0000000000000000, p4d=18000000bffff403, pud=0000000000000000
+[ 8673.520497] Internal error: Oops: 0000000096000005 [#1]  SMP
+[ 8673.526188] Modules linked in: xt_nat xt_tcpudp veth xt_conntrack xt_MASQUERADE iptable_nat nf_nat nf_conntrack nf_defrag_ipv6 nf_defrag_ipv4 xt_addrtype iptable_filter br_netfilter bridge stp llc overlay bnep q6asm_dai q6routing q6afe_dai q6afe_clocks q6adm q6asm q6afe snd_q6dsp_common q6core venus_dec apr r8153_ecm pdr_interface qcom_pd_mapper videobuf2_dma_contig qrtr_smd videobuf2_memops qcom_pdr_msg cdc_ether usbnet ath10k_snoc ath10k_core ath mac80211 hci_uart libarc4 btqca btbcm cfg80211 snd_soc_sm8250 venus_core snd_soc_qcom_sdw r8152 lmh v4l2_mem2mem videobuf2_v4l2 snd_soc_qcom_common qrtr qcom_q6v5_pas bluetooth qcom_pil_info qcom_q6v5 videodev qcom_sysmon snd_soc_lpass_tx_macro snd_soc_lpass_va_macro qcom_common soundwire_qcom qcom_glink_smem slimbus ecdh_generic videobuf2_common ecc snd_soc_lpass_rx_macro qmi_helpers snd_soc_lpass_macro_common rfkill pwrseq_core mc snd_soc_hdmi_codec onboard_usb_dev qcrypto sha256 snd_soc_pm4125 snd_soc_pm4125_sdw libsha256_generic qcom_rng regmap_sdw snd_soc_wcd_mbhc
+[ 8673.526412]  authenc soundwire_bus libdes libcomposite fuse ip_tables x_tables ipv6 anx7625 spidev msm mdt_loader drm_exec qcom_wdt llcc_qcom ocmem gpu_sched drm_dp_aux_bus drm_display_helper cec drm_client_lib pinctrl_sm6115_lpass_lpi pinctrl_lpass_lpi drm_kms_helper dispcc_qcm2290 drm backlight spi_geni_qcom i2c_qcom_geni qcom_usb_vbus_regulator gpi rtc_pm8xxx gpucc_qcm2290 qcom_pon icc_bwmon qcom_stats rpmsg_ctrl phy_qcom_qmp_usbc typec phy_qcom_qusb2 rpmsg_char socinfo rmtfs_mem
+[ 8673.658995] CPU: 2 UID: 1000 PID: 4168 Comm: python Not tainted 6.16.0-geffa8626771a #1 PREEMPT 
+[ 8673.667816] Hardware name: Arduino Imola/Imola, BIOS 2025.07-rc1-gdb8b0adbbbec 07/01/2025
+[ 8673.676013] pstate: 20000005 (nzCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[ 8673.682994] pc : sdw_slave_port_free+0x28/0x108 [soundwire_bus]
+[ 8673.688967] lr : sdw_stream_remove_slave+0x30/0x5c [soundwire_bus]
+[ 8673.695184] sp : ffff800090d4bb40
+[ 8673.698519] x29: ffff800090d4bb40 x28: ffff0000410b4600 x27: 0000000000000000
+[ 8673.705683] x26: ffff007400000000 x25: 00000000000000a8 x24: ffff00000127c000
+[ 8673.712848] x23: 0000000000000000 x22: ffff000002ef9000 x21: dead000000000100
+[ 8673.720009] x20: ffff007400000000 x19: ffff00000127c000 x18: 0000000000000001
+[ 8673.727164] x17: 0000000000000000 x16: ffffa7f10b484ea4 x15: 000000a176e24682
+[ 8673.734329] x14: ffff0000410b4680 x13: 071c71c71c71c71c x12: ffff00007fbbf40c
+[ 8673.741493] x11: 00000000000000c0 x10: 0000000000000ab0 x9 : ffff800090d4b860
+[ 8673.748653] x8 : ffff0000410b5110 x7 : ffff00007fbc0a00 x6 : ffff580f7385b000
+[ 8673.755816] x5 : ffff0000410b4600 x4 : 0000000000000000 x3 : 0000000000000000
+[ 8673.762981] x2 : ffff0000410b4600 x1 : ffff007400000000 x0 : ffff00000127c000
+[ 8673.770144] Call trace:
+[ 8673.772612]  sdw_slave_port_free+0x28/0x108 [soundwire_bus] (P)
+[ 8673.778569]  sdw_stream_remove_slave+0x30/0x5c [soundwire_bus]
+[ 8673.784442]  pm4125_codec_free+0x2c/0x38 [snd_soc_pm4125]
+[ 8673.789871]  snd_soc_dai_hw_free+0x54/0x68
+[ 8673.793996]  soc_pcm_hw_clean+0x170/0x1a8
+[ 8673.798027]  dpcm_be_dai_hw_free+0x130/0x170
+[ 8673.802321]  dpcm_fe_dai_hw_free+0x90/0x10c
+[ 8673.806528]  snd_pcm_common_ioctl+0x72c/0x16a8
+[ 8673.810993]  snd_pcm_ioctl+0x34/0x4c
+[ 8673.814596]  __arm64_sys_ioctl+0xac/0x104
+[ 8673.818632]  invoke_syscall+0x48/0x10c
+[ 8673.822412]  el0_svc_common.constprop.0+0x40/0xe0
+[ 8673.827144]  do_el0_svc+0x1c/0x28
+[ 8673.830486]  el0_svc+0x34/0x104
+[ 8673.833657]  el0t_64_sync_handler+0x10c/0x138
+[ 8673.838042]  el0t_64_sync+0x198/0x19c
+[ 8673.841734] Code: d2802015 f2fbd5b5 a90363f7 aa0003f8 (f8420f40) 
+[ 8673.847852] ---[ end trace 0000000000000000 ]---
+=== unit
+● chord-braille-aac.service - chord_braille AAC device app (headless)
+     Loaded: loaded (/home/arduino/.config/systemd/user/chord-braille-aac.service; enabled; preset: enabled)
+    Drop-In: /home/arduino/.config/systemd/user/chord-braille-aac.service.d
+             └─eq.conf
+     Active: deactivating (final-sigkill) (Result: timeout) since Sat 2026-11-21 18:42:31 UTC; 5min ago
+        Job: 349
+ Invocation: 42771d6b8b15446891e9949cb793a391
+    Process: 4488 ExecStartPre=/home/arduino/chord_braille/setup/unoq/audio-wait.sh (code=exited, status=0/SUCCESS)
+    Process: 4491 ExecStartPre=/home/arduino/chord_braille/setup/unoq/audio-route.sh (code=killed, signal=TERM)
+      Tasks: 1 (limit: 2268)
+     Memory: 352K (peak: 1.9M)
+        CPU: 77ms
+     CGroup: /user.slice/user-1000.slice/user@1000.service/app.slice/chord-braille-aac.service
+             └─4492 alsaucm -c Arduino-Imola-1.0 set _verb HiFi set _enadev LineOut
+=== D-state
+   3850 D          13:30 -                        [kworker/u16:2+events_power_efficient]
+   4492 D          04:00 snd_soc_dpcm_runtime_upd alsaucm -c Arduino-Imola-1.0 set _verb HiFi set _enadev LineOut
+=== uptime/date
+ 18:48:16 up  2:30,  2 users,  load average: 2.00, 1.27, 0.60
+Sat Nov 21 06:48:16 PM UTC 2026

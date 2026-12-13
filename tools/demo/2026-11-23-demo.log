@@ -1,0 +1,38 @@
+01:43:20 [Device one (green)] === Device one (green) (uno-q.local) ===
+01:43:26 [Device one (green)] dot 1 pressed
+01:43:31 [Device one (green)] dot 2 pressed
+01:43:37 [Device one (green)] dot 3 pressed
+01:43:43 [Device one (green)] dot 4 pressed
+01:43:49 [Device one (green)] dot 5 pressed
+01:43:54 [Device one (green)] dot 6 pressed
+01:44:00 [Device one (green)] dot 7 pressed
+01:44:06 [Device one (green)] dot 8 pressed
+01:44:12 [Device one (green)] right thumb: say buffer
+01:44:23 [Device one (green)] both thumbs: clear
+PCM free
+01:44:27 [Device one (green)] tone tone20
+01:44:30 [Device one (green)] tone tone40
+01:44:32 [Device one (green)] tone tone_pre20
+01:44:36 [Device one (green)] tone tone_pre40
+01:44:44 [Device one (green)] service back: bridge: linked, status pushed, amp on (mixer ok, volume 93)
+01:44:46 [Device one (green)] commits logged during the demo:
+2026-11-23T01:44:42+00:00 uno-q python[23880]: player: mixer (44100, -16, 2) buffer=2048 lowpass=0.0 lead_ms=150.0 eq=1.0
+01:44:49 [Device two (orange)] === Device two (orange) (192.168.4.102) ===
+01:44:55 [Device two (orange)] dot 1 pressed
+01:45:01 [Device two (orange)] dot 2 pressed
+01:45:07 [Device two (orange)] dot 3 pressed
+01:45:12 [Device two (orange)] dot 4 pressed
+01:45:18 [Device two (orange)] dot 5 pressed
+01:45:24 [Device two (orange)] dot 6 pressed
+01:45:29 [Device two (orange)] dot 7 pressed
+01:45:35 [Device two (orange)] dot 8 pressed
+01:45:40 [Device two (orange)] right thumb: say buffer
+01:45:51 [Device two (orange)] both thumbs: clear
+PCM free
+01:45:56 [Device two (orange)] tone tone20
+01:45:59 [Device two (orange)] tone tone40
+01:46:02 [Device two (orange)] tone tone_pre20
+01:46:06 [Device two (orange)] tone tone_pre40
+01:46:14 [Device two (orange)] service back: bridge: linked, status pushed, amp on (mixer ok, volume 90, display ST7789)
+01:46:15 [Device two (orange)] commits logged during the demo:
+2026-11-23T01:46:12+00:00 uno-q2 python[2726]: player: mixer (44100, -16, 2) buffer=2048 lowpass=4500.0 lead_ms=150.0 eq=0.0

@@ -1,0 +1,2 @@
+q6routing: Found Matching Copp 0x0
+remoteproc remoteproc1: remote processor adsp is now up

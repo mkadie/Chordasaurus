@@ -1,0 +1,9 @@
+# Shelf 8, general build: topics. Swapped for an event shelf in event builds.
+Talk about | say=I want to talk about something. | icon=speech_balloon | key=8
+  Time | say=What time is it? | icon=clock
+  Places | say=Let's talk about where to go. | icon=map
+  Things | say=I want to talk about a thing. | icon=package
+  Weather | say=How is the weather? | icon=sun_behind_cloud
+  Work | say=Let's talk about work. | icon=briefcase
+  Family | say=Let's talk about family. | icon=family
+  News | say=What's new? | icon=newspaper

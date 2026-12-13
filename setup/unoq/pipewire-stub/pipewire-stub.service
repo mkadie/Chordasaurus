@@ -1,0 +1,4 @@
+[Unit]
+Description=PipeWire stub (never runs on its own; activated only if something connects to the stub sockets)
+[Service]
+ExecStart=/bin/true

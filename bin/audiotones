@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""Test tones for the speaker path (RESULTS 2026-11-18, the onset "scratch"). Writes into DIR:
+  tone20.wav      1 kHz, -20 dBFS, 0.8 s, 10 ms fades
+  tone40.wav      the same at -40 dBFS
+  tone_pre20.wav  1.5 s of -60 dBFS noise, then tone20   (does a non-silent stream start clean?)
+  tone_pre40.wav  1.5 s of -60 dBFS noise, then tone40
+All 22050 Hz mono 16-bit, the format Piper produces. Usage: bin/audiotones DIR; then on the board
+play them ONE AT A TIME through pygame with the service stopped (see RESULTS: the codec driver
+oopsed with two PCM devices open)."""
+import math, pathlib, random, struct, sys, wave
+
+FR = 22050
+
+
+def tone(dbfs, secs=0.8, fade=0.01):
+    amp, n = 32767 * 10 ** (dbfs / 20), int(FR * secs)
+    return [amp * min(1.0, i / (fade * FR), (n - i) / (fade * FR)) * math.sin(2 * math.pi * 1000 * i / FR) for i in range(n)]
+
+
+def write(path, samples):
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(FR)
+        w.writeframes(b"".join(struct.pack("<h", max(-32768, min(32767, int(v)))) for v in samples))
+
+
+def main(out):
+    out = pathlib.Path(out); out.mkdir(parents=True, exist_ok=True)
+    random.seed(1)
+    pre = [random.gauss(0, 32767 * 10 ** (-60 / 20)) for _ in range(int(FR * 1.5))]
+    for db in (20, 40):
+        write(out / f"tone{db}.wav", tone(-db))
+        write(out / f"tone_pre{db}.wav", pre + tone(-db))
+    print("wrote", sorted(p.name for p in out.glob("tone*.wav")))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1] if len(sys.argv) > 1 else ".")

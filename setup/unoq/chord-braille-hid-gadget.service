@@ -1,0 +1,19 @@
+# System (root) unit: the watcher half of the USB keyboard (setup/unoq/hid-gadget.sh watch). The keyboard joins the
+# image's adb gadget through the adbd.service drop-in (adbd-chord-braille-hid.conf); this restarts adbd when, with a
+# computer on the cable, the gadget stays wrong. Idle in host role. Installed by root.sh / root-hid.sh; the user
+# half is chord-braille-hid.service.
+[Unit]
+Description=chord_braille USB keyboard gadget (FunctionFS HID beside adb on the USB-C cable)
+After=adbd.service sys-kernel-config.mount
+Wants=sys-kernel-config.mount
+
+[Service]
+Type=simple
+ExecStart=@REPO@/setup/unoq/hid-gadget.sh watch
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

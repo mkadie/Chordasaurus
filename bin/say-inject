@@ -1,0 +1,29 @@
+#!/usr/bin/env python3
+"""Make the device speak without hands: send the relay's key datagrams straight to the AAC service
+(UDP 5058 on the board). Run ON THE BOARD while chord-braille-aac is running.
+
+    bin/say-inject                 # dot 1, space, dots 1+2, space  -> two library words (hs-words)
+    bin/say-inject 1 9 1,2 9       # your own sequence: cells as comma-joined dots, 9 = left thumb (space), 10 = right thumb
+
+Each cell is pressed together and released together, 60 ms apart (the relay's own format, see
+app/chord-braille/python/main.py). The AAC service answers on the same socket with nothing; look
+at `journalctl --user -u chord-braille-aac -f` for `commit …` and `player:` lines, and listen.
+Used 2026-11-19 to prove sound end-to-end after boot changes without a human at the keys."""
+import json, socket, sys, time
+
+ADDR = ("127.0.0.1", 5058)
+seq = sys.argv[1:] or ["1", "9", "1,2", "9"]
+s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+t0 = time.monotonic()
+
+def ev(dot, pressed):
+    t_ms = int((time.monotonic() - t0) * 1000) + 100000      # a plausible MCU millis()
+    s.sendto(json.dumps({"ev": "key", "set": 0, "dot": int(dot), "pressed": pressed, "t_ms": t_ms, "src": "inject"}).encode(), ADDR)   # src: not the relay (bridge_keys keeps its peer)
+
+for cell in seq:
+    dots = cell.split(",")
+    for d in dots: ev(d, True)
+    time.sleep(0.06)
+    for d in dots: ev(d, False)
+    time.sleep(0.5)
+print(f"sent {len(seq)} cells to {ADDR[0]}:{ADDR[1]}")

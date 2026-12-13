@@ -1,0 +1,139 @@
+#!/usr/bin/env bash
+# usbcheck -- drive the UNO Q from any Linux machine it is plugged into by USB, no network needed.
+#
+# Written 2026-11-17 when the board was on a laptop away from the dev host. Talks to the board
+# over adb (root shell on the UNO Q), runs arduino-app-cli there as the arduino user, and runs the
+# same relay-driven bench tests as the session did over ssh. Everything it prints is also
+# appended to ./usbcheck.log so it can be pasted back.
+#
+#   bin/usbcheck status      board booted? memory, network, app state, last firmware info line
+#   bin/usbcheck start       stop + start the app (reflashes the sketch; ~70 s)   <- state-changing
+#   bin/usbcheck logs        last 40 app log lines
+#   bin/usbcheck info        ask the firmware for get_info through the relay
+#   bin/usbcheck haptic      6 effects, twice, 1.5 s apart, then autocal, 3 clicks
+#   bin/usbcheck backlight   haptic-cued test: triple click; off 5 s/on 5 s; 4 repaints; 5 redraws
+#   bin/usbcheck flip        flip the screen, 3 s, flip back
+#   bin/usbcheck shell       root shell on the board
+#
+# Needs adb: `sudo apt install adb` (Debian/Ubuntu), `sudo dnf install android-tools`, or the
+# Arduino core's copy at ~/.arduino15/packages/arduino/tools/adb/*/adb (used automatically).
+set -u
+LOG=./usbcheck.log
+say() { printf '%s\n' "$*" | tee -a "$LOG"; }
+
+ADB=$(command -v adb || ls "$HOME"/.arduino15/packages/arduino/tools/adb/*/adb 2>/dev/null | head -1)
+if [ -z "$ADB" ]; then
+  echo "adb not found. Install it:  sudo apt install adb   (or dnf install android-tools)" >&2; exit 2
+fi
+
+cmd=${1:-status}
+say "=== usbcheck $cmd  $(date '+%F %T')  adb=$ADB"
+
+# ---- wait for the board -----------------------------------------------------------------
+"$ADB" start-server >/dev/null 2>&1
+for i in $(seq 1 30); do
+  st=$("$ADB" devices | awk 'NR>1 && NF==2 {print $2; exit}')
+  [ "$st" = "device" ] && break
+  [ "$i" = 1 ] && say "waiting for the UNO Q on USB (adb devices: ${st:-nothing}) ..."
+  sleep 2
+done
+if [ "${st:-}" != "device" ]; then
+  say "no adb device after 60 s. 'adb devices' says: $("$ADB" devices | tail -n +2 | tr '\n' ' ')"
+  say "  nothing  -> the board's Linux has not booted (power? matrix animation should end and go dark)"
+  say "  unauthorized -> accept the prompt on the board side is not possible here; try: $ADB kill-server"
+  exit 3
+fi
+
+# ---- files that run ON the board ------------------------------------------------------------
+TMP=$(mktemp -d)
+cat > "$TMP/remote.sh" <<'REMOTE'
+#!/bin/sh
+# runs as root on the UNO Q; $1 = subcommand
+APP='~/chord_braille/app/chord-braille'
+as_arduino() { su - arduino -c "$1"; }
+case "$1" in
+status)
+  echo "== board"; hostname; uptime; tr -d '\0' < /proc/device-tree/model 2>/dev/null; echo
+  echo "== system state: $(systemctl is-system-running 2>/dev/null)"
+  echo "== memory"; free -m | head -2
+  echo "== network"; ip -4 -br addr 2>/dev/null | grep -v '^lo'; nmcli -t -f DEVICE,TYPE,STATE,CONNECTION device 2>/dev/null
+  echo "== power/usb warnings (dmesg)"; dmesg 2>/dev/null | grep -iE 'under-?volt|brown|over-?current|usb usb[0-9]: .*disconnect|thermal' | tail -5
+  echo "== governor: $(cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor 2>/dev/null)"
+  echo "== apps"; as_arduino "arduino-app-cli app ps --all"
+  echo "== last firmware info line"; as_arduino "arduino-app-cli app logs $APP --tail 40" | grep -E 'STM32 firmware|get_version failed|ERROR' | tail -3
+  ;;
+start)  as_arduino "arduino-app-cli app stop $APP; sleep 3; arduino-app-cli app start $APP" ;;
+logs)   as_arduino "arduino-app-cli app logs $APP --tail 40" ;;
+perf)   for c in /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor; do echo performance > "$c"; done; cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor ;;
+test)   chmod 644 /tmp/usbcheck_test.py; as_arduino "cd ~ && ~/.local/share/chord_braille/venv/bin/python /tmp/usbcheck_test.py $2" ;;
+*) echo "remote: unknown $1"; exit 1 ;;
+esac
+REMOTE
+
+cat > "$TMP/test.py" <<'PY'
+import sys, time
+sys.path.insert(0, 'chord_braille/aac/app')
+from bridge_keys import BridgeKeys
+mode = sys.argv[1] if len(sys.argv) > 1 else "info"
+bk = BridgeKeys(); t0 = time.time()
+while bk.peer is None and time.time() - t0 < 6: bk.poll(); time.sleep(0.05)
+if bk.peer is None:
+    sys.exit("no hello from the relay in 6 s: is the app running? (usbcheck status / start)")
+print("relay peer:", bk.peer, flush=True)
+def info():
+    bk.send("get_info"); t0 = time.time()
+    while time.time() - t0 < 4:
+        for kind, m, _ in bk.poll():
+            if kind == "other" and m.get("ev") == "info": print("info:", m["text"], flush=True); return
+        time.sleep(0.05)
+    print("no info answer in 4 s (Bridge.call failed on the relay: sketch not running?)")
+def cue(n=1):
+    for _ in range(n): bk.send("haptic", 1); time.sleep(0.6)
+if mode == "info":
+    info()
+elif mode == "haptic":
+    fx = [(1, "strong click"), (4, "sharp click"), (7, "soft bump"), (10, "double click"), (12, "triple click"), (14, "strong buzz")]
+    for rep in range(2):
+        for eid, name in fx:
+            print(f"haptic {eid:2d} {name}", flush=True); bk.send("haptic", eid); time.sleep(1.5)
+        time.sleep(1.0)
+    print("autocal", flush=True); bk.send("haptic_autocal"); time.sleep(2.5)
+    print("3 strong clicks after autocal", flush=True)
+    for _ in range(3): bk.send("haptic", 1); time.sleep(1.0)
+    info()
+elif mode == "backlight":
+    print("START CUE: triple click, then 3 s", flush=True); bk.send("haptic", 12); time.sleep(4)
+    cue(); print("A: backlight OFF 5 s   (good tail: dark;  reversed tail: no change)", flush=True); bk.send("backlight", False); time.sleep(5)
+    print("A: backlight ON 5 s    (good tail: lit;   reversed tail: no change)", flush=True); bk.send("backlight", True); time.sleep(5)
+    cue(); time.sleep(1.5)
+    for i in range(4):
+        print(f"B{i+1}: full repaint       (good tail: screen redraws, no flash; reversed: ~0.1 s flash)", flush=True); bk.send("flip", i % 2 == 1); time.sleep(3)
+    cue(); time.sleep(1.5)
+    print("C: 5 status redraws 1 s apart (reversed tail: 5 flickers)", flush=True)
+    for i in range(5): bk.send("set_status", f"bl test {i}"); time.sleep(1.0)
+    time.sleep(1); bk.send("haptic", 12); print("END CUE: triple click", flush=True)
+    bk.send("flip", False); bk.send("set_status", "Speech: starting...")
+elif mode == "flip":
+    print("flip on 3 s", flush=True); bk.send("flip", True); time.sleep(3)
+    print("flip off", flush=True); bk.send("flip", False)
+else:
+    sys.exit(f"unknown test {mode}")
+bk.close()
+PY
+
+"$ADB" push "$TMP/remote.sh" /tmp/usbcheck_remote.sh >/dev/null
+"$ADB" push "$TMP/test.py" /tmp/usbcheck_test.py >/dev/null
+rm -rf "$TMP"
+
+case "$cmd" in
+  status|logs|perf) "$ADB" shell sh /tmp/usbcheck_remote.sh "$cmd" 2>&1 | tee -a "$LOG" ;;
+  start)
+    say "stop + start reflashes the sketch and takes about 70 s; the screen goes dark then comes back."
+    "$ADB" shell sh /tmp/usbcheck_remote.sh start 2>&1 | tee -a "$LOG"
+    say "waiting 15 s for the relay, then the firmware info line:"; sleep 15
+    "$ADB" shell sh /tmp/usbcheck_remote.sh status 2>&1 | grep -A2 'last firmware' | tee -a "$LOG" ;;
+  info|haptic|backlight|flip) "$ADB" shell sh /tmp/usbcheck_remote.sh test "$cmd" 2>&1 | tee -a "$LOG" ;;
+  shell) exec "$ADB" shell ;;
+  *) echo "usage: bin/usbcheck status|start|logs|perf|info|haptic|backlight|flip|shell" >&2; exit 1 ;;
+esac
+say "=== end $cmd"

@@ -1,0 +1,10 @@
+state: RUNNING
+owner_pid   : 2201
+trigger_time: 612.004512300
+tstamp      : 0.000000000
+delay       : 1024
+avail       : 0
+avail_max   : 512
+-----
+hw_ptr      : 19889664
+appl_ptr    : 19890688

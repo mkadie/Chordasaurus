@@ -1,0 +1,253 @@
+#!/usr/bin/env python3
+"""Can this board be a USB keyboard? Proves every step except the one that needs device mode.
+
+PLAN.md's first architectural question. `bin/probe` establishes that the kernel
+has **no `f_hid` gadget function**, which looks like a dead end. It is not: the
+`usb_f_fs` (FunctionFS) module IS present, and FunctionFS lets USERSPACE define
+an arbitrary USB device -- including an HID-class one -- with no kernel rebuild.
+
+This builds that gadget for real, as far as it can be built:
+
+  configfs gadget tree  -> can we create one at all
+  ffs.hid0 function     -> does FunctionFS instantiate
+  hid.usb0 function     -> expected to FAIL; confirms the f_hid gap directly
+  link into a config    -> does the composite framework accept it
+  mount functionfs      -> does userspace get an ep0 to write descriptors to
+  UDC available?        -> the ONLY step that cannot be done today
+
+**IT NEVER BINDS TO A UDC, AND THAT IS THE SAFETY PROPERTY.** Writing a UDC name
+to the gadget's `UDC` attribute is what activates it and switches the controller
+to device mode. On this board that is destructive in a specific way -- see below
+-- so this script does not do it, and must not be "completed" by someone who has
+not read that.
+
+WHY YOU CANNOT JUST SWITCH TO DEVICE MODE FROM HERE. MEASURED 2026-10-06:
+the board's network is `enx6c1ff7ce9eef`, driver **`cdc_ncm`**, and it is an
+**ASIX AX88179 USB-3 Ethernet dongle** hanging off `4e00000.usb` -- the SAME
+dual-role controller. NetworkManager calls it "Wired connection 1" and type
+`ethernet`, which is why everyone including the person who plugged it in
+reasonably believes the board is on Ethernet. The CABLE is Ethernet. The PATH is
+USB.
+
+So that one controller carries the webcam, the keyboard AND the link this script
+arrives over, through four hubs. Switching it to device mode strands the board
+until a power cycle. **The control path and the port under test are the same
+bus.**
+
+The fix is an independent control path -- onboard WiFi (`wlan0`, `ath10k_snoc`,
+present and not rfkill-blocked, but disconnected with no saved profile) or a
+UART console. Then this becomes safe to finish.
+
+Usage:  sudo bin/hidcheck            # safe; builds and tears down
+        sudo bin/hidcheck --keep     # leave the tree up for inspection
+"""
+import argparse
+import os
+import subprocess
+import sys
+
+GADGET = "/sys/kernel/config/usb_gadget/ffsprobe"
+MNT = "/tmp/ffsprobe"
+
+G, R, Y, D, B, N = ("\033[32m", "\033[31m", "\033[33m", "\033[2m",
+                    "\033[1m", "\033[0m") if sys.stdout.isatty() else ("",) * 6
+
+
+def hdr(s):
+    print("\n%s=== %s%s" % (B, s, N))
+
+
+def ok(s):
+    print("  %sPASS%s %s" % (G, N, s))
+
+
+def bad(s):
+    print("  %sFAIL%s %s" % (R, N, s))
+
+
+def warn(s):
+    print("  %sWARN%s %s" % (Y, N, s))
+
+
+def inf(s):
+    print("  %s     %s%s" % (D, s, N))
+
+
+def sh(cmd):
+    return subprocess.run(cmd, shell=True, capture_output=True, text=True)
+
+
+def write(path, value):
+    try:
+        with open(path, "w") as f:
+            f.write(value)
+        return True
+    except OSError:
+        return False
+
+
+def teardown():
+    """Reverse order. Each step is allowed to fail -- it may never have happened."""
+    sh("umount %s" % MNT)
+    try:
+        os.rmdir(MNT)
+    except OSError:
+        pass
+    for p in ("configs/c.1/ffs.hid0",):
+        try:
+            os.remove(os.path.join(GADGET, p))
+        except OSError:
+            pass
+    for p in ("configs/c.1/strings/0x409", "configs/c.1", "functions/ffs.hid0",
+              "strings/0x409", ""):
+        try:
+            os.rmdir(os.path.join(GADGET, p))
+        except OSError:
+            pass
+    return not os.path.isdir(GADGET)
+
+
+def control_path_warning():
+    """Is the link this script arrived over riding the controller under test?"""
+    hdr("is it safe to switch this controller to device mode?")
+    route = sh("ip route get 10.42.0.1 2>/dev/null").stdout
+    iface = ""
+    for tok in route.split():
+        if tok.startswith("en") or tok.startswith("eth") or tok.startswith("wl"):
+            iface = tok
+            break
+    if not iface:
+        inf("could not identify the outbound interface; assume UNSAFE")
+        return False
+    drv = os.path.basename(
+        os.path.realpath("/sys/class/net/%s/device/driver" % iface)) \
+        if os.path.exists("/sys/class/net/%s/device/driver" % iface) else "?"
+    path = os.path.realpath("/sys/class/net/%s/device" % iface)
+    inf("link       %s  (driver %s)" % (iface, drv))
+    on_usb = "usb" in path and "4e00000.usb" in path
+    if iface.startswith("wl"):
+        ok("the control path is WIFI -- independent of the USB controller")
+        inf("switching the role would NOT cut this connection")
+        return True
+    if on_usb:
+        bad("THE CONTROL PATH RIDES THE CONTROLLER UNDER TEST.")
+        inf("%s" % path.replace("/sys/devices/", ""))
+        inf("An Ethernet CABLE through a USB dongle is still USB. Switching")
+        inf("this controller to device mode strands the board until a power")
+        inf("cycle, taking the webcam and keyboard with it.")
+        inf("Need: wifi on wlan0, or a UART console, before finishing this.")
+        return False
+    warn("link is not obviously on the test controller, but not obviously off it")
+    inf("%s" % path.replace("/sys/devices/", ""))
+    return False
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--keep", action="store_true",
+                    help="leave the gadget tree up for inspection")
+    args = ap.parse_args()
+
+    if os.geteuid() != 0:
+        print("needs root (configfs). Try: sudo bin/hidcheck")
+        return 2
+
+    print("Building a FunctionFS gadget. IT IS NEVER BOUND TO A UDC, so this")
+    print("cannot disturb the live USB bus. See the docstring before changing that.")
+
+    failures = []
+    try:
+        hdr("gadget framework")
+        sh("modprobe libcomposite")
+        try:
+            os.makedirs(GADGET, exist_ok=True)
+            ok("configfs gadget tree created")
+        except OSError as e:
+            bad("cannot create a gadget in configfs: %s" % e)
+            return 1
+
+        write(GADGET + "/idVendor", "0x1d6b")
+        write(GADGET + "/idProduct", "0x0104")
+        os.makedirs(GADGET + "/strings/0x409", exist_ok=True)
+        write(GADGET + "/strings/0x409/product", "chord_braille probe")
+        ok("device descriptors writable")
+
+        hdr("FunctionFS -- the userspace HID path")
+        try:
+            os.makedirs(GADGET + "/functions/ffs.hid0", exist_ok=True)
+            ok("ffs.hid0 created -- usb_f_fs instantiated")
+        except OSError as e:
+            bad("could not create ffs.hid0: %s" % e)
+            failures.append("functionfs")
+
+        hdr("f_hid -- expected to fail, and that IS the finding")
+        try:
+            os.makedirs(GADGET + "/functions/hid.usb0")
+            warn("hid.usb0 CREATED -- f_hid exists after all. The kernel changed;")
+            inf("re-read RESULTS.md 2026-10-06, which says it does not.")
+            os.rmdir(GADGET + "/functions/hid.usb0")
+        except OSError:
+            ok("hid.usb0 refused -- no f_hid in this kernel, confirmed directly")
+
+        hdr("composite configuration")
+        os.makedirs(GADGET + "/configs/c.1/strings/0x409", exist_ok=True)
+        write(GADGET + "/configs/c.1/strings/0x409/configuration", "probe")
+        try:
+            os.symlink(GADGET + "/functions/ffs.hid0",
+                       GADGET + "/configs/c.1/ffs.hid0")
+            ok("function linked into a configuration")
+        except OSError as e:
+            bad("could not link the function into a config: %s" % e)
+            failures.append("link")
+
+        hdr("can userspace define the device?")
+        os.makedirs(MNT, exist_ok=True)
+        r = sh("mount -t functionfs hid0 %s" % MNT)
+        if r.returncode == 0:
+            ok("functionfs mounted at %s" % MNT)
+            if os.path.exists(MNT + "/ep0"):
+                ok("ep0 present -- userspace CAN define its own USB device,")
+                inf("which is the whole FunctionFS argument. An HID-class")
+                inf("descriptor written here needs no kernel rebuild.")
+            else:
+                bad("no ep0")
+                failures.append("ep0")
+        else:
+            bad("functionfs would not mount: %s" % r.stderr.strip())
+            failures.append("mount")
+
+        hdr("the one step that cannot be done today")
+        udcs = os.listdir("/sys/class/udc") if os.path.isdir("/sys/class/udc") else []
+        if udcs:
+            ok("UDC available: %s" % " ".join(udcs))
+            inf("so this gadget COULD be activated:")
+            inf("  echo %s > %s/UDC" % (udcs[0], GADGET))
+            inf("Read control_path_warning below FIRST.")
+        else:
+            warn("NO UDC registered -- the controller is in host mode, so no")
+            inf("gadget can be activated. Everything above is proven; this")
+            inf("is the only remaining step.")
+
+        safe = control_path_warning()
+
+        hdr("verdict")
+        if failures:
+            bad("blocked: %s" % ", ".join(failures))
+        else:
+            ok("every step a host-mode board can prove, passes.")
+            inf("USB HID via FunctionFS is VIABLE on this kernel.")
+        if not safe:
+            inf("UNPROVEN until the board has a control path off this USB")
+            inf("controller. Get wlan0 connected, then re-run and bind.")
+        return 1 if failures else 0
+    finally:
+        hdr("teardown")
+        if args.keep:
+            inf("--keep: leaving %s up. Remove it with a plain run." % GADGET)
+        else:
+            ok("gadget tree removed") if teardown() else warn(
+                "%s may still be present -- check by hand" % GADGET)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

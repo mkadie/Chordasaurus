@@ -1,0 +1,208 @@
+#!/usr/bin/env python3
+"""What I/O does this board actually expose? Run this before designing anything.
+
+PLAN.md step 2. It is cheap and it bounds the design, which is the opposite of
+how the sibling project proceeded -- that one set its architecture first and
+found its real constraint two months later.
+
+This answers questions, it does not test a design:
+
+  USB gadget HID   -- /dev/hidg*, and whether configfs is available to make one.
+                      This is the fork in PLAN.md: can the UNO Q BE a keyboard,
+                      or must it feed a companion board that is one?
+  serial           -- by-id, because device numbers are not stable on this board
+  i2c / spi / gpio -- for a braille cell driver or a key matrix
+  input devices    -- is a keyboard already visible, and what does it look like
+  governor         -- `performance` or every latency number below is void
+
+Nothing here writes to a device. Reading /dev entries is safe; claiming a device
+is not, and this project shares the board with unoq-gaze-spike.
+
+Usage:  bin/probe
+"""
+import glob
+import os
+import subprocess
+import sys
+
+G, R, Y, D, B, N = ("\033[32m", "\033[31m", "\033[33m", "\033[2m",
+                    "\033[1m", "\033[0m") if sys.stdout.isatty() else ("",) * 6
+
+
+def hdr(s):
+    print("\n%s=== %s%s" % (B, s, N))
+
+
+def ok(s):
+    print("  %sPASS%s %s" % (G, N, s))
+
+
+def bad(s):
+    print("  %sFAIL%s %s" % (R, N, s))
+
+
+def warn(s):
+    print("  %sWARN%s %s" % (Y, N, s))
+
+
+def inf(s):
+    print("  %s     %s%s" % (D, s, N))
+
+
+def sh(cmd):
+    try:
+        return subprocess.run(cmd, shell=True, capture_output=True, text=True,
+                              timeout=10).stdout.strip()
+    except Exception:
+        return ""
+
+
+def listing(pattern):
+    return sorted(glob.glob(pattern))
+
+
+def main():
+    fails = []
+
+    hdr("board")
+    inf("hostname  %s" % sh("hostname"))
+    inf("arch      %s" % sh("uname -m"))
+    inf("kernel    %s" % sh("uname -r"))
+    inf("cpus      %s" % sh("nproc"))
+    inf("rootfs    %s" % sh("df -h / | awk 'NR==2{print $4\" free of \"$2}'"))
+
+    hdr("cpu governor")
+    gov = ""
+    try:
+        with open("/sys/devices/system/cpu/cpu0/cpufreq/scaling_governor") as f:
+            gov = f.read().strip()
+    except OSError:
+        pass
+    if gov == "performance":
+        ok("governor performance")
+    else:
+        # Not a FAIL -- the board boots this way every time, so it is a reminder
+        # rather than a defect. But any latency measured now is void: 7.8 Hz vs
+        # 19.4 Hz was measured on this alone in the sibling project.
+        warn("governor %r -- ANY latency measured now is void. Fix: ./hil perf"
+             % (gov or "unreadable"))
+
+    hdr("USB gadget HID -- can this board BE a keyboard?")
+    # THE FIRST VERSION OF THIS CHECK GOT IT WRONG, and the way it was wrong is
+    # worth keeping. It saw an empty /sys/class/udc/ and suggested the board
+    # "may be host-only". It is not: the kernel has CONFIG_USB_DWC3_DUAL_ROLE=y
+    # and a typec role switch, and the port reported data_role `device`. One
+    # absent sysfs entry was read as a hardware conclusion.
+    #
+    # So ask the question that actually decides it: IS THE HID GADGET FUNCTION
+    # IN THIS KERNEL AT ALL? MEASURED 2026-10-06: it is not -- neither in the
+    # config nor in /lib/modules. See RESULTS.md.
+    hidg = listing("/dev/hidg*")
+    if hidg:
+        ok("gadget HID live: %s" % " ".join(hidg))
+
+    f_hid_mod = sh("modinfo usb_f_hid 2>&1 | head -1")
+    have_mod = bool(f_hid_mod) and "not found" not in f_hid_mod.lower()
+    cfg_hid = sh("(zcat /proc/config.gz 2>/dev/null || cat /boot/config-$(uname -r) "
+                 "2>/dev/null) | grep CONFIG_USB_CONFIGFS_F_HID")
+    cfg_on = cfg_hid.strip().endswith(("=y", "=m"))
+
+    if have_mod or cfg_on:
+        ok("HID gadget function AVAILABLE (config %r, module %s)"
+           % (cfg_hid.strip() or "?", "present" if have_mod else "absent"))
+        inf("so PLAN.md's fork is open both ways -- the UNO Q could emit HID")
+    else:
+        warn("NO HID GADGET FUNCTION IN THIS KERNEL.")
+        inf("  config: %s" % (cfg_hid.strip() or "CONFIG_USB_CONFIGFS_F_HID absent"))
+        inf("  module: usb_f_hid %s" % ("present" if have_mod else "NOT in /lib/modules"))
+        inf("This board cannot present itself as a keyboard the normal way.")
+        inf("Paths: a companion board over serial (no kernel work, and already")
+        inf("the sibling project's architecture), or FunctionFS in USERSPACE.")
+        ffs = sh("modinfo usb_f_fs 2>&1 | head -1")
+        if ffs and "not found" not in ffs.lower():
+            ok("FunctionFS IS present -- a userspace USB device is possible")
+            inf("without rebuilding the kernel. Untried. See RESULTS.md.")
+
+    cfg = os.path.isdir("/sys/kernel/config")
+    (ok if cfg else warn)("configfs %s"
+                          % ("mounted at /sys/kernel/config" if cfg
+                             else "NOT mounted -- no gadget can be built without it"))
+    udc = listing("/sys/class/udc/*")
+    if udc:
+        ok("UDC registered: %s" % " ".join(os.path.basename(u) for u in udc))
+    else:
+        # NOT evidence of host-only hardware -- see the comment above.
+        inf("no UDC registered, so nothing can bind a gadget right now.")
+        for f in ("data_role", "power_role"):
+            v = sh("cat /sys/class/typec/port0/%s 2>/dev/null" % f)
+            if v:
+                inf("  typec %-11s %s   (brackets = current)" % (f, v))
+        inf("An empty udc with data_role `device` is a KNOWN UNEXPLAINED")
+        inf("discrepancy -- do not resolve it by picking the convenient half.")
+        inf("Changing the USB role on a board reached over the network is not")
+        inf("a read-only act; it can cut the link and the attached keyboard.")
+
+    hdr("serial")
+    byid = listing("/dev/serial/by-id/*")
+    if byid:
+        ok("%d by-id link(s)" % len(byid))
+        for p in byid:
+            inf(os.path.basename(p))
+    else:
+        inf("nothing in /dev/serial/by-id/")
+    tty = [t for t in listing("/dev/ttyUSB*") + listing("/dev/ttyACM*")]
+    inf("raw tty   %s" % (" ".join(tty) if tty else "none"))
+    inf("NOTE: always open by-id, never by number -- device numbers on this")
+    inf("board are not stable between boots.")
+
+    hdr("i2c / spi / gpio")
+    for label, pat in (("i2c", "/dev/i2c-*"), ("spi", "/dev/spidev*"),
+                       ("gpiochip", "/dev/gpiochip*")):
+        got = listing(pat)
+        inf("%-9s %s" % (label, " ".join(got) if got else "none"))
+
+    hdr("input devices")
+    ids = listing("/dev/input/by-id/*")
+    if ids:
+        for p in ids:
+            inf(os.path.basename(p))
+    else:
+        inf("nothing in /dev/input/by-id/")
+
+    hdr("device contention -- the sibling project shares this board")
+    # A leftover process holding a device makes the next open fail in a way that
+    # reads exactly like dead hardware. MEASURED 2026-10-04: a talker left
+    # running for 32 minutes blocked a measurement and looked like a broken
+    # camera.
+    watch = ["/dev/video0"] + hidg + listing("/dev/i2c-*")
+    busy = []
+    for dev in watch:
+        who = sh("fuser %s 2>/dev/null" % dev)
+        if who:
+            busy.append("%s (pid%s)" % (dev, who))
+    if busy:
+        warn("HELD: %s" % ", ".join(busy))
+        inf("`fuser -v <dev>` names the holder. Check this BEFORE suspecting")
+        inf("hardware, and before blaming your own code.")
+    else:
+        ok("nothing holding the devices checked")
+    procs = sh("ps -eo pid,etime,cmd | grep -iE 'talker|bin/menu' "
+               "| grep -v grep")
+    if procs:
+        inf("other project processes running:")
+        for line in procs.splitlines():
+            inf("  " + line.strip())
+
+    hdr("summary")
+    if fails:
+        for f in fails:
+            bad(f)
+        return 1
+    inf("Nothing here is a pass/fail gate yet -- this probe exists to ANSWER")
+    inf("questions, not to grade a design. Write what it told you into")
+    inf("RESULTS.md with today's date, especially the USB gadget answer.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

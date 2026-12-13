@@ -1,0 +1,23 @@
+# System (root) unit: the UNO Q audio watchdog. At boot it restarts the ADSP when the sound card
+# fails to appear (RESULTS 2026-11-19); afterwards it keeps polling the service's playback stream
+# and, when it finds it frozen (RESULTS 2026-11-21 08:06), does a CONTROLLED REBOOT — an in-place
+# ADSP restart with the card bound reset the board (RESULTS 2026-11-22 17:49). See audio-watchdog.sh
+# for what it watches and how to force a test. Installed by setup/unoq/root.sh / install.sh (root
+# step) into /etc/systemd/system. Harmless while healthy: one /proc read + one journalctl per 3 s.
+[Unit]
+Description=chord_braille audio watchdog (ADSP restart on missing card at boot; reboot on frozen stream)
+DefaultDependencies=no
+After=sysinit.target systemd-journald.service
+Before=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=@REPO@/setup/unoq/audio-watchdog.sh
+# exit 1 = gave up on one incident after CHORD_BRAILLE_AUDIO_ATTEMPTS; try again with a fresh count
+Restart=on-failure
+RestartSec=60
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

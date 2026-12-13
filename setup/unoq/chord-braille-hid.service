@@ -1,0 +1,15 @@
+# User unit: the USB keyboard daemon (aac/app/hidkbd.py). Serves the FunctionFS instance the root half
+# (chord-braille-hid-gadget.service) mounts at /dev/usb-ffs/hid0 and types what chord-braille-aac sends it on
+# UDP 127.0.0.1:5059 when the Keyboard setting is on. Idles when no computer is on the USB-C cable.
+# Installed by setup/unoq/install.sh with the @...@ fields filled in.
+[Unit]
+Description=chord_braille USB keyboard daemon (FunctionFS HID)
+
+[Service]
+ExecStart=@VENV@/bin/python @REPO@/aac/app/hidkbd.py
+WorkingDirectory=@REPO@
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target

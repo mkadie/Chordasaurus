@@ -1,0 +1,65 @@
+path,depth,label,say,text,kind,icon,lehmer,line
+1,1,Yes,Yes.,Yes.,,thumbs_up,0,10
+1-4,2,Okay,Okay.,Okay.,,ok_hand,2,11
+1-5,2,"Yes, please","Yes, please.","Yes, please.",,thumbs_up,3,12
+1-2,2,I don't know,I don't know.,I don't know.,,shrug,0,13
+1-6,2,Maybe,Maybe.,Maybe.,,scale,4,14
+1-3,2,I understand,I understand.,I understand.,,light_bulb,1,15
+1-8,2,I agree,I agree.,I agree.,,handshake,6,16
+1-7,2,That's right,That's right.,That's right.,,check_mark,5,17
+2,1,Wants,I want something.,I want something.,,pointing_hand,1,19
+2-4,2,Bathroom,I need the bathroom.,I need the bathroom.,,toilet,9,20
+2-1,2,Drink,I want a drink.,I want a drink.,,cup_with_straw,7,21
+2-5,2,Food,I'm hungry.,I'm hungry.,,fork_and_knife,10,22
+2-6,2,Break,I need a break.,I need a break.,,pause,11,23
+2-3,2,More,"More, please.","More, please.",,plus,8,24
+2-8,2,Go,I want to go.,I want to go.,,door,13,25
+2-7,2,Something else,I want something different.,I want something different.,,shuffle,12,26
+3,1,Hello,Hello!,Hello!,,waving_hand,2,28
+3-4,2,Thank you,Thank you.,Thank you.,,folded_hands,16,29
+3-1,2,Goodbye,Goodbye.,Goodbye.,,waving_hand,14,30
+3-5,2,How are you?,How are you?,How are you?,,smiling_face,17,31
+3-2,2,Nice to meet you,Nice to meet you.,Nice to meet you.,,handshake,15,32
+3-6,2,Please,Please.,Please.,,folded_hands,18,33
+3-8,2,Sorry,I'm sorry.,I'm sorry.,,pensive_face,20,34
+3-7,2,Excuse me,Excuse me.,Excuse me.,,raised_hand,19,35
+4,1,No,No.,No.,,thumbs_down,3,37
+4-1,2,Wait,"Please wait, I'm still talking.","Please wait, I'm still talking.",,hourglass,21,38
+4-2,2,Stop,Stop.,Stop.,,stop_sign,22,39
+4-5,2,"No, thank you","No, thank you.","No, thank you.",,thumbs_down,24,40
+4-3,2,Not now,Not now.,Not now.,,clock,23,41
+4-6,2,I don't understand,I don't understand.,I don't understand.,,question_mark,25,42
+4-7,2,That's not right,That's not right.,That's not right.,,cross_mark,26,43
+4-8,2,Don't do that,Please don't do that.,Please don't do that.,,prohibited,27,44
+5,1,Help,Help!,Help!,,sos,4,46
+5-1,2,Help me,Can you help me?,Can you help me?,,raised_hand,28,47
+5-4,2,Emergency,This is an emergency. Get help now.,This is an emergency. Get help now.,,ambulance,31,48
+5-2,2,Pain,I'm in pain.,I'm in pain.,,bandage,29,49
+5-3,2,I feel sick,I don't feel well.,I don't feel well.,,nauseated_face,30,50
+5-6,2,Move me,Please help me change position.,Please help me change position.,,wheelchair,32,51
+5-7,2,Medicine,I need my medicine.,I need my medicine.,,pill,33,52
+5-8,2,Call someone,Please call someone for me.,Please call someone for me.,,telephone,34,53
+6,1,Question,I have a question.,I have a question.,,question_mark,5,55
+6-1,2,What?,What is it?,What is it?,,question_mark,35,56
+6-4,2,Where?,Where is it?,Where is it?,,map_pin,38,57
+6-2,2,Who?,Who is it?,Who is it?,,bust,36,58
+6-5,2,How?,How does it work?,How does it work?,,gear,39,59
+6-3,2,When?,When is it?,When is it?,,calendar,37,60
+6-7,2,Why?,Why?,Why?,,thinking_face,40,61
+6-8,2,Say again,Can you say that again?,Can you say that again?,,repeat,41,62
+7,1,Feelings,Let me tell you how I feel.,Let me tell you how I feel.,,heart,6,64
+7-4,2,Happy,I'm happy.,I'm happy.,,smiling_face,45,65
+7-1,2,Tired,I'm tired.,I'm tired.,,sleepy_face,42,66
+7-5,2,Frustrated,I'm frustrated.,I'm frustrated.,,persevering_face,46,67
+7-2,2,Sad,I'm sad.,I'm sad.,,crying_face,43,68
+7-6,2,Excited,I'm excited!,I'm excited!,,star_struck,47,69
+7-3,2,Worried,I'm worried.,I'm worried.,,worried_face,44,70
+7-8,2,Angry,I'm angry.,I'm angry.,,angry_face,48,71
+8,1,Talk about,I want to talk about something.,I want to talk about something.,,speech_balloon,7,73
+8-1,2,Time,What time is it?,What time is it?,,clock,49,74
+8-4,2,Places,Let's talk about where to go.,Let's talk about where to go.,,map,52,75
+8-2,2,Things,I want to talk about a thing.,I want to talk about a thing.,,package,50,76
+8-5,2,Weather,How is the weather?,How is the weather?,,sun_behind_cloud,53,77
+8-3,2,Work,Let's talk about work.,Let's talk about work.,,briefcase,51,78
+8-6,2,Family,Let's talk about family.,Let's talk about family.,,family,54,79
+8-7,2,News,What's new?,What's new?,,newspaper,55,80

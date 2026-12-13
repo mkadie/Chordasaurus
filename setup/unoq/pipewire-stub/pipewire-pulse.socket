@@ -1,0 +1,7 @@
+[Unit]
+Description=PipeWire-Pulse stub socket (chord_braille: see pipewire-stub/README.md)
+[Socket]
+ListenStream=%t/chord-braille-pipewire-pulse-stub
+Service=pipewire-stub.service
+[Install]
+WantedBy=sockets.target

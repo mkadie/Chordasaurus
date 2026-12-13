@@ -1,0 +1,229 @@
+# Phrase tree v0 (2026-11-30), conference visitors. Every node is itself a phrase (stopping there says it).
+# Level 1 follows the current core shelves + the AU 2027 shelf, so v0 scores "how it is now"-like structure.
+Yes.
+  Okay.
+    Sounds good.
+    Sure, why not.
+    Fine with me.
+  Yes, please.
+    Yes, I'd love to.
+    Yes, that would help.
+  I agree.
+    Good point.
+    Exactly.
+    I think so too.
+  That's right.
+    You got it.
+    Correct.
+  Maybe.
+    Let me think about it.
+    I'm not sure yet.
+    Ask me later.
+  I don't know.
+    I have no idea.
+    I'm not sure.
+  I understand.
+    Got it, thanks.
+    That makes sense.
+  Me too.
+    Same here.
+    I feel the same way.
+No.
+  No, thank you.
+    I'm fine, thanks.
+    Not for me.
+  Please wait, I'm still talking.
+    Give me a moment to type.
+    I'm not finished.
+    Let me finish, please.
+  Please say that again.
+    Can you repeat that?
+    Please speak a little slower.
+    Please speak a little louder.
+  I don't understand.
+    What do you mean?
+    Can you explain that another way?
+    Can you write it down?
+  Stop.
+    Please stop.
+    That's enough.
+  Not now.
+    Maybe later.
+    I'm busy right now.
+  I disagree.
+    I see it differently.
+    That's not what I meant.
+  That's wrong.
+    You misunderstood me.
+    Let me correct that.
+Hello!
+  Nice to meet you.
+    Pleased to meet you too.
+    I've heard about your work.
+  How are you?
+    I'm good, thanks. And you?
+    How is the conference going?
+    Are you enjoying the event?
+  Thank you.
+    Thank you so much.
+    Thanks for your help.
+    Thanks for listening.
+    I appreciate it.
+  Please.
+    Excuse me.
+    Could you help me?
+  I'm sorry.
+    Sorry, my mistake.
+    Sorry to interrupt.
+    Sorry I'm late.
+  Goodbye.
+    See you later.
+    See you tomorrow.
+    Have a great day.
+    It was nice talking to you.
+  I use this device to talk.
+    It speaks what I type.
+    Please be patient with me.
+    You can talk to me normally.
+  Welcome!
+    Come on in.
+    Good to see you again.
+I need something.
+  I need the bathroom.
+    Where is the nearest restroom?
+    Is there an accessible restroom?
+  I'm thirsty.
+    I need some water.
+    Can I get a coffee?
+  I'm hungry.
+    Where can I get lunch?
+    Is there something to eat?
+    I have food allergies.
+  I need a break.
+    I need to sit down.
+    I need a few minutes.
+    I'm tired.
+  It's too loud here.
+    Can we move somewhere quieter?
+    Is there a quiet room?
+    It's too crowded.
+  I need help.
+    Please get help.
+    I don't feel well.
+    Call my contact person.
+  I need to charge my device.
+    Is there an outlet nearby?
+    My battery is low.
+  I want to go.
+    I want to leave now.
+    Let's go.
+    Can you walk with me?
+Can you help me find something?
+  Where is the restroom?
+    Is it far?
+    Which way?
+  Where is the exhibit hall?
+    Where is the booth for this company?
+    Where is the maker area?
+  Where is my session room?
+    Which room is this talk in?
+    Is this the right room?
+  Where can I get food?
+    Where is the coffee?
+    Where is the water?
+  Is there an elevator?
+    Is there an accessible route?
+    Where is the ramp?
+  Where is registration?
+    I need my badge.
+    I lost my badge.
+  Where is the exit?
+    Where is the shuttle?
+    Where is the taxi stand?
+    Where is my hotel?
+  Can you show me on the map?
+    Can you point the way?
+    Can you take me there?
+Let me tell you about myself.
+  My name is ...
+    Please call me by my first name.
+    How do you say your name?
+  I work in product design.
+    I design electronics.
+    I work in architecture and construction.
+    I work in manufacturing.
+  I'm a maker.
+    I build things in my spare time.
+    I like 3D printing.
+    I make assistive technology.
+  I'm a student.
+    I'm studying engineering.
+    I'm looking for an internship.
+  I'm here to learn.
+    This is my first time here.
+    I come every year.
+  I'm looking for a job.
+    I'm open to new opportunities.
+    Are you hiring?
+  I live nearby.
+    I traveled here for the conference.
+    I'm from out of town.
+  I'd like to meet people.
+    What do you work on?
+    Can we connect?
+    Here's my contact information.
+    Do you have a card?
+    Let's stay in touch.
+Which session are you going to?
+  Where is my next session?
+    When does it start?
+    How long is it?
+    Is it full?
+  That was a great talk.
+    I learned a lot.
+    The demo was impressive.
+    I didn't agree with everything.
+  I have a question for the speaker.
+    Can I ask a question?
+    Where can I get the slides?
+    Is it being recorded?
+  Can I sit here?
+    Is this seat taken?
+    Can we sit near the front?
+  What did you think of the keynote?
+    What's been your favorite talk?
+    What should I see next?
+  Is there a workshop?
+    Do I need to sign up?
+    Is there space left?
+  When is lunch?
+    When is the next break?
+    When does the event end today?
+  Is there a party tonight?
+    Are you going to the reception?
+    Want to get dinner?
+Let me tell you about this device.
+  It's a pocket chord keyboard that talks.
+    It fits in one hand.
+    The battery lasts all day.
+  I press chords with my fingers.
+    Each finger is a button.
+    It uses the Perkins braille layout.
+  All the speech runs on the device.
+    No internet is needed.
+    It works anywhere.
+  It's open source.
+    The design files are public.
+    Anyone can build one.
+  Would you like to try it?
+    Press these buttons with your fingers.
+    Press the thumb button to speak.
+  I designed it in Fusion.
+    The circuit boards were designed in Fusion too.
+    Want to see the 3D model?
+  It helps people who can't speak.
+    It's for people who use AAC.
+    It also works for blind users.
+  How much does it cost?
+    It's about the price of a phone case.
+    You can build it yourself.

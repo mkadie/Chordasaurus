@@ -1,0 +1,4 @@
+@title AU 2027 event build — core + convention shelf (tiers 1-3)
+@profile adult, event booth
+@include core-shelves.lib
+@include shelf8-au2027.lib
