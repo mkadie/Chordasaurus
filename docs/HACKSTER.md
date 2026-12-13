@@ -246,7 +246,7 @@ On Hackster each step starts "Step N:".
 2. **Solder.** Hand-solder the two Samtec FTSH-130 plugs on the underside of the primary board, and the UNO R3 headers
    on the bottom board.
 3. **Order the enclosure.** Upload [`mech/case/release/pcbway_upload_cabled_contest`](https://github.com/mkadie/Chordasaurus/tree/main/mech/case/release/pcbway_upload_cabled_contest) to PCBWay: the panel, tub and
-   bezel STEPs and the 18 key 3MFs, printed by PCBWay's 3D printing service. The same folder has the support frame with board locators
+   bezel STEPs and the 18 key STEPs (labels from user testing), printed by PCBWay's 3D printing service. The same folder has the support frame with board locators
    ([`SupportFrameWLocators.step`](https://github.com/mkadie/Chordasaurus/blob/main/mech/case/release/pcbway_upload_cabled_contest/SupportFrameWLocators.step)),
    which replaces the earlier spacer frame and tube spacers.
 4. **Fit the keys.** Each key cap is named for its switch number. Press SW1 to SW10 into the top panel and SW11 to

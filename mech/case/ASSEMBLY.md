@@ -1,8 +1,8 @@
 # chord_braille — assembly instructions (cabled-LCD contest build)
 
 Pictures: `assembly/assembly_1..4_*.png` (also in `ASSEMBLY.pdf`). In every picture the **USB-C edge is at the top**.
-Each key is labelled with its **SW number** (large) and its function and legend. The SW number is in the file name:
-`key_top_SW1_DOT1.3mf` goes in the hole marked **SW1**.
+Each key cap says what the key does (`docs/KEY-LABELS.md`); its SW number is in the file name, so
+`key_top_SW1_DOT1_4.step` (label "4") goes in the hole marked **SW1**.
 
 ## 1. Parts
 
