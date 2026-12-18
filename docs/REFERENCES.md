@@ -460,6 +460,25 @@ cues. Supports: cite the 2025 edition if used; the 2008 text is withdrawn.
 
 ---
 
+## 8. Expression and tone of voice (added 2026-12-17, for `EXPRESSION.md`)
+
+**A chord of meaning.** Christine Sun Kim, *The enchanting music of sign language*, TED Fellows Retreat, Aug 2015.
+<https://www.ted.com/talks/christine_sun_kim_the_enchanting_music_of_sign_language> Transcript read in full.
+Supports: comparing ASL's simultaneous parts to a piano chord. It is a talk by a Deaf artist, not a study.
+
+**Tone of voice is missing from AAC.** Pullin & Hennig, "17 Ways to Say Yes", *AAC* 31(2):170–180, 2015,
+doi:10.3109/07434618.2015.1037930. <https://pmc.ncbi.nlm.nih.gov/articles/PMC4487598/> Passages read, not the whole
+paper. Supports: people who use speech devices have very little control over tone.
+
+**Choosing a voice with the face.** Székely et al., "WinkTalk", SLPAT workshop at NAACL-HLT, pp. 5–8, 2012.
+<https://preview.aclanthology.org/moar-dois/W12-2902.pdf> Read as a tool's summary. Supports: the idea has been tried;
+its ten test users generally preferred picking the voice by hand.
+
+**Faces do not reliably show emotions.** Barrett et al., "Emotional Expressions Reconsidered", *Psychological Science in
+the Public Interest*, 2019, doi:10.1177/1529100619832930. <https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856/> Passages
+read; a published correction (doi:10.1177/1529100619889954) was not opened. Supports: the user teaches the device, and
+the device does not guess feelings.
+
 ## Gaps — claims we may want to make that I could NOT find support for
 
 1. **Perceivable latency for a physical key → audio/haptic response.** All

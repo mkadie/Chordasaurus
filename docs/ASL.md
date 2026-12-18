@@ -78,6 +78,13 @@ Model-made glosses scored against the original sentences. The numbers, method an
 - ASL order needs about 20 % fewer picks than English;
 - the right next sign is among the knob's 3 suggestions 37-39 % of the time.
 
+## A chord, not a string
+
+Christine Sun Kim's TED talk [The enchanting music of sign language](https://www.ted.com/talks/christine_sun_kim_the_enchanting_music_of_sign_language)
+(2015) puts the first limit above better than we did: she compares English to one piano key at a time, and ASL to a
+chord of hand shape, face, body and speed. This test keeps only the order of the words and loses the rest of the chord.
+What a key press could carry besides the word is in [`EXPRESSION.md`](EXPRESSION.md).
+
 ## Next
 
 - **Run it on the board:** the rules are fast (string work), but the lookup is not measured there.

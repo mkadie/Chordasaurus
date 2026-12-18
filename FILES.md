@@ -66,5 +66,6 @@ merges.
 | Write-up drafts (technical article, video script) | `docs/article/` |
 | Claims for the write-up, each with its evidence | `docs/WRITEUP-NOTES.md` |
 | Braille, compose and encodings | `docs/BRAILLE.md`, `docs/COMPOSE.md`, `docs/ENCODINGS.md` |
+| How a phrase is said, not only what is said (idea, not built) | `docs/EXPRESSION.md` |
 | Importing into Fusion | `docs/FUSION-IMPORT.md` |
 | License and third-party licenses | `LICENSE.md`, `NOTICE.md` |

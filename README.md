@@ -38,6 +38,12 @@ raised braille; [`docs/KEY-LABELS.md`](docs/KEY-LABELS.md) explains the labels a
 | Write-ups | [`LCD_Mayham.md`](LCD_Mayham.md) (screens), [`autotuning.md`](autotuning.md) (sound and picture testing) |
 | Videos and photos | [Chordasaurus on YouTube](https://www.youtube.com/playlist?list=PLUwFmgm2PZjk) · [photo album](https://photos.app.goo.gl/5TufGKTJtt29DNqZ9) |
 
+## What's next
+
+A chord chooses *what* to say. We want the same press to choose *how* to say it:
+[`docs/EXPRESSION.md`](docs/EXPRESSION.md). For people who can't use ten keys, an upcoming project, `capture_emotion`,
+will read timing, force, posture or face, taught by the person using it. It isn't public yet; the link will go here.
+
 ## Who we are
 
 Assistive devices are our passion. We build them and give them away, one person, one device. The software was

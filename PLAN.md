@@ -316,6 +316,12 @@ a mass-storage or serial function in the same FunctionFS composite gadget as the
 device, above), or a tiny form served over USB networking. The Exchange (Cyberdeck) sends only
 `Profile.shared()`, which is empty unless share is on.
 
+### Expression: how a phrase is said (2026-12-17, from T-Rex, after Christine Sun Kim's TED talk) — not built
+
+Strength from how long the speaking thumb is held, with the knob as a tone picker to compare against. First test needs
+no new hardware: the key times are already logged. Design and limits: `docs/EXPRESSION.md`. Force, posture and face go to
+a separate project, `mkadie/capture_emotion` (private, created 2026-12-17). **This does not add a camera to this device.**
+
 ## Explicitly not doing yet
 
 - No hardware purchases until 2, 4 and 6 are answered.

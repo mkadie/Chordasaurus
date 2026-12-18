@@ -307,6 +307,9 @@ has also fed many quality-of-life and speed-of-use upgrades back from our other 
 - **A clinical trial** of the device: we are going to suggest it for the trial we are working on.
 - **Academic papers** from the measurements and the vocabulary research.
 - **Funding** beyond our own pocket, so that one-person-one-device can become more people.
+- **Expression:** the same press that chooses the words should choose how they are said, starting with how long a key is
+  held ([`docs/EXPRESSION.md`](https://github.com/mkadie/Chordasaurus/blob/main/docs/EXPRESSION.md)). An upcoming
+  project, `capture_emotion`, takes the idea to people who can't use ten keys.
 - **Rev5:** the speaker and the knob swap places so the knob is within thumb reach.
 
 ## Files and links
