@@ -6,7 +6,7 @@ AU 2027 | say=Hi, I'm at Autodesk University! | icon=autodesk_au | key=8
     How I type | say=I press chords with my fingers, and it speaks. | icon=raised_hand
     Braille | say=It uses the Perkins braille layout, the standard since 1951. | icon=braille
     No cloud | say=All the speech runs on the device. No internet needed. | icon=no_cloud
-    Open source | say=It's open source. The design files are public. | icon=open_book
+    Open source | say=The hardware is open source. The firmware is free for noncommercial use. | icon=open_book
     Try it | say=Would you like to try it? | icon=pointing_hand
   Networking | say=I'd like to meet people here. | icon=handshake
     Your work | say=What do you work on? | icon=briefcase

@@ -73,7 +73,7 @@ Nodes: 106
 | 8-1-5 |     How I type | I press chords with my fingers, and it speaks. |
 | 8-1-2 |     Braille | It uses the Perkins braille layout, the standard since 1951. |
 | 8-1-6 |     No cloud | All the speech runs on the device. No internet needed. |
-| 8-1-3 |     Open source | It's open source. The design files are public. |
+| 8-1-3 |     Open source | The hardware is open source. The firmware is free for noncommercial use. |
 | 8-1-7 |     Try it | Would you like to try it? |
 | 8-4 |   Networking | I'd like to meet people here. |
 | 8-4-1 |     Your work | What do you work on? |

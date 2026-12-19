@@ -61,7 +61,7 @@ path,depth,label,say,text,kind,icon,lehmer,line
 8-1-5,3,How I type,"I press chords with my fingers, and it speaks.","I press chords with my fingers, and it speaks.",,raised_hand,297,77
 8-1-2,3,Braille,"It uses the Perkins braille layout, the standard since 1951.","It uses the Perkins braille layout, the standard since 1951.",,braille,294,78
 8-1-6,3,No cloud,All the speech runs on the device. No internet needed.,All the speech runs on the device. No internet needed.,,no_cloud,298,79
-8-1-3,3,Open source,It's open source. The design files are public.,It's open source. The design files are public.,,open_book,295,80
+8-1-3,3,Open source,The hardware is open source. The firmware is free for noncommercial use.,The hardware is open source. The firmware is free for noncommercial use.,,open_book,295,80
 8-1-7,3,Try it,Would you like to try it?,Would you like to try it?,,pointing_hand,299,81
 8-4,2,Networking,I'd like to meet people here.,I'd like to meet people here.,,handshake,52,82
 8-4-1,3,Your work,What do you work on?,What do you work on?,,briefcase,312,83
