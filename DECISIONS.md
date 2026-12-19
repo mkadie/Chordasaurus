@@ -804,8 +804,7 @@ name is heard whole. Other apps return no greeting. Boot into a persisted app is
 - **License split (T-Rex, 2026-12-19): the hardware is open source, the firmware is noncommercial.** Hardware (`hw/`, `mech/`,
   `docs/PINMAP.md`, BOM) is CERN-OHL-S-2.0 (`LICENSE-HARDWARE.txt`), firmware and everything else PolyForm Noncommercial
   1.0.0. Supersedes PolyForm for everything (2026-12-03). Wording: `NOTICE.md`.
-- **No AI prompts in any public repository, and none in the license texts** (T-Rex, 2026-12-19). `publish_public.py` already
-  leaves `CLAUDE.md`, `RESTART.md`, `docs/handoff` and `.claude` out.
+- **License texts don't mention AI prompts** (T-Rex, 2026-12-19).
 
 ## Unverified until measured (do not design around these as facts)
 
