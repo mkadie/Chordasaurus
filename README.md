@@ -63,6 +63,12 @@ file is his design and is not included here; see [`mech/case/README.md`](mech/ca
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE.md): free for noncommercial use. You can build it, fix it and modify it. You
-can't sell it, or use it commercially, without talking to me. A for-profit care facility needs to license the design or
-buy licensed devices: <main@tssfaa.com>. See [`NOTICE.md`](NOTICE.md) for the details and third-party parts.
+**The hardware is open source. The firmware is source-available and free for noncommercial use.**
+
+- **Hardware** (schematics, boards, case, keys): [CERN-OHL-S-2.0](LICENSE-HARDWARE.txt). Build it, change it, sell it, and
+  share your changes under the same terms.
+- **Firmware and software:** [PolyForm Noncommercial 1.0.0](LICENSE.md). Build it, fix it and modify it. You can't sell it,
+  or use it commercially, without talking to me. A for-profit care facility needs to license the firmware or buy licensed
+  devices: <main@tssfaa.com>.
+
+See [`NOTICE.md`](NOTICE.md) for the details and third-party parts.
