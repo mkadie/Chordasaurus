@@ -319,7 +319,7 @@ has also fed many quality-of-life and speed-of-use upgrades back from our other 
   file. [`FILES.md`](https://github.com/mkadie/Chordasaurus/blob/main/FILES.md) maps where each file is.
 - **Videos:** Chordasaurus playlist on YouTube (linked in the Hackster story).
 - **Photos:** Chordasaurus photo album: <https://photos.app.goo.gl/5TufGKTJtt29DNqZ9>
-- **License:** PolyForm Noncommercial 1.0.0; third-party parts keep their own licenses ([`NOTICE.md`](https://github.com/mkadie/Chordasaurus/blob/main/NOTICE.md)).
+- **License:** the hardware is open source (CERN-OHL-S-2.0). The firmware is free for noncommercial use (PolyForm Noncommercial 1.0.0). Third-party parts keep their own licenses ([`NOTICE.md`](https://github.com/mkadie/Chordasaurus/blob/main/NOTICE.md)).
 - **Credit:** the case's M3 self-tapping screw holes follow Thomas Sanladerer's work at Made with Layers:
   https://www.youtube.com/@MadeWithLayers
 

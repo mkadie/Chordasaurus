@@ -13,7 +13,8 @@
    "kind": "",
    "icon": "thumbs_up",
    "lehmer": 0,
-   "line": 10
+   "line": 10,
+   "menu": 0
   },
   {
    "path": "1-4",
@@ -24,7 +25,8 @@
    "kind": "",
    "icon": "ok_hand",
    "lehmer": 2,
-   "line": 11
+   "line": 11,
+   "menu": 0
   },
   {
    "path": "1-5",
@@ -35,7 +37,8 @@
    "kind": "",
    "icon": "thumbs_up",
    "lehmer": 3,
-   "line": 12
+   "line": 12,
+   "menu": 0
   },
   {
    "path": "1-2",
@@ -46,7 +49,8 @@
    "kind": "",
    "icon": "shrug",
    "lehmer": 0,
-   "line": 13
+   "line": 13,
+   "menu": 0
   },
   {
    "path": "1-6",
@@ -57,7 +61,8 @@
    "kind": "",
    "icon": "scale",
    "lehmer": 4,
-   "line": 14
+   "line": 14,
+   "menu": 0
   },
   {
    "path": "1-3",
@@ -68,7 +73,8 @@
    "kind": "",
    "icon": "light_bulb",
    "lehmer": 1,
-   "line": 15
+   "line": 15,
+   "menu": 0
   },
   {
    "path": "1-8",
@@ -79,7 +85,8 @@
    "kind": "",
    "icon": "handshake",
    "lehmer": 6,
-   "line": 16
+   "line": 16,
+   "menu": 0
   },
   {
    "path": "1-7",
@@ -90,7 +97,8 @@
    "kind": "",
    "icon": "check_mark",
    "lehmer": 5,
-   "line": 17
+   "line": 17,
+   "menu": 0
   },
   {
    "path": "2",
@@ -101,7 +109,8 @@
    "kind": "",
    "icon": "pointing_hand",
    "lehmer": 1,
-   "line": 19
+   "line": 19,
+   "menu": 0
   },
   {
    "path": "2-4",
@@ -112,7 +121,8 @@
    "kind": "",
    "icon": "toilet",
    "lehmer": 9,
-   "line": 20
+   "line": 20,
+   "menu": 0
   },
   {
    "path": "2-1",
@@ -123,7 +133,8 @@
    "kind": "",
    "icon": "cup_with_straw",
    "lehmer": 7,
-   "line": 21
+   "line": 21,
+   "menu": 0
   },
   {
    "path": "2-5",
@@ -134,7 +145,8 @@
    "kind": "",
    "icon": "fork_and_knife",
    "lehmer": 10,
-   "line": 22
+   "line": 22,
+   "menu": 0
   },
   {
    "path": "2-6",
@@ -145,7 +157,8 @@
    "kind": "",
    "icon": "pause",
    "lehmer": 11,
-   "line": 23
+   "line": 23,
+   "menu": 0
   },
   {
    "path": "2-3",
@@ -156,7 +169,8 @@
    "kind": "",
    "icon": "plus",
    "lehmer": 8,
-   "line": 24
+   "line": 24,
+   "menu": 0
   },
   {
    "path": "2-8",
@@ -167,7 +181,8 @@
    "kind": "",
    "icon": "door",
    "lehmer": 13,
-   "line": 25
+   "line": 25,
+   "menu": 0
   },
   {
    "path": "2-7",
@@ -178,7 +193,8 @@
    "kind": "",
    "icon": "shuffle",
    "lehmer": 12,
-   "line": 26
+   "line": 26,
+   "menu": 0
   },
   {
    "path": "3",
@@ -189,7 +205,8 @@
    "kind": "",
    "icon": "waving_hand",
    "lehmer": 2,
-   "line": 28
+   "line": 28,
+   "menu": 0
   },
   {
    "path": "3-4",
@@ -200,7 +217,8 @@
    "kind": "",
    "icon": "folded_hands",
    "lehmer": 16,
-   "line": 29
+   "line": 29,
+   "menu": 0
   },
   {
    "path": "3-1",
@@ -211,7 +229,8 @@
    "kind": "",
    "icon": "waving_hand",
    "lehmer": 14,
-   "line": 30
+   "line": 30,
+   "menu": 0
   },
   {
    "path": "3-5",
@@ -222,7 +241,8 @@
    "kind": "",
    "icon": "smiling_face",
    "lehmer": 17,
-   "line": 31
+   "line": 31,
+   "menu": 0
   },
   {
    "path": "3-2",
@@ -233,7 +253,8 @@
    "kind": "",
    "icon": "handshake",
    "lehmer": 15,
-   "line": 32
+   "line": 32,
+   "menu": 0
   },
   {
    "path": "3-6",
@@ -244,7 +265,8 @@
    "kind": "",
    "icon": "folded_hands",
    "lehmer": 18,
-   "line": 33
+   "line": 33,
+   "menu": 0
   },
   {
    "path": "3-8",
@@ -255,7 +277,8 @@
    "kind": "",
    "icon": "pensive_face",
    "lehmer": 20,
-   "line": 34
+   "line": 34,
+   "menu": 0
   },
   {
    "path": "3-7",
@@ -266,7 +289,8 @@
    "kind": "",
    "icon": "raised_hand",
    "lehmer": 19,
-   "line": 35
+   "line": 35,
+   "menu": 0
   },
   {
    "path": "4",
@@ -277,7 +301,8 @@
    "kind": "",
    "icon": "thumbs_down",
    "lehmer": 3,
-   "line": 37
+   "line": 37,
+   "menu": 0
   },
   {
    "path": "4-1",
@@ -288,7 +313,8 @@
    "kind": "",
    "icon": "hourglass",
    "lehmer": 21,
-   "line": 38
+   "line": 38,
+   "menu": 0
   },
   {
    "path": "4-2",
@@ -299,7 +325,8 @@
    "kind": "",
    "icon": "stop_sign",
    "lehmer": 22,
-   "line": 39
+   "line": 39,
+   "menu": 0
   },
   {
    "path": "4-5",
@@ -310,7 +337,8 @@
    "kind": "",
    "icon": "thumbs_down",
    "lehmer": 24,
-   "line": 40
+   "line": 40,
+   "menu": 0
   },
   {
    "path": "4-3",
@@ -321,7 +349,8 @@
    "kind": "",
    "icon": "clock",
    "lehmer": 23,
-   "line": 41
+   "line": 41,
+   "menu": 0
   },
   {
    "path": "4-6",
@@ -332,7 +361,8 @@
    "kind": "",
    "icon": "question_mark",
    "lehmer": 25,
-   "line": 42
+   "line": 42,
+   "menu": 0
   },
   {
    "path": "4-7",
@@ -343,7 +373,8 @@
    "kind": "",
    "icon": "cross_mark",
    "lehmer": 26,
-   "line": 43
+   "line": 43,
+   "menu": 0
   },
   {
    "path": "4-8",
@@ -354,7 +385,8 @@
    "kind": "",
    "icon": "prohibited",
    "lehmer": 27,
-   "line": 44
+   "line": 44,
+   "menu": 0
   },
   {
    "path": "5",
@@ -365,7 +397,8 @@
    "kind": "",
    "icon": "sos",
    "lehmer": 4,
-   "line": 46
+   "line": 46,
+   "menu": 0
   },
   {
    "path": "5-1",
@@ -376,7 +409,8 @@
    "kind": "",
    "icon": "raised_hand",
    "lehmer": 28,
-   "line": 47
+   "line": 47,
+   "menu": 0
   },
   {
    "path": "5-4",
@@ -387,7 +421,8 @@
    "kind": "",
    "icon": "ambulance",
    "lehmer": 31,
-   "line": 48
+   "line": 48,
+   "menu": 0
   },
   {
    "path": "5-2",
@@ -398,7 +433,8 @@
    "kind": "",
    "icon": "bandage",
    "lehmer": 29,
-   "line": 49
+   "line": 49,
+   "menu": 0
   },
   {
    "path": "5-3",
@@ -409,7 +445,8 @@
    "kind": "",
    "icon": "nauseated_face",
    "lehmer": 30,
-   "line": 50
+   "line": 50,
+   "menu": 0
   },
   {
    "path": "5-6",
@@ -420,7 +457,8 @@
    "kind": "",
    "icon": "wheelchair",
    "lehmer": 32,
-   "line": 51
+   "line": 51,
+   "menu": 0
   },
   {
    "path": "5-7",
@@ -431,7 +469,8 @@
    "kind": "",
    "icon": "pill",
    "lehmer": 33,
-   "line": 52
+   "line": 52,
+   "menu": 0
   },
   {
    "path": "5-8",
@@ -442,7 +481,8 @@
    "kind": "",
    "icon": "telephone",
    "lehmer": 34,
-   "line": 53
+   "line": 53,
+   "menu": 0
   },
   {
    "path": "6",
@@ -453,7 +493,8 @@
    "kind": "",
    "icon": "question_mark",
    "lehmer": 5,
-   "line": 55
+   "line": 55,
+   "menu": 0
   },
   {
    "path": "6-1",
@@ -464,7 +505,8 @@
    "kind": "",
    "icon": "question_mark",
    "lehmer": 35,
-   "line": 56
+   "line": 56,
+   "menu": 0
   },
   {
    "path": "6-4",
@@ -475,7 +517,8 @@
    "kind": "",
    "icon": "map_pin",
    "lehmer": 38,
-   "line": 57
+   "line": 57,
+   "menu": 0
   },
   {
    "path": "6-2",
@@ -486,7 +529,8 @@
    "kind": "",
    "icon": "bust",
    "lehmer": 36,
-   "line": 58
+   "line": 58,
+   "menu": 0
   },
   {
    "path": "6-5",
@@ -497,7 +541,8 @@
    "kind": "",
    "icon": "gear",
    "lehmer": 39,
-   "line": 59
+   "line": 59,
+   "menu": 0
   },
   {
    "path": "6-3",
@@ -508,7 +553,8 @@
    "kind": "",
    "icon": "calendar",
    "lehmer": 37,
-   "line": 60
+   "line": 60,
+   "menu": 0
   },
   {
    "path": "6-7",
@@ -519,7 +565,8 @@
    "kind": "",
    "icon": "thinking_face",
    "lehmer": 40,
-   "line": 61
+   "line": 61,
+   "menu": 0
   },
   {
    "path": "6-8",
@@ -530,7 +577,8 @@
    "kind": "",
    "icon": "repeat",
    "lehmer": 41,
-   "line": 62
+   "line": 62,
+   "menu": 0
   },
   {
    "path": "7",
@@ -541,7 +589,8 @@
    "kind": "",
    "icon": "heart",
    "lehmer": 6,
-   "line": 64
+   "line": 64,
+   "menu": 0
   },
   {
    "path": "7-4",
@@ -552,7 +601,8 @@
    "kind": "",
    "icon": "smiling_face",
    "lehmer": 45,
-   "line": 65
+   "line": 65,
+   "menu": 0
   },
   {
    "path": "7-1",
@@ -563,7 +613,8 @@
    "kind": "",
    "icon": "sleepy_face",
    "lehmer": 42,
-   "line": 66
+   "line": 66,
+   "menu": 0
   },
   {
    "path": "7-5",
@@ -574,7 +625,8 @@
    "kind": "",
    "icon": "persevering_face",
    "lehmer": 46,
-   "line": 67
+   "line": 67,
+   "menu": 0
   },
   {
    "path": "7-2",
@@ -585,7 +637,8 @@
    "kind": "",
    "icon": "crying_face",
    "lehmer": 43,
-   "line": 68
+   "line": 68,
+   "menu": 0
   },
   {
    "path": "7-6",
@@ -596,7 +649,8 @@
    "kind": "",
    "icon": "star_struck",
    "lehmer": 47,
-   "line": 69
+   "line": 69,
+   "menu": 0
   },
   {
    "path": "7-3",
@@ -607,7 +661,8 @@
    "kind": "",
    "icon": "worried_face",
    "lehmer": 44,
-   "line": 70
+   "line": 70,
+   "menu": 0
   },
   {
    "path": "7-8",
@@ -618,7 +673,8 @@
    "kind": "",
    "icon": "angry_face",
    "lehmer": 48,
-   "line": 71
+   "line": 71,
+   "menu": 0
   },
   {
    "path": "8",
@@ -629,7 +685,8 @@
    "kind": "",
    "icon": "speech_balloon",
    "lehmer": 7,
-   "line": 73
+   "line": 73,
+   "menu": 0
   },
   {
    "path": "8-1",
@@ -640,7 +697,8 @@
    "kind": "",
    "icon": "clock",
    "lehmer": 49,
-   "line": 74
+   "line": 74,
+   "menu": 0
   },
   {
    "path": "8-4",
@@ -651,7 +709,8 @@
    "kind": "",
    "icon": "map",
    "lehmer": 52,
-   "line": 75
+   "line": 75,
+   "menu": 0
   },
   {
    "path": "8-2",
@@ -662,7 +721,8 @@
    "kind": "",
    "icon": "package",
    "lehmer": 50,
-   "line": 76
+   "line": 76,
+   "menu": 0
   },
   {
    "path": "8-5",
@@ -673,7 +733,8 @@
    "kind": "",
    "icon": "sun_behind_cloud",
    "lehmer": 53,
-   "line": 77
+   "line": 77,
+   "menu": 0
   },
   {
    "path": "8-3",
@@ -684,7 +745,8 @@
    "kind": "",
    "icon": "briefcase",
    "lehmer": 51,
-   "line": 78
+   "line": 78,
+   "menu": 0
   },
   {
    "path": "8-6",
@@ -695,7 +757,8 @@
    "kind": "",
    "icon": "family",
    "lehmer": 54,
-   "line": 79
+   "line": 79,
+   "menu": 0
   },
   {
    "path": "8-7",
@@ -706,7 +769,8 @@
    "kind": "",
    "icon": "newspaper",
    "lehmer": 55,
-   "line": 80
+   "line": 80,
+   "menu": 0
   }
  ]
 }
