@@ -12,8 +12,9 @@ their own licenses.
 - **Noncommercial use is free:** personal use, research, study, hobby projects, and use by charities,
   schools, public research, public safety or health organizations and government institutions. See the
   license for the exact terms.
-- **Commercial use needs a separate commercial license** from the copyright holder. Ask through
-  <https://github.com/mkadie>.
+- **Commercial use needs a separate commercial license** from the copyright holder. You can't sell it, or use it
+  commercially, without talking to me. A for-profit care facility needs to license the design or buy licensed
+  devices. Ask at <main@tssfaa.com> or through <https://github.com/mkadie>.
 - Anyone who passes on a copy of any part of this work must pass on the license terms (or their URL) **and
   the Required Notice line above**.
 
