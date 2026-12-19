@@ -4,20 +4,35 @@ Required Notice: Copyright (c) 2026 Michael Kadie (https://github.com/mkadie/Cho
 
 ## License
 
-chord_braille is **source-available for noncommercial use** under the
-[PolyForm Noncommercial License 1.0.0](LICENSE.md): software, firmware, setup scripts, documentation, word
-lists and hardware design files in this repository, **except** the third-party parts listed below, which keep
-their own licenses.
+**The hardware is open source. The firmware is source-available and free for noncommercial use.**
 
-- **Noncommercial use is free:** personal use, research, study, hobby projects, and use by charities,
-  schools, public research, public safety or health organizations and government institutions. See the
-  license for the exact terms.
-- **Commercial use needs a separate commercial license** from the copyright holder. Ask through
-  <https://github.com/mkadie>.
-- Anyone who passes on a copy of any part of this work must pass on the license terms (or their URL) **and
-  the Required Notice line above**.
+| Part | What it covers | License |
+|---|---|---|
+| Hardware | `hw/`, `mech/`, `docs/PINMAP.md` and the BOM files: schematics, boards, gerbers, case, keys, drawings | [CERN-OHL-S-2.0](LICENSE-HARDWARE.txt) |
+| Firmware and everything else | firmware, software, setup scripts, word lists, other documentation | [PolyForm Noncommercial 1.0.0](LICENSE.md) |
 
-## Third-party parts in this repository (their licenses, not PolyForm, apply)
+The third-party parts listed below keep their own licenses.
+
+- **Hardware:** build it, change it, sell it. If you share or sell a changed version, share your design files under the
+  same terms.
+- **Firmware:** build it, fix it and modify it for free for noncommercial use: personal use, research, study, hobby
+  projects, and use by charities, schools, public research, public safety or health organizations and government
+  institutions. See the license for the exact terms.
+- **You can't sell the firmware, or use it commercially, without talking to me.** A for-profit care facility needs to
+  license the firmware or buy licensed devices. Ask at <main@tssfaa.com> or through <https://github.com/mkadie>.
+- **Writing your own firmware is fine.** The pin map and schematics are here so you can.
+- Anyone who passes on a copy of the PolyForm parts must pass on the license terms (or their URL) **and the Required
+  Notice line above**.
+
+Hardware notice: Copyright Michael Kadie 2026. This source describes Open Hardware and is licensed under the CERN-OHL-S v2.
+You may redistribute and modify this source and make products using it under the terms of the CERN-OHL-S v2
+(<https://ohwr.org/cern_ohl_s_v2.txt>). This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF
+MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE. Please see the CERN-OHL-S v2 for applicable
+conditions. Source location: <https://github.com/mkadie/Chordasaurus>
+
+Both licenses start on 2026-12-19. Earlier copies of the hardware files were PolyForm Noncommercial.
+
+## Third-party parts in this repository (their own licenses apply)
 
 | File | Origin | License |
 |---|---|---|

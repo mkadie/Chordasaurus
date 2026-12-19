@@ -49,6 +49,10 @@ will read timing, force, posture or face, taught by the person using it. It isn'
 Assistive devices are our passion. We build them and give them away, one person, one device. The software was
 written with the help of Claude (Anthropic), which shows in the commit trailers.
 
+That didn't start from a blank prompt. I gave Claude my personal Python library and told it my coding standards, including
+what I wanted to improve on, and that became the basis of how we work. The longer story is in the
+[T-Rex Talker history](https://github.com/mkadie/T-Rex_Talker/blob/main/HISTORY.md#how-i-work-with-ai).
+
 **What is here:** everything to build and run one: the full running software and firmware, the bring-up scripts,
 the final design files (Fusion, STEP, 3MF, schematics, board files, gerbers, PDFs, BOM), the docs and photos. The
 tests of the software run with no hardware attached: `pytest tests/ -q`. **What is not:** the scripts that
@@ -63,5 +67,12 @@ file is his design and is not included here; see [`mech/case/README.md`](mech/ca
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE.md): free for non-commercial use. See [`NOTICE.md`](NOTICE.md) for
-third-party parts.
+**The hardware is open source. The firmware is source-available and free for noncommercial use.**
+
+- **Hardware** (schematics, boards, case, keys): [CERN-OHL-S-2.0](LICENSE-HARDWARE.txt). Build it, change it, sell it, and
+  share your changes under the same terms.
+- **Firmware and software:** [PolyForm Noncommercial 1.0.0](LICENSE.md). Build it, fix it and modify it. You can't sell it,
+  or use it commercially, without talking to me. A for-profit care facility needs to license the firmware or buy licensed
+  devices: <main@tssfaa.com>.
+
+See [`NOTICE.md`](NOTICE.md) for the details and third-party parts.
