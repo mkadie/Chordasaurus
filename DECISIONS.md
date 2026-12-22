@@ -801,6 +801,10 @@ name is heard whole. Other apps return no greeting. Boot into a persisted app is
 - **SupportFrameWLocators replaces spacer_frame, spacer_4 and spacer_11** in the contest unit (T-Rex). BOM v2 and
   `mech/case/ASSEMBLY.md` updated; the contest candidate (`mech/case/fusion/chord_braille_candidate.step`) has the frame
   and no spacers.
+- **License split (T-Rex, 2026-12-19): the hardware is open source, the firmware is noncommercial.** Hardware (`hw/`, `mech/`,
+  `docs/PINMAP.md`, BOM) is CERN-OHL-S-2.0 (`LICENSE-HARDWARE.txt`), firmware and everything else PolyForm Noncommercial
+  1.0.0. Supersedes PolyForm for everything (2026-12-03). Wording: `NOTICE.md`.
+- **License texts don't mention AI prompts** (T-Rex, 2026-12-19).
 
 ## Unverified until measured (do not design around these as facts)
 

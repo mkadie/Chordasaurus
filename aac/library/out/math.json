@@ -14,7 +14,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 0,
-   "line": 8
+   "line": 8,
+   "menu": 0
   },
   {
    "path": "1-4",
@@ -25,7 +26,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 2,
-   "line": 9
+   "line": 9,
+   "menu": 0
   },
   {
    "path": "1-4-2",
@@ -36,7 +38,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 12,
-   "line": 10
+   "line": 10,
+   "menu": 0
   },
   {
    "path": "1-4-5",
@@ -47,7 +50,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 14,
-   "line": 11
+   "line": 11,
+   "menu": 0
   },
   {
    "path": "1-4-3",
@@ -58,7 +62,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 13,
-   "line": 12
+   "line": 12,
+   "menu": 0
   },
   {
    "path": "1-4-6",
@@ -69,7 +74,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 15,
-   "line": 13
+   "line": 13,
+   "menu": 0
   },
   {
    "path": "1-4-7",
@@ -80,7 +86,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 16,
-   "line": 14
+   "line": 14,
+   "menu": 0
   },
   {
    "path": "1-5",
@@ -91,7 +98,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 3,
-   "line": 15
+   "line": 15,
+   "menu": 0
   },
   {
    "path": "1-5-4",
@@ -102,7 +110,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 20,
-   "line": 16
+   "line": 16,
+   "menu": 0
   },
   {
    "path": "1-5-2",
@@ -113,7 +122,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 18,
-   "line": 17
+   "line": 17,
+   "menu": 0
   },
   {
    "path": "1-5-3",
@@ -124,7 +134,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 19,
-   "line": 18
+   "line": 18,
+   "menu": 0
   },
   {
    "path": "1-5-6",
@@ -135,7 +146,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 21,
-   "line": 19
+   "line": 19,
+   "menu": 0
   },
   {
    "path": "1-5-7",
@@ -146,7 +158,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 22,
-   "line": 20
+   "line": 20,
+   "menu": 0
   },
   {
    "path": "1-2",
@@ -157,7 +170,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 0,
-   "line": 21
+   "line": 21,
+   "menu": 0
   },
   {
    "path": "1-2-4",
@@ -168,7 +182,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 1,
-   "line": 22
+   "line": 22,
+   "menu": 0
   },
   {
    "path": "1-2-5",
@@ -179,7 +194,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 2,
-   "line": 23
+   "line": 23,
+   "menu": 0
   },
   {
    "path": "1-2-6",
@@ -190,7 +206,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 3,
-   "line": 24
+   "line": 24,
+   "menu": 0
   },
   {
    "path": "1-2-3",
@@ -201,7 +218,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 0,
-   "line": 25
+   "line": 25,
+   "menu": 0
   },
   {
    "path": "1-2-8",
@@ -212,7 +230,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 5,
-   "line": 26
+   "line": 26,
+   "menu": 0
   },
   {
    "path": "1-6",
@@ -223,7 +242,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 4,
-   "line": 27
+   "line": 27,
+   "menu": 0
   },
   {
    "path": "1-6-4",
@@ -234,7 +254,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 26,
-   "line": 28
+   "line": 28,
+   "menu": 0
   },
   {
    "path": "1-6-2",
@@ -245,7 +266,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 24,
-   "line": 29
+   "line": 29,
+   "menu": 0
   },
   {
    "path": "1-6-5",
@@ -256,7 +278,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 27,
-   "line": 30
+   "line": 30,
+   "menu": 0
   },
   {
    "path": "1-6-3",
@@ -267,7 +290,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 25,
-   "line": 31
+   "line": 31,
+   "menu": 0
   },
   {
    "path": "1-3",
@@ -278,7 +302,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 1,
-   "line": 32
+   "line": 32,
+   "menu": 0
   },
   {
    "path": "1-3-4",
@@ -289,7 +314,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 7,
-   "line": 33
+   "line": 33,
+   "menu": 0
   },
   {
    "path": "1-3-5",
@@ -300,7 +326,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 8,
-   "line": 34
+   "line": 34,
+   "menu": 0
   },
   {
    "path": "1-3-2",
@@ -311,7 +338,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 6,
-   "line": 35
+   "line": 35,
+   "menu": 0
   },
   {
    "path": "1-3-6",
@@ -322,7 +350,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 9,
-   "line": 36
+   "line": 36,
+   "menu": 0
   },
   {
    "path": "1-3-8",
@@ -333,7 +362,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 11,
-   "line": 37
+   "line": 37,
+   "menu": 0
   },
   {
    "path": "1-8",
@@ -344,7 +374,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 6,
-   "line": 38
+   "line": 38,
+   "menu": 0
   },
   {
    "path": "1-8-4",
@@ -355,7 +386,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 38,
-   "line": 39
+   "line": 39,
+   "menu": 0
   },
   {
    "path": "1-8-2",
@@ -366,7 +398,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 36,
-   "line": 40
+   "line": 40,
+   "menu": 0
   },
   {
    "path": "1-8-5",
@@ -377,7 +410,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 39,
-   "line": 41
+   "line": 41,
+   "menu": 0
   },
   {
    "path": "1-8-3",
@@ -388,7 +422,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 37,
-   "line": 42
+   "line": 42,
+   "menu": 0
   },
   {
    "path": "1-8-6",
@@ -399,7 +434,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 40,
-   "line": 43
+   "line": 43,
+   "menu": 0
   },
   {
    "path": "1-7",
@@ -410,7 +446,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 5,
-   "line": 44
+   "line": 44,
+   "menu": 0
   },
   {
    "path": "1-7-4",
@@ -421,7 +458,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 32,
-   "line": 45
+   "line": 45,
+   "menu": 0
   },
   {
    "path": "1-7-5",
@@ -432,7 +470,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 33,
-   "line": 46
+   "line": 46,
+   "menu": 0
   },
   {
    "path": "1-7-2",
@@ -443,7 +482,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 30,
-   "line": 47
+   "line": 47,
+   "menu": 0
   },
   {
    "path": "1-7-6",
@@ -454,7 +494,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 34,
-   "line": 48
+   "line": 48,
+   "menu": 0
   },
   {
    "path": "4",
@@ -465,7 +506,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 3,
-   "line": 50
+   "line": 50,
+   "menu": 0
   },
   {
    "path": "4-1",
@@ -476,7 +518,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 21,
-   "line": 51
+   "line": 51,
+   "menu": 0
   },
   {
    "path": "4-2",
@@ -487,7 +530,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 22,
-   "line": 52
+   "line": 52,
+   "menu": 0
   },
   {
    "path": "4-5",
@@ -498,7 +542,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 24,
-   "line": 53
+   "line": 53,
+   "menu": 0
   },
   {
    "path": "4-3",
@@ -509,7 +554,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 23,
-   "line": 54
+   "line": 54,
+   "menu": 0
   },
   {
    "path": "4-6",
@@ -520,7 +566,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 25,
-   "line": 55
+   "line": 55,
+   "menu": 0
   },
   {
    "path": "4-7",
@@ -531,7 +578,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 26,
-   "line": 56
+   "line": 56,
+   "menu": 0
   },
   {
    "path": "4-8",
@@ -542,7 +590,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 27,
-   "line": 57
+   "line": 57,
+   "menu": 0
   },
   {
    "path": "2",
@@ -553,7 +602,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 1,
-   "line": 59
+   "line": 59,
+   "menu": 0
   },
   {
    "path": "2-4",
@@ -564,7 +614,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 9,
-   "line": 60
+   "line": 60,
+   "menu": 0
   },
   {
    "path": "2-4-1",
@@ -575,7 +626,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 54,
-   "line": 61
+   "line": 61,
+   "menu": 0
   },
   {
    "path": "2-4-5",
@@ -586,7 +638,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 56,
-   "line": 62
+   "line": 62,
+   "menu": 0
   },
   {
    "path": "2-4-3",
@@ -597,7 +650,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 55,
-   "line": 63
+   "line": 63,
+   "menu": 0
   },
   {
    "path": "2-4-6",
@@ -608,7 +662,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 57,
-   "line": 64
+   "line": 64,
+   "menu": 0
   },
   {
    "path": "2-4-7",
@@ -619,7 +674,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 58,
-   "line": 65
+   "line": 65,
+   "menu": 0
   },
   {
    "path": "2-4-8",
@@ -630,7 +686,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 59,
-   "line": 66
+   "line": 66,
+   "menu": 0
   },
   {
    "path": "2-1",
@@ -641,7 +698,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 7,
-   "line": 67
+   "line": 67,
+   "menu": 0
   },
   {
    "path": "2-1-4",
@@ -652,7 +710,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 43,
-   "line": 68
+   "line": 68,
+   "menu": 0
   },
   {
    "path": "2-1-5",
@@ -663,7 +722,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 44,
-   "line": 69
+   "line": 69,
+   "menu": 0
   },
   {
    "path": "2-1-6",
@@ -674,7 +734,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 45,
-   "line": 70
+   "line": 70,
+   "menu": 0
   },
   {
    "path": "2-1-3",
@@ -685,7 +746,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 42,
-   "line": 71
+   "line": 71,
+   "menu": 0
   },
   {
    "path": "2-1-8",
@@ -696,7 +758,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 47,
-   "line": 72
+   "line": 72,
+   "menu": 0
   },
   {
    "path": "2-5",
@@ -707,7 +770,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 10,
-   "line": 73
+   "line": 73,
+   "menu": 0
   },
   {
    "path": "2-5-1",
@@ -718,7 +782,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 60,
-   "line": 74
+   "line": 74,
+   "menu": 0
   },
   {
    "path": "2-5-4",
@@ -729,7 +794,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 62,
-   "line": 75
+   "line": 75,
+   "menu": 0
   },
   {
    "path": "2-5-3",
@@ -740,7 +806,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 61,
-   "line": 76
+   "line": 76,
+   "menu": 0
   },
   {
    "path": "2-5-6",
@@ -751,7 +818,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 63,
-   "line": 77
+   "line": 77,
+   "menu": 0
   },
   {
    "path": "2-5-7",
@@ -762,7 +830,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 64,
-   "line": 78
+   "line": 78,
+   "menu": 0
   },
   {
    "path": "2-6",
@@ -773,7 +842,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 11,
-   "line": 79
+   "line": 79,
+   "menu": 0
   },
   {
    "path": "2-6-1",
@@ -784,7 +854,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 66,
-   "line": 80
+   "line": 80,
+   "menu": 0
   },
   {
    "path": "2-6-4",
@@ -795,7 +866,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 68,
-   "line": 81
+   "line": 81,
+   "menu": 0
   },
   {
    "path": "2-6-5",
@@ -806,7 +878,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 69,
-   "line": 82
+   "line": 82,
+   "menu": 0
   },
   {
    "path": "2-6-3",
@@ -817,7 +890,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 67,
-   "line": 83
+   "line": 83,
+   "menu": 0
   },
   {
    "path": "2-6-7",
@@ -828,7 +902,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 70,
-   "line": 84
+   "line": 84,
+   "menu": 0
   },
   {
    "path": "2-3",
@@ -839,7 +914,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 8,
-   "line": 85
+   "line": 85,
+   "menu": 0
   },
   {
    "path": "2-3-4",
@@ -850,7 +926,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 49,
-   "line": 86
+   "line": 86,
+   "menu": 0
   },
   {
    "path": "2-3-1",
@@ -861,7 +938,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 48,
-   "line": 87
+   "line": 87,
+   "menu": 0
   },
   {
    "path": "2-3-5",
@@ -872,7 +950,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 50,
-   "line": 88
+   "line": 88,
+   "menu": 0
   },
   {
    "path": "2-3-6",
@@ -883,7 +962,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 51,
-   "line": 89
+   "line": 89,
+   "menu": 0
   },
   {
    "path": "2-3-8",
@@ -894,7 +974,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 53,
-   "line": 90
+   "line": 90,
+   "menu": 0
   },
   {
    "path": "2-8",
@@ -905,7 +986,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 13,
-   "line": 91
+   "line": 91,
+   "menu": 0
   },
   {
    "path": "2-8-1",
@@ -916,7 +998,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 78,
-   "line": 92
+   "line": 92,
+   "menu": 0
   },
   {
    "path": "2-8-4",
@@ -927,7 +1010,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 80,
-   "line": 93
+   "line": 93,
+   "menu": 0
   },
   {
    "path": "2-8-5",
@@ -938,7 +1022,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 81,
-   "line": 94
+   "line": 94,
+   "menu": 0
   },
   {
    "path": "2-8-3",
@@ -949,7 +1034,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 79,
-   "line": 95
+   "line": 95,
+   "menu": 0
   },
   {
    "path": "2-8-6",
@@ -960,7 +1046,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 82,
-   "line": 96
+   "line": 96,
+   "menu": 0
   },
   {
    "path": "2-7",
@@ -971,7 +1058,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 12,
-   "line": 97
+   "line": 97,
+   "menu": 0
   },
   {
    "path": "2-7-4",
@@ -982,7 +1070,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 74,
-   "line": 98
+   "line": 98,
+   "menu": 0
   },
   {
    "path": "2-7-1",
@@ -993,7 +1082,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 72,
-   "line": 99
+   "line": 99,
+   "menu": 0
   },
   {
    "path": "2-7-5",
@@ -1004,7 +1094,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 75,
-   "line": 100
+   "line": 100,
+   "menu": 0
   },
   {
    "path": "2-7-6",
@@ -1015,7 +1106,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 76,
-   "line": 101
+   "line": 101,
+   "menu": 0
   },
   {
    "path": "5",
@@ -1026,7 +1118,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 4,
-   "line": 103
+   "line": 103,
+   "menu": 0
   },
   {
    "path": "5-1",
@@ -1037,7 +1130,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 28,
-   "line": 104
+   "line": 104,
+   "menu": 0
   },
   {
    "path": "5-1-4",
@@ -1048,7 +1142,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 170,
-   "line": 105
+   "line": 105,
+   "menu": 0
   },
   {
    "path": "5-1-2",
@@ -1059,7 +1154,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 168,
-   "line": 106
+   "line": 106,
+   "menu": 0
   },
   {
    "path": "5-1-6",
@@ -1070,7 +1166,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 171,
-   "line": 107
+   "line": 107,
+   "menu": 0
   },
   {
    "path": "5-1-3",
@@ -1081,7 +1178,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 169,
-   "line": 108
+   "line": 108,
+   "menu": 0
   },
   {
    "path": "5-1-8",
@@ -1092,7 +1190,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 173,
-   "line": 109
+   "line": 109,
+   "menu": 0
   },
   {
    "path": "5-1-7",
@@ -1103,7 +1202,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 172,
-   "line": 110
+   "line": 110,
+   "menu": 0
   },
   {
    "path": "5-4",
@@ -1114,7 +1214,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 31,
-   "line": 111
+   "line": 111,
+   "menu": 0
   },
   {
    "path": "5-4-1",
@@ -1125,7 +1226,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 186,
-   "line": 112
+   "line": 112,
+   "menu": 0
   },
   {
    "path": "5-4-2",
@@ -1136,7 +1238,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 187,
-   "line": 113
+   "line": 113,
+   "menu": 0
   },
   {
    "path": "5-4-3",
@@ -1147,7 +1250,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 188,
-   "line": 114
+   "line": 114,
+   "menu": 0
   },
   {
    "path": "5-4-6",
@@ -1158,7 +1262,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 189,
-   "line": 115
+   "line": 115,
+   "menu": 0
   },
   {
    "path": "5-2",
@@ -1169,7 +1274,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 29,
-   "line": 116
+   "line": 116,
+   "menu": 0
   },
   {
    "path": "5-2-4",
@@ -1180,7 +1286,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 176,
-   "line": 117
+   "line": 117,
+   "menu": 0
   },
   {
    "path": "5-2-1",
@@ -1191,7 +1298,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 174,
-   "line": 118
+   "line": 118,
+   "menu": 0
   },
   {
    "path": "5-2-6",
@@ -1202,7 +1310,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 177,
-   "line": 119
+   "line": 119,
+   "menu": 0
   },
   {
    "path": "5-3",
@@ -1213,7 +1322,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 30,
-   "line": 120
+   "line": 120,
+   "menu": 0
   },
   {
    "path": "3",
@@ -1224,7 +1334,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 2,
-   "line": 122
+   "line": 122,
+   "menu": 0
   },
   {
    "path": "3-4",
@@ -1235,7 +1346,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 16,
-   "line": 123
+   "line": 123,
+   "menu": 0
   },
   {
    "path": "3-1",
@@ -1246,7 +1358,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 14,
-   "line": 124
+   "line": 124,
+   "menu": 0
   },
   {
    "path": "3-5",
@@ -1257,7 +1370,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 17,
-   "line": 125
+   "line": 125,
+   "menu": 0
   },
   {
    "path": "3-2",
@@ -1268,7 +1382,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 15,
-   "line": 126
+   "line": 126,
+   "menu": 0
   },
   {
    "path": "3-6",
@@ -1279,7 +1394,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 18,
-   "line": 127
+   "line": 127,
+   "menu": 0
   },
   {
    "path": "3-8",
@@ -1290,7 +1406,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 20,
-   "line": 128
+   "line": 128,
+   "menu": 0
   },
   {
    "path": "3-7",
@@ -1301,7 +1418,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 19,
-   "line": 129
+   "line": 129,
+   "menu": 0
   },
   {
    "path": "6",
@@ -1312,7 +1430,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 5,
-   "line": 131
+   "line": 131,
+   "menu": 0
   },
   {
    "path": "6-1",
@@ -1323,7 +1442,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 35,
-   "line": 132
+   "line": 132,
+   "menu": 0
   },
   {
    "path": "6-1-4",
@@ -1334,7 +1454,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 212,
-   "line": 133
+   "line": 133,
+   "menu": 0
   },
   {
    "path": "6-1-5",
@@ -1345,7 +1466,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 213,
-   "line": 134
+   "line": 134,
+   "menu": 0
   },
   {
    "path": "6-1-2",
@@ -1356,7 +1478,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 210,
-   "line": 135
+   "line": 135,
+   "menu": 0
   },
   {
    "path": "6-4",
@@ -1367,7 +1490,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 38,
-   "line": 136
+   "line": 136,
+   "menu": 0
   },
   {
    "path": "6-4-1",
@@ -1378,7 +1502,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 228,
-   "line": 137
+   "line": 137,
+   "menu": 0
   },
   {
    "path": "6-4-2",
@@ -1389,7 +1514,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 229,
-   "line": 138
+   "line": 138,
+   "menu": 0
   },
   {
    "path": "6-4-5",
@@ -1400,7 +1526,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 231,
-   "line": 139
+   "line": 139,
+   "menu": 0
   },
   {
    "path": "6-2",
@@ -1411,7 +1538,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 36,
-   "line": 140
+   "line": 140,
+   "menu": 0
   },
   {
    "path": "6-2-4",
@@ -1422,7 +1550,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 218,
-   "line": 141
+   "line": 141,
+   "menu": 0
   },
   {
    "path": "6-2-1",
@@ -1433,7 +1562,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 216,
-   "line": 142
+   "line": 142,
+   "menu": 0
   },
   {
    "path": "6-2-5",
@@ -1444,7 +1574,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 219,
-   "line": 143
+   "line": 143,
+   "menu": 0
   },
   {
    "path": "6-5",
@@ -1455,7 +1586,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 39,
-   "line": 144
+   "line": 144,
+   "menu": 0
   },
   {
    "path": "6-5-1",
@@ -1466,7 +1598,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 234,
-   "line": 145
+   "line": 145,
+   "menu": 0
   },
   {
    "path": "6-5-4",
@@ -1477,7 +1610,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 237,
-   "line": 146
+   "line": 146,
+   "menu": 0
   },
   {
    "path": "6-5-2",
@@ -1488,7 +1622,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 235,
-   "line": 147
+   "line": 147,
+   "menu": 0
   },
   {
    "path": "6-5-3",
@@ -1499,7 +1634,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 236,
-   "line": 148
+   "line": 148,
+   "menu": 0
   },
   {
    "path": "6-5-7",
@@ -1510,7 +1646,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 238,
-   "line": 149
+   "line": 149,
+   "menu": 0
   },
   {
    "path": "6-3",
@@ -1521,7 +1658,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 37,
-   "line": 150
+   "line": 150,
+   "menu": 0
   },
   {
    "path": "6-3-4",
@@ -1532,7 +1670,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 224,
-   "line": 151
+   "line": 151,
+   "menu": 0
   },
   {
    "path": "6-3-1",
@@ -1543,7 +1682,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 222,
-   "line": 152
+   "line": 152,
+   "menu": 0
   },
   {
    "path": "6-3-5",
@@ -1554,7 +1694,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 225,
-   "line": 153
+   "line": 153,
+   "menu": 0
   },
   {
    "path": "6-3-2",
@@ -1565,7 +1706,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 223,
-   "line": 154
+   "line": 154,
+   "menu": 0
   },
   {
    "path": "6-3-8",
@@ -1576,7 +1718,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 227,
-   "line": 155
+   "line": 155,
+   "menu": 0
   },
   {
    "path": "6-7",
@@ -1587,7 +1730,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 40,
-   "line": 156
+   "line": 156,
+   "menu": 0
   },
   {
    "path": "6-7-4",
@@ -1598,7 +1742,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 243,
-   "line": 157
+   "line": 157,
+   "menu": 0
   },
   {
    "path": "6-7-1",
@@ -1609,7 +1754,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 240,
-   "line": 158
+   "line": 158,
+   "menu": 0
   },
   {
    "path": "6-7-5",
@@ -1620,7 +1766,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 244,
-   "line": 159
+   "line": 159,
+   "menu": 0
   },
   {
    "path": "6-7-2",
@@ -1631,7 +1778,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 241,
-   "line": 160
+   "line": 160,
+   "menu": 0
   },
   {
    "path": "6-7-3",
@@ -1642,7 +1790,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 242,
-   "line": 161
+   "line": 161,
+   "menu": 0
   },
   {
    "path": "6-8",
@@ -1653,7 +1802,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 41,
-   "line": 162
+   "line": 162,
+   "menu": 0
   },
   {
    "path": "6-8-1",
@@ -1664,7 +1814,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 246,
-   "line": 163
+   "line": 163,
+   "menu": 0
   },
   {
    "path": "6-8-4",
@@ -1675,7 +1826,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 249,
-   "line": 164
+   "line": 164,
+   "menu": 0
   },
   {
    "path": "6-8-2",
@@ -1686,7 +1838,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 247,
-   "line": 165
+   "line": 165,
+   "menu": 0
   },
   {
    "path": "6-8-5",
@@ -1697,7 +1850,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 250,
-   "line": 166
+   "line": 166,
+   "menu": 0
   },
   {
    "path": "7",
@@ -1708,7 +1862,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 6,
-   "line": 168
+   "line": 168,
+   "menu": 0
   },
   {
    "path": "7-4",
@@ -1719,7 +1874,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 45,
-   "line": 169
+   "line": 169,
+   "menu": 0
   },
   {
    "path": "7-4-1",
@@ -1730,7 +1886,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 270,
-   "line": 170
+   "line": 170,
+   "menu": 0
   },
   {
    "path": "7-4-2",
@@ -1741,7 +1898,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 271,
-   "line": 171
+   "line": 171,
+   "menu": 0
   },
   {
    "path": "7-4-5",
@@ -1752,7 +1910,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 273,
-   "line": 172
+   "line": 172,
+   "menu": 0
   },
   {
    "path": "7-4-3",
@@ -1763,7 +1922,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 272,
-   "line": 173
+   "line": 173,
+   "menu": 0
   },
   {
    "path": "7-4-6",
@@ -1774,7 +1934,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 274,
-   "line": 174
+   "line": 174,
+   "menu": 0
   },
   {
    "path": "7-1",
@@ -1785,7 +1946,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 42,
-   "line": 175
+   "line": 175,
+   "menu": 0
   },
   {
    "path": "7-1-4",
@@ -1796,7 +1958,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 254,
-   "line": 176
+   "line": 176,
+   "menu": 0
   },
   {
    "path": "7-1-5",
@@ -1807,7 +1970,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 255,
-   "line": 177
+   "line": 177,
+   "menu": 0
   },
   {
    "path": "7-1-2",
@@ -1818,7 +1982,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 252,
-   "line": 178
+   "line": 178,
+   "menu": 0
   },
   {
    "path": "7-1-6",
@@ -1829,7 +1994,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 256,
-   "line": 179
+   "line": 179,
+   "menu": 0
   },
   {
    "path": "7-1-3",
@@ -1840,7 +2006,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 253,
-   "line": 180
+   "line": 180,
+   "menu": 0
   },
   {
    "path": "7-5",
@@ -1851,7 +2018,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 46,
-   "line": 181
+   "line": 181,
+   "menu": 0
   },
   {
    "path": "7-5-1",
@@ -1862,7 +2030,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 276,
-   "line": 182
+   "line": 182,
+   "menu": 0
   },
   {
    "path": "7-5-4",
@@ -1873,7 +2042,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 279,
-   "line": 183
+   "line": 183,
+   "menu": 0
   },
   {
    "path": "7-5-2",
@@ -1884,7 +2054,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 277,
-   "line": 184
+   "line": 184,
+   "menu": 0
   },
   {
    "path": "7-5-3",
@@ -1895,7 +2066,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 278,
-   "line": 185
+   "line": 185,
+   "menu": 0
   },
   {
    "path": "7-5-6",
@@ -1906,7 +2078,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 280,
-   "line": 186
+   "line": 186,
+   "menu": 0
   },
   {
    "path": "7-2",
@@ -1917,7 +2090,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 43,
-   "line": 187
+   "line": 187,
+   "menu": 0
   },
   {
    "path": "7-2-4",
@@ -1928,7 +2102,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 260,
-   "line": 188
+   "line": 188,
+   "menu": 0
   },
   {
    "path": "7-2-1",
@@ -1939,7 +2114,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 258,
-   "line": 189
+   "line": 189,
+   "menu": 0
   },
   {
    "path": "7-2-5",
@@ -1950,7 +2126,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 261,
-   "line": 190
+   "line": 190,
+   "menu": 0
   },
   {
    "path": "7-2-6",
@@ -1961,7 +2138,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 262,
-   "line": 191
+   "line": 191,
+   "menu": 0
   },
   {
    "path": "8",
@@ -1972,7 +2150,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 7,
-   "line": 193
+   "line": 193,
+   "menu": 0
   },
   {
    "path": "8-1",
@@ -1983,7 +2162,8 @@
    "kind": "math",
    "icon": "",
    "lehmer": 49,
-   "line": 194
+   "line": 194,
+   "menu": 0
   }
  ]
 }
