@@ -37,6 +37,8 @@ Both licenses start on 2026-12-19. Earlier copies of the hardware files were Pol
 | File | Origin | License |
 |---|---|---|
 | `aac/predict/en_words.tsv` | Derived from the data of **wordfreq** by Robyn Speer (doi:10.5281/zenodo.7199437). Its sources include Google Books Ngrams, the Leeds Internet Corpus, Wikipedia, ParaCrawl, OPUS OpenSubtitles 2018 and the SUBTLEX lists by Marc Brysbaert et al. Details: `aac/predict/README.md` | **CC BY-SA 4.0** (<https://creativecommons.org/licenses/by-sa/4.0/>). Share-alike: changes to this file stay CC BY-SA |
+| Library parts inside the `.sch` and `.brd` files in `hw/` | SamacSys (Component Search Engine), Autodesk/EAGLE, EasyEDA and microBuilder parts | Their owners' terms. microBuilder's are public domain, as stated in the files |
+| The M3 self-tapping screw holes in the `mech/case/` panels | They follow Thomas Sanladerer's design (Made with Layers, <https://youtu.be/HgEEtk85rAY>). His thread cutter file is not included | His design, credited here |
 | `firmware/chord-braille/font5x7.h` (the glyph data) | The classic 5×7 ASCII glyph set, as used by the Adafruit GFX default font | Described as public domain. Confirm its provenance before a commercial release |
 
 ## Third-party software the unit installs or builds with (not in this repository)

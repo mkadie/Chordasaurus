@@ -4,6 +4,12 @@
 whole phrase, and it speaks what you type out loud. It is built for people who read braille, for people who cannot
 speak, and for anyone who wants to get their thoughts out fast. It runs on an Arduino UNO Q and needs no network.
 
+## Licensing
+
+The hardware (schematics, boards, case, keys, BOM) is open source under [CERN-OHL-S-2.0](LICENSE-HARDWARE.txt).
+The firmware and software are not open source: they are free for noncommercial use under
+[PolyForm Noncommercial 1.0.0](LICENSE.md). [NOTICE.md](NOTICE.md) lists each folder and the third-party parts.
+
 [![Exploded view of the case in Autodesk Fusion](docs/photos/fusion-design.png)](https://youtu.be/JqtC0BCRixw)
 
 *The case in Autodesk Fusion. Click for the exploded-view animation.*
